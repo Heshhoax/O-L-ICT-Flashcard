@@ -1,0 +1,68 @@
+[
+  {
+    "id": "G10-C06-0eb5c393dbe2",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What two inputs are needed for mail merge?",
+    "answer": "A main document containing placeholders and a data source containing recipient records.",
+    "source_page": 184,
+    "pdf_page": 192,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-858ee8020318",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "A school needs 120 certificates with different names but identical wording. What would you use as the data source?",
+    "answer": "A list or table containing one row per recipient and a column for the name.",
+    "source_page": 184,
+    "pdf_page": 192,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-ac063934a37e",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Why insert merge fields into a letter template?",
+    "answer": "Each field is replaced with the corresponding value for the current recipient.",
+    "source_page": 185,
+    "pdf_page": 193,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-0ce92ae5a25e",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Why preview merged letters first?",
+    "answer": "To check that recipient data appears in the intended places.",
+    "source_page": 186,
+    "pdf_page": 194,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-066a74182cec",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What are the usual shortcuts for copy and paste?",
+    "answer": "Ctrl+C and Ctrl+V, respectively.",
+    "source_page": 188,
+    "pdf_page": 196,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-c11a10ac2433",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What shortcut reverses the most recent editing action?",
+    "answer": "Ctrl+Z.",
+    "source_page": 188,
+    "pdf_page": 196,
+    "kind": "recall"
+  }
+]

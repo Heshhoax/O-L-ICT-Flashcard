@@ -1,0 +1,156 @@
+[
+  {
+    "id": "G11-C03-1af07122cce0",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is a URL?",
+    "answer": "An address that identifies how and where to access a resource on a network.",
+    "source_page": 65,
+    "pdf_page": 75,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-7f4d400a1635",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "In https://example.org/lessons, identify the scheme, host and path.",
+    "answer": "The scheme is https, the host is example.org and the path is /lessons.",
+    "source_page": 65,
+    "pdf_page": 75,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-2119310c7251",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is the purpose of an IP address?",
+    "answer": "It identifies an interface on an IP network so traffic can be delivered.",
+    "source_page": 66,
+    "pdf_page": 76,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-d9e1213061a3",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What country is associated with the top-level domain .lk?",
+    "answer": "Sri Lanka.",
+    "source_page": 67,
+    "pdf_page": 77,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-38ed3c6f584c",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What usually happens after a browser has obtained a web server's IP address?",
+    "answer": "It can contact that server and request the resource named by the URL.",
+    "source_page": 68,
+    "pdf_page": 78,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-7e03606e6f85",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "In a web request, which is the client and which is the server?",
+    "answer": "The browser acts as the client. The host service that answers the request acts as the server.",
+    "source_page": 69,
+    "pdf_page": 79,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-f65e91b1f729",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "How does the World Wide Web relate to the Internet?",
+    "answer": "The Web is a service on the Internet that provides linked documents and other resources.",
+    "source_page": 70,
+    "pdf_page": 80,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-c915a2e8814c",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is a web browser used for?",
+    "answer": "Retrieving and displaying web resources.",
+    "source_page": 70,
+    "pdf_page": 80,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-d139d9e7920d",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What does a hyperlink make possible on the Web?",
+    "answer": "Following a reference from one resource to another or to another location in the same document.",
+    "source_page": 70,
+    "pdf_page": 80,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-bac6e46a9896",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is FTP used for?",
+    "answer": "Transferring files between networked systems.",
+    "source_page": 71,
+    "pdf_page": 81,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-2a84f3a90d6c",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What does remote access enable?",
+    "answer": "Using or controlling resources on another computer through a network.",
+    "source_page": 71,
+    "pdf_page": 81,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-d3ef5770e800",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is media streaming?",
+    "answer": "Receiving and playing audio or video progressively as it arrives.",
+    "source_page": 72,
+    "pdf_page": 82,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-db89f5c05679",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "How does a search engine help find information?",
+    "answer": "It looks up indexed pages that match a query.",
+    "source_page": 73,
+    "pdf_page": 83,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-f350e7b76798",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What does DNS resolve a hostname to for a typical web connection?",
+    "answer": "An IP address.",
+    "source_page": 73,
+    "pdf_page": 83,
+    "kind": "recall"
+  }
+]

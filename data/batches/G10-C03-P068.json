@@ -1,0 +1,101 @@
+[
+  {
+    "id": "G10-C03-630dd96f8a9c",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "Why must text or pictures be represented digitally inside a computer?",
+    "answer": "The computer stores and processes them as encoded bit patterns.",
+    "source_page": 68,
+    "pdf_page": 76,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-3ab0fc9fa9c8",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What determines the base of a positional number system?",
+    "answer": "The number of distinct digit symbols available.",
+    "source_page": 70,
+    "pdf_page": 78,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-b1ef5ca67051",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What does RGB represent in computer colour displays?",
+    "answer": "Red, green and blue components of a colour.",
+    "source_page": 71,
+    "pdf_page": 79,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-f55771061d7b",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What place value does the 3 have in 3,502 in decimal?",
+    "answer": "Thousands, or 10³. Its contribution to the number is 3,000.",
+    "source_page": 71,
+    "pdf_page": 79,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-3e41aabeea96",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What value does the first digit after the decimal point contribute in 4.62?",
+    "answer": "Six tenths, or 0.6.",
+    "source_page": 73,
+    "pdf_page": 81,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-f992d574f01b",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "Which symbols are valid binary digits?",
+    "answer": "0 and 1.",
+    "source_page": 74,
+    "pdf_page": 82,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-3bb4b8bc6e21",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "Why is 128 invalid as an octal numeral?",
+    "answer": "Octal digits run from 0 to 7.",
+    "source_page": 75,
+    "pdf_page": 83,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-7446d6684703",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What decimal values do hexadecimal A through F stand for?",
+    "answer": "10, 11, 12, 13, 14 and 15 respectively.",
+    "source_page": 76,
+    "pdf_page": 84,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-4e630ee1a166",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What is the place weight of the second hexadecimal digit from the right in an integer?",
+    "answer": "16¹, or 16.",
+    "source_page": 77,
+    "pdf_page": 85,
+    "kind": "recall"
+  }
+]

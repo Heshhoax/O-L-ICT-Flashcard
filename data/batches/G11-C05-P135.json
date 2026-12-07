@@ -1,0 +1,134 @@
+[
+  {
+    "id": "G11-C05-0b346a10131f",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What file extension can be used when saving basic HTML from a plain-text editor?",
+    "answer": ".html.",
+    "source_page": 135,
+    "pdf_page": 145,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-be44865bad83",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What is the role of each of the head and body sections of an HTML document?",
+    "answer": "The head holds metadata such as the page title. The body holds the displayed document content.",
+    "source_page": 137,
+    "pdf_page": 147,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-126c9b73f3bd",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What is an HTML tag pair?",
+    "answer": "An opening and closing tag around content, for example <p>Text</p>.",
+    "source_page": 138,
+    "pdf_page": 148,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-c33c3366363b",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Where are HTML attributes written?",
+    "answer": "Inside the opening or start tag.",
+    "source_page": 139,
+    "pdf_page": 149,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-d0f15b9b82ad",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Identify the attribute and its value in <img src=\"logo.png\">.",
+    "answer": "The attribute is src and its value is logo.png.",
+    "source_page": 139,
+    "pdf_page": 149,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-9700fba4e992",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which element supplies the browser tab title?",
+    "answer": "<title>, inside <head>.",
+    "source_page": 140,
+    "pdf_page": 150,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-09a292b64653",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "In web colours, what does #FF0000 represent?",
+    "answer": "Red. The red channel is at maximum and the green and blue channels are zero.",
+    "source_page": 141,
+    "pdf_page": 151,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-3dacada4fc78",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which legacy HTML element does the textbook use for horizontal centring?",
+    "answer": "<center>. In current web design, use CSS to control alignment.",
+    "source_page": 142,
+    "pdf_page": 152,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-d8c8eb78ec3f",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which heading element has the highest heading level in HTML?",
+    "answer": "<h1>.",
+    "source_page": 143,
+    "pdf_page": 153,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-19be35b12346",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML element inserts an image, and which attribute gives its location?",
+    "answer": "The <img> element uses the src attribute.",
+    "source_page": 144,
+    "pdf_page": 154,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-17a485393808",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What does the alt attribute on an image supply?",
+    "answer": "A text alternative for the image.",
+    "source_page": 144,
+    "pdf_page": 154,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-dbba0e92aa31",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Write HTML that displays school.png with the text alternative School building.",
+    "answer": "<img src=\"school.png\" alt=\"School building\">",
+    "source_page": 144,
+    "pdf_page": 154,
+    "kind": "recall"
+  }
+]

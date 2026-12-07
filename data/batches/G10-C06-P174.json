@@ -1,0 +1,145 @@
+[
+  {
+    "id": "G10-C06-c1b487482729",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What can text wrapping control around an inserted photo?",
+    "answer": "It controls where nearby text flows relative to the photo.",
+    "source_page": 174,
+    "pdf_page": 182,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-c417b70eeec5",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Where should a repeating title appear at the top of every page?",
+    "answer": "In the header.",
+    "source_page": 175,
+    "pdf_page": 183,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-7d274a36675d",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What is the footer used for?",
+    "answer": "Repeating material at the bottom of pages, such as page numbers.",
+    "source_page": 175,
+    "pdf_page": 183,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-f1a3061fe503",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How can a newsletter put a long article into two side-by-side blocks of reading text?",
+    "answer": "Format that section into two columns.",
+    "source_page": 175,
+    "pdf_page": 183,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-a1d76f6aa0c7",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Why use a table rather than hand-spaced text?",
+    "answer": "Rows and columns keep related values consistently aligned.",
+    "source_page": 177,
+    "pdf_page": 185,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-017e0126b591",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How many cells are in an unmerged table with 4 rows and 3 columns?",
+    "answer": "12.",
+    "source_page": 177,
+    "pdf_page": 185,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-ac66213e5bb9",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What does merging table cells do?",
+    "answer": "It combines selected adjacent cells into a single cell.",
+    "source_page": 178,
+    "pdf_page": 186,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-6db4ff7bfb82",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What can a spelling and grammar checker flag?",
+    "answer": "Potential misspellings and grammar problems for review.",
+    "source_page": 179,
+    "pdf_page": 187,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-23935d033ef3",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Why should a student's name flagged by a spell checker be reviewed before accepting a replacement?",
+    "answer": "The name might already be correct even though it is absent from the dictionary.",
+    "source_page": 179,
+    "pdf_page": 187,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-a76cf33efe7f",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Which tool helps find alternative words with a similar meaning?",
+    "answer": "The thesaurus.",
+    "source_page": 180,
+    "pdf_page": 188,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-add76d0c273c",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "When would Replace All be useful?",
+    "answer": "When every occurrence of selected text should change to the same replacement.",
+    "source_page": 181,
+    "pdf_page": 189,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-07ad00be96d8",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What can Print Preview reveal before printing?",
+    "answer": "The page layout, page breaks and placement of content.",
+    "source_page": 182,
+    "pdf_page": 190,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-6ec0d7a3331d",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Which print setting would you change to print only pages 3 to 5?",
+    "answer": "Print range.",
+    "source_page": 183,
+    "pdf_page": 191,
+    "kind": "recall"
+  }
+]

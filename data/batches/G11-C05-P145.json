@@ -1,0 +1,101 @@
+[
+  {
+    "id": "G11-C05-0ff12b4b0ffd",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML element marks a paragraph?",
+    "answer": "<p>.",
+    "source_page": 147,
+    "pdf_page": 157,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f782cd2139ea",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML tag inserts a line break?",
+    "answer": "<br>.",
+    "source_page": 148,
+    "pdf_page": 158,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-ec1e095bad29",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What are the container tags for ordered and unordered HTML lists?",
+    "answer": "<ol> for ordered lists and <ul> for unordered lists. Both use <li> for items.",
+    "source_page": 149,
+    "pdf_page": 159,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-61b09d87913b",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Should steps of a procedure use <ol> or <ul>?",
+    "answer": "<ol>, because their order matters.",
+    "source_page": 149,
+    "pdf_page": 159,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-ecd337583ae3",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML elements define a description list, its terms and its descriptions?",
+    "answer": "<dl>, <dt> and <dd>, respectively.",
+    "source_page": 150,
+    "pdf_page": 160,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-6846be42356f",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML element and attribute create a hyperlink to another page?",
+    "answer": "Use an <a> element with an href attribute.",
+    "source_page": 151,
+    "pdf_page": 161,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-cec6c3c3f366",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Write a link labelled About that opens about.html.",
+    "answer": "<a href=\"about.html\">About</a>",
+    "source_page": 151,
+    "pdf_page": 161,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-9ce2451f0def",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which elements define an HTML table, a row and a normal data cell?",
+    "answer": "<table>, <tr> and <td>, respectively.",
+    "source_page": 153,
+    "pdf_page": 163,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-97382e9a6f63",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Write a table row with two data cells holding A and B.",
+    "answer": "<tr><td>A</td><td>B</td></tr>",
+    "source_page": 153,
+    "pdf_page": 163,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "G11-C04-be4389380d23",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What does a gradient tool create?",
+    "answer": "A gradual change between colours or tones.",
+    "source_page": 91,
+    "pdf_page": 101,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-69c06024f26f",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "How do the Move and Scale tools differ?",
+    "answer": "Move changes position. Scale changes size.",
+    "source_page": 92,
+    "pdf_page": 102,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-085c5ce733e2",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What appears in GIMP's Tool Options area?",
+    "answer": "Settings for the active tool.",
+    "source_page": 93,
+    "pdf_page": 103,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-9c68b1c5e6ea",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why save an editable GIMP project in XCF?",
+    "answer": "It retains editable elements such as layers.",
+    "source_page": 94,
+    "pdf_page": 104,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-9f8257960a5e",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why paste a cut-out image as a new layer?",
+    "answer": "It can be moved or edited separately from other content.",
+    "source_page": 97,
+    "pdf_page": 107,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-d5f2b5023977",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "How do layers help build a composite image?",
+    "answer": "They isolate image elements, making them easier to arrange, edit and reorder.",
+    "source_page": 98,
+    "pdf_page": 108,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-c9a2c126e9a1",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why keep separate text and photo layers in a poster?",
+    "answer": "You can move or edit the text without changing the photo layer.",
+    "source_page": 98,
+    "pdf_page": 108,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-fda33342a34f",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What does reducing layer opacity do?",
+    "answer": "It makes the layer more transparent so lower layers show through.",
+    "source_page": 99,
+    "pdf_page": 109,
+    "kind": "recall"
+  }
+]

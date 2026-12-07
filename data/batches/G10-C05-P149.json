@@ -1,0 +1,57 @@
+[
+  {
+    "id": "G10-C05-24fa88963cd7",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is the extension in report.pdf?",
+    "answer": "pdf, which indicates the expected file type.",
+    "source_page": 149,
+    "pdf_page": 157,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-5df1357ad6c6",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What separates a filename's base name from its extension?",
+    "answer": "A dot, as in notes.txt.",
+    "source_page": 149,
+    "pdf_page": 157,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-2323bc2ed56b",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Which file properties help you locate and date a document?",
+    "answer": "Its stored path and the creation or modification timestamp.",
+    "source_page": 150,
+    "pdf_page": 158,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-9968cc24db13",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is the difference between copy-and-paste and cut-and-paste for a file?",
+    "answer": "Copy creates a second copy. Cut-and-paste moves the file to the destination.",
+    "source_page": 152,
+    "pdf_page": 160,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-0562b2058cc0",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Which keyboard shortcuts cut and paste a selected file?",
+    "answer": "Ctrl+X and Ctrl+V.",
+    "source_page": 152,
+    "pdf_page": 160,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "G10-C07-6e12a904e80a",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What do number formats normally change?",
+    "answer": "How a value is displayed, such as the number of decimal places.",
+    "source_page": 212,
+    "pdf_page": 220,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-424f1004ca2d",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What does 0.25 display as with percentage formatting and zero decimal places?",
+    "answer": "25%.",
+    "source_page": 214,
+    "pdf_page": 222,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-426f1179b756",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which cell format adds a currency symbol to an amount?",
+    "answer": "Currency format.",
+    "source_page": 216,
+    "pdf_page": 224,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-fe67e95c875f",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "How can you display a heading across several neighbouring cells?",
+    "answer": "Merge the cells and centre the heading.",
+    "source_page": 217,
+    "pdf_page": 225,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-e3fda08834f1",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What is the fill handle used for when working with formulas?",
+    "answer": "It copies a formula into adjoining cells and adjusts any relative references.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-be0d204578f7",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =C3 from B2 to C3. What is the copied formula?",
+    "answer": "=D4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-d9546484bca1",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =C3 from B2 to C5. What is the copied formula?",
+    "answer": "=D6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-8793355c8490",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =C3 from B2 to D3. What is the copied formula?",
+    "answer": "=E4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-119b54297f04",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =C3 from B2 to D5. What is the copied formula?",
+    "answer": "=E6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-43436ae84384",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =D3 from B2 to C3. What is the copied formula?",
+    "answer": "=E4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-a01baa41076e",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =D3 from B2 to C5. What is the copied formula?",
+    "answer": "=E6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-e6d0093795e8",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =D3 from B2 to D3. What is the copied formula?",
+    "answer": "=F4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  },
+  {
+    "id": "G10-C07-5159aa1ccf3b",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "In a spreadsheet, copy =D3 from B2 to D5. What is the copied formula?",
+    "answer": "=F6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.",
+    "source_page": 219,
+    "pdf_page": 227,
+    "kind": "practice"
+  }
+]

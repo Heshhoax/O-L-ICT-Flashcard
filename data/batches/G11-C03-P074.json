@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G11-C03-c4eb667c3c0d",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Which two parts appear on either side of @ in an email address?",
+    "answer": "The mailbox's local part and the domain name.",
+    "source_page": 74,
+    "pdf_page": 84,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-5e9ebd20747d",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is an email attachment?",
+    "answer": "A file included with an email message.",
+    "source_page": 75,
+    "pdf_page": 85,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-876823191bc6",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "How do To, Cc and Bcc differ?",
+    "answer": "To names primary recipients. Cc copies visible recipients. Bcc hides copied addresses from other recipients.",
+    "source_page": 76,
+    "pdf_page": 86,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-1cc58eefe345",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Which address field is appropriate for a mass message when recipients should not see one another's addresses?",
+    "answer": "Bcc.",
+    "source_page": 76,
+    "pdf_page": 86,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-a083bf797d13",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What distinguishes instant messaging from traditional email use?",
+    "answer": "It supports a near-real-time back-and-forth exchange.",
+    "source_page": 77,
+    "pdf_page": 87,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-0eb94ace1663",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Name three things needed for a video conference.",
+    "answer": "An Internet connection, conferencing software and equipment such as a webcam or microphone.",
+    "source_page": 78,
+    "pdf_page": 88,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-9c1d42f95eca",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "What is cloud computing?",
+    "answer": "Using computing resources and services delivered over a network.",
+    "source_page": 78,
+    "pdf_page": 88,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-c1d33c07ab05",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "How do IaaS, PaaS and SaaS differ?",
+    "answer": "IaaS provides infrastructure, PaaS provides an application platform, and SaaS provides ready-to-use software.",
+    "source_page": 79,
+    "pdf_page": 89,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-227c7b46971b",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Which service model fits using an online office application?",
+    "answer": "SaaS, or Software as a Service.",
+    "source_page": 79,
+    "pdf_page": 89,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-00b925ea087a",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Which cloud model would provide virtual machines for a team to manage itself?",
+    "answer": "Infrastructure as a Service, or IaaS.",
+    "source_page": 79,
+    "pdf_page": 89,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C03-2690d7eceb43",
+    "grade": 11,
+    "chapter": 3,
+    "topic": "The Internet and the Electronic Mail",
+    "question": "Which cloud model would give a team a managed environment for deploying its own application?",
+    "answer": "Platform as a Service, or PaaS.",
+    "source_page": 79,
+    "pdf_page": 89,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,776 @@
+﻿id,grade,chapter,topic,question,answer,source_page,pdf_page,kind
+G10-C01-0001,10,1,Information and Communication Technology,What is data?,"Raw numbers, words, images or symbols without meaning on their own.",1,9,recall
+G10-C01-0002,10,1,Information and Communication Technology,How is information obtained from data?,By organizing and processing data into a meaningful form.,1,9,recall
+G10-C01-0003,10,1,Information and Communication Technology,Why is information useful?,It supports decisions and conclusions.,2,10,recall
+G10-C01-0005,10,1,Information and Communication Technology,Give three examples of information derived from student marks.,"Total marks, average marks and rank.",2,10,recall
+G10-C01-0006,10,1,Information and Communication Technology,What is a system?,A set of components working together to perform a task.,3,11,recall
+G10-C01-0007,10,1,Information and Communication Technology,What is input?,Data supplied for processing.,3,11,recall
+G10-C01-0008,10,1,Information and Communication Technology,What is output?,The result obtained after processing.,3,11,recall
+G10-C01-0009,10,1,Information and Communication Technology,What are the main functions of an information system?,"Receive, process and store data, and provide results when needed.",3,11,recall
+G10-C01-0010,10,1,Information and Communication Technology,Why is a computer an information system?,It processes input according to instructions and provides information.,3,11,recall
+G10-C01-0011,10,1,Information and Communication Technology,What information can be derived from a national identity card number?,Date of birth and gender.,3,11,recall
+G10-C01-0012,10,1,Information and Communication Technology,What does ATM stand for?,Automatic Teller Machine.,4,12,recall
+G10-C01-0013,10,1,Information and Communication Technology,What is an example of output from an ATM?,Account balance.,4,12,recall
+G10-C01-0014,10,1,Information and Communication Technology,What information can a fingerprint attendance system produce?,Arrival and departure times.,4,12,recall
+G10-C01-0015,10,1,Information and Communication Technology,How can a smartphone use a QR code to obtain information?,Scan the code and connect to the relevant website.,5,13,recall
+G10-C01-0016,10,1,Information and Communication Technology,Give two examples of raw business data.,Purchases and sales.,5,13,recall
+G10-C01-0017,10,1,Information and Communication Technology,How can monthly income comparisons help a business?,Identify low-income areas that may need promotions.,5,13,recall
+G10-C01-0018,10,1,Information and Communication Technology,What are five characteristics of quality information?,"Relevancy, completeness, accuracy, timeliness and cost effectiveness.",6,14,recall
+G10-C01-0019,10,1,Information and Communication Technology,What does relevancy mean?,Information is appropriate to the task or decision.,6,14,recall
+G10-C01-0020,10,1,Information and Communication Technology,What does completeness mean?,All necessary information is included.,6,14,recall
+G10-C01-0021,10,1,Information and Communication Technology,What does accuracy mean?,Information is correct.,6,14,recall
+G10-C01-0022,10,1,Information and Communication Technology,What does timeliness mean?,Information is up to date and available when needed.,6,14,recall
+G10-C01-0023,10,1,Information and Communication Technology,What does cost effectiveness mean?,The benefit of obtaining information justifies its cost.,6,14,recall
+G10-C01-0024,10,1,Information and Communication Technology,Which quality is missing if a doctor receives incorrect patient data?,Accuracy.,6,14,recall
+G10-C01-0025,10,1,Information and Communication Technology,Which quality is missing if a report is out of date?,Timeliness.,6,14,recall
+G10-C01-0026,10,1,Information and Communication Technology,What device scans barcodes at a cashier?,Barcode reader.,6,14,recall
+G10-C01-0027,10,1,Information and Communication Technology,Which code is commonly printed on the back of books?,ISBN code.,6,14,recall
+G10-C01-0028,10,1,Information and Communication Technology,What is communication of information?,Exchanging information between people or systems.,7,15,recall
+G10-C01-0029,10,1,Information and Communication Technology,What does ICT stand for?,Information and Communication Technology.,7,15,recall
+G10-C01-0030,10,1,Information and Communication Technology,What is ICT used for?,Processing data into information and exchanging that information.,7,15,recall
+G10-C01-0031,10,1,Information and Communication Technology,Name four fields that use ICT.,"Education, health, agriculture and transport.",7,15,recall
+G10-C01-0032,10,1,Information and Communication Technology,What is e-Government?,"Government use of ICT to communicate with citizens, organizations and other governments.",8,16,recall
+G10-C01-0033,10,1,Information and Communication Technology,What does G2C mean?,Government to Citizen.,8,16,recall
+G10-C01-0034,10,1,Information and Communication Technology,What does G2B mean?,Government to Business.,8,16,recall
+G10-C01-0035,10,1,Information and Communication Technology,What does G2G mean?,Government to Government.,8,16,recall
+G10-C01-0036,10,1,Information and Communication Technology,What does G2E mean?,Government to Employee.,8,16,recall
+G10-C01-0037,10,1,Information and Communication Technology,Give one example of a G2C service shown in the textbook.,Payment of utility bills.,8,16,recall
+G10-C01-0038,10,1,Information and Communication Technology,Give one example of a G2B service shown in the textbook.,Business registration.,8,16,recall
+G10-C01-0039,10,1,Information and Communication Technology,How does ICT improve access to education?,Learners can obtain knowledge at convenient places and times.,9,17,recall
+G10-C01-0040,10,1,Information and Communication Technology,Give two classroom uses of ICT.,Presentations and videos of experiments.,10,18,recall
+G10-C01-0041,10,1,Information and Communication Technology,What is edutainment?,Educational games or entertainment used for learning.,10,18,recall
+G10-C01-0042,10,1,Information and Communication Technology,What does WBT stand for?,Web Based Training.,10,18,recall
+G10-C01-0043,10,1,Information and Communication Technology,How does WBT benefit students?,"It reduces travel and related expenses, saving time and money.",10,18,recall
+G10-C01-02d4c2ed7366,10,1,Information and Communication Technology,How can a teacher illustrate an experiment that is hard to demonstrate live?,Use an animation or audiovisual demonstration.,11,19,recall
+G10-C01-d9a370d15d66,10,1,Information and Communication Technology,What does LMS stand for?,Learning Management System.,11,19,recall
+G10-C01-de328c420118,10,1,Information and Communication Technology,How does distance learning differ from using a projector in a classroom?,Distance learning can connect teachers and students in different locations. A projector displays material to people in the same room.,11,19,recall
+G10-C01-e7774fd93ebb,10,1,Information and Communication Technology,How does an LMS support a student who missed school?,The student can access learning units remotely and at a suitable time.,12,20,recall
+G10-C01-291f04dd62e3,10,1,Information and Communication Technology,How can school management contribute to an LMS?,It can add learning materials and support access to them.,12,20,recall
+G10-C01-bc9b1e2b1f3e,10,1,Information and Communication Technology,Which ICT system would let a school distribute lesson files and collect student work in one place?,A learning management system.,12,20,recall
+G10-C01-6f31d21f4ea4,10,1,Information and Communication Technology,How can computerized axial tomography help diagnosis?,It produces detailed images of internal body structures that clinicians can examine.,13,21,recall
+G10-C01-5a99f19176b5,10,1,Information and Communication Technology,What does MRI use to produce images of internal organs?,Strong magnetic fields and radio waves.,14,22,recall
+G10-C01-78b2b98a6738,10,1,Information and Communication Technology,What electrical signal does an ECG record?,Electrical activity of the heart.,14,22,recall
+G10-C01-eb030e6d2259,10,1,Information and Communication Technology,What does an EEG record?,Electrical activity of the brain through electrodes on the scalp.,15,23,recall
+G10-C01-757b9b84761b,10,1,Information and Communication Technology,"Which kind of electrical recording would help investigate brain activity, ECG or EEG?",EEG. ECG records cardiac electrical activity.,15,23,recall
+G10-C01-63a9981e26eb,10,1,Information and Communication Technology,What does a blood glucose meter measure?,The glucose level in a sample of blood.,15,23,recall
+G10-C01-c74c48691fa8,10,1,Information and Communication Technology,What is telemedicine?,"Delivering medical consultation, monitoring or related services across a distance through communications technology.",16,24,recall
+G10-C01-932d3f445410,10,1,Information and Communication Technology,How could a specialist at a central hospital advise a remote clinic?,Use a telemedicine link to receive patient information and discuss the case remotely.,16,24,recall
+G10-C01-937dbb5868d7,10,1,Information and Communication Technology,Why monitor a patient remotely at home?,Staff can review readings and decide whether hospital care is needed.,17,25,recall
+G10-C01-523b8f47e4e8,10,1,Information and Communication Technology,How can automated irrigation improve farming?,It supplies water under controlled conditions and can reduce unnecessary watering.,18,26,recall
+G10-C01-67a84cca8fb8,10,1,Information and Communication Technology,What can sensors measure to guide cultivation?,Conditions such as soil moisture and fertility.,19,27,recall
+G10-C01-e75caa3e8a6d,10,1,Information and Communication Technology,How can robots assist large-scale crop production?,"They can monitor growth, record observations and harvest crops.",20,28,recall
+G10-C01-8448ed4524b9,10,1,Information and Communication Technology,How can a farmer watch the farm remotely?,Use network-connected CCTV cameras.,21,29,recall
+G10-C01-c3bfa84373cd,10,1,Information and Communication Technology,What is an ICT application in commercial fishing?,Electronic equipment can help locate fish or navigate to fishing grounds.,21,29,recall
+G10-C01-c582fd3198ce,10,1,Information and Communication Technology,How does automation change manufacturing?,"Machines perform repetitive production steps, reducing manual work and improving consistency.",22,30,recall
+G10-C01-177c84a4908f,10,1,Information and Communication Technology,What expense can video conferencing reduce for a business?,Travel costs for participants meeting from different locations.,23,31,recall
+G10-C01-d0ca807a18ae,10,1,Information and Communication Technology,What is electronic commerce?,"Buying and selling goods or services electronically, such as through an online shop.",24,32,recall
+G10-C01-15d0adcd053d,10,1,Information and Communication Technology,What ICT service lets a traveler reserve a journey without going to a booking counter?,An online reservation system.,24,32,recall
+G10-C01-68b053d883bf,10,1,Information and Communication Technology,How can a parking barrier identify an authorized vehicle automatically?,A sensor reads the vehicle's identification pass and verifies access before opening.,25,33,recall
+G10-C01-1e14ccf055e2,10,1,Information and Communication Technology,Name two ICT-based forms of entertainment.,"Examples include computer games, video streaming, digital photography and listening to digital music.",26,34,recall
+G10-C01-2e32c7b667c0,10,1,Information and Communication Technology,What are two possible social or health drawbacks of excessive computer use?,Isolation and physical inactivity are possible drawbacks.,27,35,recall
+G10-C01-5009f4638a3d,10,1,Information and Communication Technology,Which hardware distinguishes first-generation computers?,Vacuum tubes.,28,36,recall
+G10-C01-c48f89715c72,10,1,Information and Communication Technology,Which hardware distinguishes second-generation computers?,Transistors.,28,36,recall
+G10-C01-81d614cb2f67,10,1,Information and Communication Technology,Which technology distinguishes third-generation computers?,Integrated circuits.,29,37,recall
+G10-C01-680cae4c66c7,10,1,Information and Communication Technology,Which technology distinguishes fourth-generation computers?,Microprocessors using large-scale integration.,29,37,recall
+G10-C01-4b31b8b5480e,10,1,Information and Communication Technology,What technologies are associated with fifth-generation computers in the textbook?,Ultra-large-scale integration and applications of artificial intelligence.,30,38,recall
+G10-C01-6f031e0cf273,10,1,Information and Communication Technology,Why should raw sales counts be grouped by branch before comparing branch performance?,Grouping and summarizing the data produces information that can support the comparison.,31,39,recall
+G10-C02-0796b2f60e7e,10,2,Fundamentals of a computer system,What makes a computer versatile?,"With suitable instructions and equipment, it can perform many different kinds of tasks.",32,40,recall
+G10-C02-6a5fe86ac89c,10,2,Fundamentals of a computer system,What is a key difference between accuracy and speed as computer characteristics?,Accuracy concerns correct results. Speed concerns how quickly the work is completed.,32,40,recall
+G10-C02-ae1785580835,10,2,Fundamentals of a computer system,What kind of computer is designed for extremely demanding scientific calculations?,A supercomputer.,33,41,recall
+G10-C02-5847a6cb7891,10,2,Fundamentals of a computer system,Why are mainframes suitable for large organizations?,They handle large volumes of data and serve many users or terminals.,34,42,recall
+G10-C02-deeabef3f109,10,2,Fundamentals of a computer system,How does a minicomputer compare with a traditional mainframe?,It is historically smaller and generally supports fewer users and a lighter workload.,34,42,recall
+G10-C02-7ab842fe3e5d,10,2,Fundamentals of a computer system,What is a microcomputer?,"A small computer intended mainly for personal use, such as a desktop or laptop.",35,43,recall
+G10-C02-d435e2398396,10,2,Fundamentals of a computer system,How do analog and digital computers differ in the data they handle?,Analog systems work with continuously varying quantities. Digital systems work with discrete values.,35,43,recall
+G10-C02-d7cfa3b59865,10,2,Fundamentals of a computer system,What does a hybrid computer combine?,Analog and digital computing capabilities.,35,43,recall
+G10-C02-7720ef3a255e,10,2,Fundamentals of a computer system,Name four basic functions of a computer system.,"Input, processing, output and storage.",36,44,recall
+G10-C02-2fa4605af7d5,10,2,Fundamentals of a computer system,What does an input device supply to a computer?,Data or instructions.,37,45,recall
+G10-C02-24cb4cf6e06a,10,2,Fundamentals of a computer system,Which input device is most directly suited to entering a written paragraph?,A keyboard.,37,45,recall
+G10-C02-e281d9fa74ed,10,2,Fundamentals of a computer system,Why is a touchscreen both an input and an output device?,It shows information and detects the user's touches.,38,46,recall
+G10-C02-9835e17f96a1,10,2,Fundamentals of a computer system,What pointing device is commonly built into laptops?,A touchpad.,38,46,recall
+G10-C02-26536fd0a4ec,10,2,Fundamentals of a computer system,Which input device converts a paper image into a digital image?,A scanner.,39,47,recall
+G10-C02-2341d53f87ea,10,2,Fundamentals of a computer system,What kind of computer input does a microphone provide?,Audio input.,39,47,recall
+G10-C02-5b6e68a1f3af,10,2,Fundamentals of a computer system,Which technology converts scanned printed characters into editable text?,"Optical character recognition, or OCR.",40,48,recall
+G10-C02-f0f998cff567,10,2,Fundamentals of a computer system,Which technology reads shaded responses on a multiple-choice answer sheet?,"Optical mark recognition, or OMR.",40,48,recall
+G10-C02-24fae4927eb1,10,2,Fundamentals of a computer system,Why is MICR used for bank cheques?,It reads characters printed with magnetic ink.,40,48,recall
+G10-C02-02e70905a832,10,2,Fundamentals of a computer system,Can an ordinary barcode reader turn printed words into editable characters?,No. OCR is the appropriate technology for printed text.,40,48,recall
+G10-C02-48ab7e3cf29c,10,2,Fundamentals of a computer system,What is soft-copy output?,"Output presented electronically, for example on a display.",41,49,recall
+G10-C02-f196c59e7e1f,10,2,Fundamentals of a computer system,What does LCD stand for?,Liquid Crystal Display.,42,50,recall
+G10-C02-310a2a6ded1f,10,2,Fundamentals of a computer system,What produces marks on paper in an impact printer?,A mechanism strikes an inked ribbon against the paper.,43,51,recall
+G10-C02-3fdfb706a47d,10,2,Fundamentals of a computer system,Give an example of an impact printer.,A dot-matrix printer.,43,51,recall
+G10-C02-920b78b711db,10,2,Fundamentals of a computer system,How does a laser printer differ from a dot-matrix printer?,A laser printer uses toner and a non-impact process. A dot-matrix printer strikes an inked ribbon.,44,52,recall
+G10-C02-0596e0b718a1,10,2,Fundamentals of a computer system,How does an inkjet printer form a picture?,It applies tiny droplets of ink to the paper.,44,52,recall
+G10-C02-ef32576336bc,10,2,Fundamentals of a computer system,Why might an architect use a plotter?,To produce precise large drawings such as building plans.,45,53,recall
+G10-C02-26785bb95055,10,2,Fundamentals of a computer system,Which CPU component performs arithmetic and logical operations?,"The ALU, or Arithmetic Logic Unit.",45,53,recall
+G10-C02-055f8b147565,10,2,Fundamentals of a computer system,Which CPU component directs execution and coordinates other components?,The control unit.,45,53,recall
+G10-C02-db642cac6237,10,2,Fundamentals of a computer system,What type of output device is used to play audio to the user?,A speaker or headphones.,45,53,recall
+G10-C02-fdc562168872,10,2,Fundamentals of a computer system,What happens to data in ordinary RAM when power is removed?,The data is lost because RAM is volatile.,46,54,recall
+G10-C02-a0283c433b92,10,2,Fundamentals of a computer system,Why is ROM useful for startup instructions?,It retains its contents when power is removed.,46,54,recall
+G10-C02-b8299afeac13,10,2,Fundamentals of a computer system,Choose RAM or ROM for temporary data being changed by a running program.,"RAM, because it supports reading and writing while programs run.",46,54,recall
+G10-C02-1605796c2bad,10,2,Fundamentals of a computer system,Why is cache memory useful?,It provides fast access to frequently needed data near the CPU.,47,55,recall
+G10-C02-a9d55ee9a40d,10,2,Fundamentals of a computer system,Why is secondary storage needed even when a computer has RAM?,It keeps files and programs when power is off.,47,55,recall
+G10-C02-74796f434fb3,10,2,Fundamentals of a computer system,How does an HDD record data?,It stores data magnetically on rotating platters.,48,56,recall
+G10-C02-102e2305f7cf,10,2,Fundamentals of a computer system,What property of an external HDD allows it to keep a backup after disconnection?,Non-volatile magnetic storage.,48,56,recall
+G10-C02-ed855a44fe2d,10,2,Fundamentals of a computer system,Why is magnetic tape suitable for backup despite slow access?,It provides high capacity and can be read sequentially for backup or restore.,49,57,recall
+G10-C02-1570c3f3e01f,10,2,Fundamentals of a computer system,How are CDs and DVDs read?,An optical drive uses a laser.,49,57,recall
+G10-C02-a5c4ffa8f8bf,10,2,Fundamentals of a computer system,What distinguishes solid-state storage from a traditional hard disk?,Solid-state storage has no moving mechanical parts.,50,58,recall
+G10-C02-4a87aeb9c14c,10,2,Fundamentals of a computer system,Name two removable solid-state storage devices.,A USB flash drive and a memory card.,50,58,recall
+G10-C02-5c375292c18c,10,2,Fundamentals of a computer system,What is a computer port?,A connection interface used to attach a device or connect to another computer.,51,59,recall
+G10-C02-9973a33e0f7a,10,2,Fundamentals of a computer system,What is one typical use of a USB port?,Connecting peripherals or removable storage.,51,59,recall
+G10-C02-f8ff5de88dfe,10,2,Fundamentals of a computer system,Which port commonly carries digital video and audio to a display?,HDMI.,52,60,recall
+G10-C02-f14cb0a30f96,10,2,Fundamentals of a computer system,Which port would normally accept an Ethernet cable with the connector shown as RJ45?,The RJ45 network port.,52,60,recall
+G10-C02-4b9ce49141cd,10,2,Fundamentals of a computer system,What three elements are essential for data communication?,"A sender, a receiver and a transmission medium.",53,61,recall
+G10-C02-be25ddc2262d,10,2,Fundamentals of a computer system,Why might you still encounter a serial port on old equipment?,Older devices such as a modem could connect over a serial interface.,53,61,recall
+G10-C02-d9d08e687e67,10,2,Fundamentals of a computer system,Which transmission mode permits communication only from sender to receiver?,Simplex.,54,62,recall
+G10-C02-7101b76872a4,10,2,Fundamentals of a computer system,Why are two-way walkie-talkies an example of half-duplex?,"Either user can transmit, but both cannot transmit at the same time.",54,62,recall
+G10-C02-2347398d35b8,10,2,Fundamentals of a computer system,Why is a telephone conversation usually full-duplex?,Both parties can send and receive at the same time.,55,63,recall
+G10-C02-dcf57cdb2120,10,2,Fundamentals of a computer system,What distinguishes guided from unguided transmission?,Guided transmission uses a physical path. Unguided transmission travels wirelessly.,55,63,recall
+G10-C02-5893f1b0f74e,10,2,Fundamentals of a computer system,"Is a one-direction television broadcast simplex, half-duplex or full-duplex?","Simplex, since viewers do not transmit back on the broadcast channel.",55,63,recall
+G10-C02-b4b4e2463f9a,10,2,Fundamentals of a computer system,How does fibre-optic cable carry information?,As light signals through optical fibre.,56,64,recall
+G10-C02-5de0ce0064a5,10,2,Fundamentals of a computer system,What does UTP stand for?,Unshielded twisted pair.,56,64,recall
+G10-C02-be5519c117d6,10,2,Fundamentals of a computer system,Give two examples of wireless technologies using radio waves.,Wi-Fi and Bluetooth.,57,65,recall
+G10-C02-db31ba27e219,10,2,Fundamentals of a computer system,Why might an infrared link fail when a solid object blocks the path?,The object can interrupt the path between the infrared transmitter and receiver.,57,65,recall
+G10-C02-a56151fc258d,10,2,Fundamentals of a computer system,What is the purpose of a network interface card?,It provides an interface between a device and the network.,58,66,recall
+G10-C02-76111034b2e3,10,2,Fundamentals of a computer system,What is the role of a switch on a wired LAN?,It connects network devices and forwards traffic toward the appropriate port.,59,67,recall
+G10-C02-e8689afa2e1c,10,2,Fundamentals of a computer system,What connects separate networks and directs packets between them?,A router.,59,67,recall
+G10-C02-4426a0a7cfca,10,2,Fundamentals of a computer system,How does a modem support communication over a telephone line?,It converts digital data into a form suitable for transmission and converts incoming signals back.,60,68,recall
+G10-C02-f985e1484d88,10,2,Fundamentals of a computer system,What is the difference between a client and a server?,A client requests a service or resource. A server responds to those requests.,61,69,recall
+G10-C02-743598c9f5cd,10,2,Fundamentals of a computer system,Which role does a computer play when it retrieves a file from a shared server?,It is the client for that request.,61,69,recall
+G10-C02-b4129fb1117a,10,2,Fundamentals of a computer system,What type of network typically connects computers in one school building?,"A local area network, or LAN.",62,70,recall
+G10-C02-4078b1096cfe,10,2,Fundamentals of a computer system,How do MAN and WAN differ in geographic scope?,A MAN covers a metropolitan area. A WAN spans a wider area.,62,70,recall
+G10-C02-708794e4f0a0,10,2,Fundamentals of a computer system,Which topology links each node to a central device?,Star topology.,63,71,recall
+G10-C02-90bf51b1dff5,10,2,Fundamentals of a computer system,What is a shared backbone in bus topology?,The single main transmission cable to which devices connect.,63,71,recall
+G10-C02-f79a4b3e1c08,10,2,Fundamentals of a computer system,How are devices arranged in a ring topology?,They form a closed loop.,63,71,recall
+G10-C02-1950a0aa85da,10,2,Fundamentals of a computer system,"In a star network, what usually happens if a single workstation cable breaks?",That workstation is disconnected. Other devices can still use the central switch if it is working.,63,71,recall
+G10-C02-57a861e51838,10,2,Fundamentals of a computer system,How does a tree topology combine two other designs?,It connects groups arranged like stars to a backbone in a hierarchy.,64,72,recall
+G10-C02-fe9da2c99bee,10,2,Fundamentals of a computer system,Why can failure of a tree network's shared backbone have a wider effect than one local branch fault?,"The backbone carries traffic between branches, so its failure can isolate multiple groups.",64,72,recall
+G10-C02-8b0920ef098a,10,2,Fundamentals of a computer system,How can networking lower the number of printers an office needs?,Multiple users can share a printer over the network.,65,73,recall
+G10-C02-dd703cdc5784,10,2,Fundamentals of a computer system,Why can a network increase the impact of a security breach?,Shared services and data are reachable from multiple connected devices.,66,74,recall
+G10-C03-630dd96f8a9c,10,3,Data Representation Methods,Why must text or pictures be represented digitally inside a computer?,The computer stores and processes them as encoded bit patterns.,68,76,recall
+G10-C03-3ab0fc9fa9c8,10,3,Data Representation Methods,What determines the base of a positional number system?,The number of distinct digit symbols available.,70,78,recall
+G10-C03-b1ef5ca67051,10,3,Data Representation Methods,What does RGB represent in computer colour displays?,"Red, green and blue components of a colour.",71,79,recall
+G10-C03-f55771061d7b,10,3,Data Representation Methods,"What place value does the 3 have in 3,502 in decimal?","Thousands, or 10³. Its contribution to the number is 3,000.",71,79,recall
+G10-C03-3e41aabeea96,10,3,Data Representation Methods,What value does the first digit after the decimal point contribute in 4.62?,"Six tenths, or 0.6.",73,81,recall
+G10-C03-f992d574f01b,10,3,Data Representation Methods,Which symbols are valid binary digits?,0 and 1.,74,82,recall
+G10-C03-3bb4b8bc6e21,10,3,Data Representation Methods,Why is 128 invalid as an octal numeral?,Octal digits run from 0 to 7.,75,83,recall
+G10-C03-7446d6684703,10,3,Data Representation Methods,What decimal values do hexadecimal A through F stand for?,"10, 11, 12, 13, 14 and 15 respectively.",76,84,recall
+G10-C03-4e630ee1a166,10,3,Data Representation Methods,What is the place weight of the second hexadecimal digit from the right in an integer?,"16¹, or 16.",77,85,recall
+G10-C03-80166d60618f,10,3,Data Representation Methods,Where is the most significant digit of a whole positional numeral?,"At the left, in the place of highest weight.",78,86,recall
+G10-C03-eeb6b739c02c,10,3,Data Representation Methods,What is the ordinary least significant bit of a binary integer?,"The rightmost bit, with a place value of 2⁰.",79,87,recall
+G10-C03-5b8504822f63,10,3,Data Representation Methods,"When converting a decimal integer by repeated division, in what order do you read remainders?",Start with the last remainder and finish with the first.,80,88,recall
+G10-C03-6a7950f24aa6,10,3,Data Representation Methods,Convert 23 (base 10) to base 2.,"10111 (base 2). Read the base-2 division remainders in reverse order: 1, 1, 1, 0, 1 collected from first to last.",80,88,practice
+G10-C03-c4610ceb7711,10,3,Data Representation Methods,Convert 46 (base 10) to base 2.,"101110 (base 2). Read the base-2 division remainders in reverse order: 0, 1, 1, 1, 0, 1 collected from first to last.",80,88,practice
+G10-C03-45e0f4d9438c,10,3,Data Representation Methods,Convert 79 (base 10) to base 2.,"1001111 (base 2). Read the base-2 division remainders in reverse order: 1, 1, 1, 1, 0, 0, 1 collected from first to last.",80,88,practice
+G10-C03-4110e6b409d6,10,3,Data Representation Methods,Convert 128 (base 10) to base 2.,"10000000 (base 2). Read the base-2 division remainders in reverse order: 0, 0, 0, 0, 0, 0, 0, 1 collected from first to last.",80,88,practice
+G10-C03-b346075ce249,10,3,Data Representation Methods,Convert 255 (base 10) to base 2.,"11111111 (base 2). Read the base-2 division remainders in reverse order: 1, 1, 1, 1, 1, 1, 1, 1 collected from first to last.",80,88,practice
+G10-C03-2caedafead40,10,3,Data Representation Methods,Convert 513 (base 10) to base 2.,"1000000001 (base 2). Read the base-2 division remainders in reverse order: 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 collected from first to last.",80,88,practice
+G10-C03-8aa804a79661,10,3,Data Representation Methods,Convert 21 (base 10) to base 8.,"25 (base 8). Read the base-8 division remainders in reverse order: 5, 2 collected from first to last.",81,89,practice
+G10-C03-96e728b60c1f,10,3,Data Representation Methods,Convert 47 (base 10) to base 8.,"57 (base 8). Read the base-8 division remainders in reverse order: 7, 5 collected from first to last.",81,89,practice
+G10-C03-0f5cad40cb83,10,3,Data Representation Methods,Convert 93 (base 10) to base 8.,"135 (base 8). Read the base-8 division remainders in reverse order: 5, 3, 1 collected from first to last.",81,89,practice
+G10-C03-7940831e9d37,10,3,Data Representation Methods,Convert 255 (base 10) to base 8.,"377 (base 8). Read the base-8 division remainders in reverse order: 7, 7, 3 collected from first to last.",81,89,practice
+G10-C03-2a9b4f5ee75e,10,3,Data Representation Methods,Convert 511 (base 10) to base 8.,"777 (base 8). Read the base-8 division remainders in reverse order: 7, 7, 7 collected from first to last.",81,89,practice
+G10-C03-f008b90d161a,10,3,Data Representation Methods,Convert 1025 (base 10) to base 8.,"2001 (base 8). Read the base-8 division remainders in reverse order: 1, 0, 0, 2 collected from first to last.",81,89,practice
+G10-C03-c609111403f7,10,3,Data Representation Methods,Convert 31 (base 10) to base 16.,"1F (base 16). Read the base-16 division remainders in reverse order: F, 1 collected from first to last.",82,90,practice
+G10-C03-1ca0fb9241a8,10,3,Data Representation Methods,Convert 45 (base 10) to base 16.,"2D (base 16). Read the base-16 division remainders in reverse order: D, 2 collected from first to last.",82,90,practice
+G10-C03-f2b648a655cd,10,3,Data Representation Methods,Convert 192 (base 10) to base 16.,"C0 (base 16). Read the base-16 division remainders in reverse order: 0, C collected from first to last.",82,90,practice
+G10-C03-17535fe2557f,10,3,Data Representation Methods,Convert 255 (base 10) to base 16.,"FF (base 16). Read the base-16 division remainders in reverse order: F, F collected from first to last.",82,90,practice
+G10-C03-0fafacd31ccc,10,3,Data Representation Methods,Convert 511 (base 10) to base 16.,"1FF (base 16). Read the base-16 division remainders in reverse order: F, F, 1 collected from first to last.",82,90,practice
+G10-C03-e4f9f2cb085f,10,3,Data Representation Methods,Convert 1024 (base 10) to base 16.,"400 (base 16). Read the base-16 division remainders in reverse order: 0, 0, 4 collected from first to last.",82,90,practice
+G10-C03-fd21cdfd5e14,10,3,Data Representation Methods,How do you evaluate a binary integer in decimal?,Multiply each digit by the corresponding power of two and add the products.,83,91,recall
+G10-C03-fda9aaf75d60,10,3,Data Representation Methods,Convert 1001 (base 2) to base 10.,9 (base 10). 1 × 2^3 + 0 × 2^2 + 0 × 2^1 + 1 × 2^0,83,91,practice
+G10-C03-62568f8cf23a,10,3,Data Representation Methods,Convert 10011 (base 2) to base 10.,19 (base 10). 1 × 2^4 + 0 × 2^3 + 0 × 2^2 + 1 × 2^1 + 1 × 2^0,83,91,practice
+G10-C03-d4c037dc8c6a,10,3,Data Representation Methods,Convert 101010 (base 2) to base 10.,42 (base 10). 1 × 2^5 + 0 × 2^4 + 1 × 2^3 + 0 × 2^2 + 1 × 2^1 + 0 × 2^0,83,91,practice
+G10-C03-0612293a6e11,10,3,Data Representation Methods,Convert 1000011 (base 2) to base 10.,67 (base 10). 1 × 2^6 + 0 × 2^5 + 0 × 2^4 + 0 × 2^3 + 0 × 2^2 + 1 × 2^1 + 1 × 2^0,83,91,practice
+G10-C03-f77e3d3e4257,10,3,Data Representation Methods,Convert 10000001 (base 2) to base 10.,129 (base 10). 1 × 2^7 + 0 × 2^6 + 0 × 2^5 + 0 × 2^4 + 0 × 2^3 + 0 × 2^2 + 0 × 2^1 + 1 × 2^0,83,91,practice
+G10-C03-a6f99840dfd9,10,3,Data Representation Methods,Convert 11011100 (base 2) to base 10.,220 (base 10). 1 × 2^7 + 1 × 2^6 + 0 × 2^5 + 1 × 2^4 + 1 × 2^3 + 1 × 2^2 + 0 × 2^1 + 0 × 2^0,83,91,practice
+G10-C03-55b1ff1579db,10,3,Data Representation Methods,Convert 17 (base 8) to base 10.,15 (base 10). 1 × 8^1 + 7 × 8^0,84,92,practice
+G10-C03-0262ae296fe6,10,3,Data Representation Methods,Convert 47 (base 8) to base 10.,39 (base 10). 4 × 8^1 + 7 × 8^0,84,92,practice
+G10-C03-9da27880a2fc,10,3,Data Representation Methods,Convert 114 (base 8) to base 10.,76 (base 10). 1 × 8^2 + 1 × 8^1 + 4 × 8^0,84,92,practice
+G10-C03-6f4527510212,10,3,Data Representation Methods,Convert 233 (base 8) to base 10.,155 (base 10). 2 × 8^2 + 3 × 8^1 + 3 × 8^0,84,92,practice
+G10-C03-80f1da6598f5,10,3,Data Representation Methods,Convert 455 (base 8) to base 10.,301 (base 10). 4 × 8^2 + 5 × 8^1 + 5 × 8^0,84,92,practice
+G10-C03-dee8b01f20f9,10,3,Data Representation Methods,Convert 704 (base 8) to base 10.,452 (base 10). 7 × 8^2 + 0 × 8^1 + 4 × 8^0,84,92,practice
+G10-C03-2df4c6eac0c5,10,3,Data Representation Methods,Convert 1C (base 16) to base 10.,28 (base 10). 1 × 16^1 + 12 × 16^0,84,92,practice
+G10-C03-fd3c685ea511,10,3,Data Representation Methods,Convert 5B (base 16) to base 10.,91 (base 10). 5 × 16^1 + 11 × 16^0,84,92,practice
+G10-C03-d7de9d7b04c2,10,3,Data Representation Methods,Convert A2 (base 16) to base 10.,162 (base 10). 10 × 16^1 + 2 × 16^0,84,92,practice
+G10-C03-4a2caa18146c,10,3,Data Representation Methods,Convert 106 (base 16) to base 10.,262 (base 10). 1 × 16^2 + 0 × 16^1 + 6 × 16^0,84,92,practice
+G10-C03-aea96e7c458b,10,3,Data Representation Methods,Convert 202 (base 16) to base 10.,514 (base 10). 2 × 16^2 + 0 × 16^1 + 2 × 16^0,84,92,practice
+G10-C03-f105ad1ff920,10,3,Data Representation Methods,Convert 405 (base 16) to base 10.,1029 (base 10). 4 × 16^2 + 0 × 16^1 + 5 × 16^0,84,92,practice
+G10-C03-1399f5b04643,10,3,Data Representation Methods,Why are binary digits grouped in threes for octal conversion?,"Three bits have eight possible combinations, one for each octal digit.",86,94,recall
+G10-C03-c329babd3148,10,3,Data Representation Methods,Convert 10001 (base 2) to base 8.,21 (base 8). Group the bits from the right: 010 001.,86,94,practice
+G10-C03-6c0dd501a120,10,3,Data Representation Methods,Convert 101000 (base 2) to base 8.,50 (base 8). Group the bits from the right: 101 000.,86,94,practice
+G10-C03-579b093af79c,10,3,Data Representation Methods,Convert 1100011 (base 2) to base 8.,143 (base 8). Group the bits from the right: 001 100 011.,86,94,practice
+G10-C03-b936f5f23632,10,3,Data Representation Methods,Convert 10101111 (base 2) to base 8.,257 (base 8). Group the bits from the right: 010 101 111.,86,94,practice
+G10-C03-3d7d16130dea,10,3,Data Representation Methods,Convert 100100000 (base 2) to base 8.,440 (base 8). Group the bits from the right: 100 100 000.,86,94,practice
+G10-C03-a86658b19a1b,10,3,Data Representation Methods,Convert 111110100 (base 2) to base 8.,764 (base 8). Group the bits from the right: 111 110 100.,86,94,practice
+G10-C03-e3c385a246a8,10,3,Data Representation Methods,Why are binary digits grouped in fours for hexadecimal conversion?,"Four bits have 16 possible combinations, one for each hex digit.",87,95,recall
+G10-C03-6126adad94b5,10,3,Data Representation Methods,Convert 1101 (base 2) to base 16.,D (base 16). Group the bits from the right: 1101.,87,95,practice
+G10-C03-9d8b4156bee0,10,3,Data Representation Methods,Convert 100111 (base 2) to base 16.,27 (base 16). Group the bits from the right: 0010 0111.,87,95,practice
+G10-C03-d39d73e5a2cc,10,3,Data Representation Methods,Convert 1001010 (base 2) to base 16.,4A (base 16). Group the bits from the right: 0100 1010.,87,95,practice
+G10-C03-51c332f9dd48,10,3,Data Representation Methods,Convert 11000110 (base 2) to base 16.,C6 (base 16). Group the bits from the right: 1100 0110.,87,95,practice
+G10-C03-0be2dfdac6ce,10,3,Data Representation Methods,Convert 100000001 (base 2) to base 16.,101 (base 16). Group the bits from the right: 0001 0000 0001.,87,95,practice
+G10-C03-55aa4852a553,10,3,Data Representation Methods,Convert 1000001001 (base 2) to base 16.,209 (base 16). Group the bits from the right: 0010 0000 1001.,87,95,practice
+G10-C03-00d1cc143725,10,3,Data Representation Methods,How can you convert octal to hexadecimal without first using decimal?,"Convert octal digits into binary triples, then regroup the bits into hexadecimal quartets from the right.",89,97,recall
+G10-C03-4f6cc3992332,10,3,Data Representation Methods,Convert 15 (base 8) to base 2.,1101 (base 2). Use binary as an intermediate representation: 1101.,89,97,practice
+G10-C03-5fcaf6622838,10,3,Data Representation Methods,Convert 66 (base 8) to base 2.,110110 (base 2). Use binary as an intermediate representation: 110110.,89,97,practice
+G10-C03-3a61189c6b36,10,3,Data Representation Methods,Convert 153 (base 8) to base 2.,1101011 (base 2). Use binary as an intermediate representation: 1101011.,89,97,practice
+G10-C03-2469415fbb2b,10,3,Data Representation Methods,Convert 243 (base 8) to base 2.,10100011 (base 2). Use binary as an intermediate representation: 10100011.,89,97,practice
+G10-C03-c4cc9b61a88d,10,3,Data Representation Methods,Convert 531 (base 8) to base 2.,101011001 (base 2). Use binary as an intermediate representation: 101011001.,89,97,practice
+G10-C03-389b8d149f97,10,3,Data Representation Methods,Convert 752 (base 8) to base 2.,111101010 (base 2). Use binary as an intermediate representation: 111101010.,89,97,practice
+G10-C03-c6a283e29406,10,3,Data Representation Methods,Convert 55 (base 8) to base 16.,2D (base 16). Use binary as an intermediate representation: 101101.,89,97,practice
+G10-C03-36f33b76f9fb,10,3,Data Representation Methods,Convert 175 (base 8) to base 16.,7D (base 16). Use binary as an intermediate representation: 1111101.,89,97,practice
+G10-C03-a11173dbf194,10,3,Data Representation Methods,Convert 307 (base 8) to base 16.,C7 (base 16). Use binary as an intermediate representation: 11000111.,89,97,practice
+G10-C03-5ed916f5f4a9,10,3,Data Representation Methods,Convert 401 (base 8) to base 16.,101 (base 16). Use binary as an intermediate representation: 100000001.,89,97,practice
+G10-C03-45c2fb057ccc,10,3,Data Representation Methods,Convert 767 (base 8) to base 16.,1F7 (base 16). Use binary as an intermediate representation: 111110111.,89,97,practice
+G10-C03-bb8cfe086d9f,10,3,Data Representation Methods,Convert 1411 (base 8) to base 16.,309 (base 16). Use binary as an intermediate representation: 1100001001.,89,97,practice
+G10-C03-7e0824b138ef,10,3,Data Representation Methods,Convert F (base 16) to base 2.,1111 (base 2). Use binary as an intermediate representation: 1111.,90,98,practice
+G10-C03-9db614aaaa47,10,3,Data Representation Methods,Convert 29 (base 16) to base 2.,101001 (base 2). Use binary as an intermediate representation: 101001.,90,98,practice
+G10-C03-158894e44535,10,3,Data Representation Methods,Convert 5F (base 16) to base 2.,1011111 (base 2). Use binary as an intermediate representation: 1011111.,90,98,practice
+G10-C03-6ecfd2bf66de,10,3,Data Representation Methods,Convert AF (base 16) to base 2.,10101111 (base 2). Use binary as an intermediate representation: 10101111.,90,98,practice
+G10-C03-cb935c9a3fc8,10,3,Data Representation Methods,Convert 101 (base 16) to base 2.,100000001 (base 2). Use binary as an intermediate representation: 100000001.,90,98,practice
+G10-C03-2bfebd5c62c6,10,3,Data Representation Methods,Convert 207 (base 16) to base 2.,1000000111 (base 2). Use binary as an intermediate representation: 1000000111.,90,98,practice
+G10-C03-8306b8fd3d95,10,3,Data Representation Methods,Convert 13 (base 16) to base 8.,23 (base 8). Use binary as an intermediate representation: 10011.,91,99,practice
+G10-C03-4ad5ade0c0be,10,3,Data Representation Methods,Convert 30 (base 16) to base 8.,60 (base 8). Use binary as an intermediate representation: 110000.,91,99,practice
+G10-C03-b040fd0b87b6,10,3,Data Representation Methods,Convert 66 (base 16) to base 8.,146 (base 8). Use binary as an intermediate representation: 1100110.,91,99,practice
+G10-C03-1db1b376c9fc,10,3,Data Representation Methods,Convert ED (base 16) to base 8.,355 (base 8). Use binary as an intermediate representation: 11101101.,91,99,practice
+G10-C03-3ba3273946ce,10,3,Data Representation Methods,Convert 1E8 (base 16) to base 8.,750 (base 8). Use binary as an intermediate representation: 111101000.,91,99,practice
+G10-C03-ab91d1642314,10,3,Data Representation Methods,Convert 31F (base 16) to base 8.,1437 (base 8). Use binary as an intermediate representation: 1100011111.,91,99,practice
+G10-C03-2f42dae5bcc4,10,3,Data Representation Methods,How many bits are in a byte?,Eight bits.,92,100,recall
+G10-C03-50762cd0bc45,10,3,Data Representation Methods,Which letter distinguishes byte units from bit units in MB and Mb?,Uppercase B means bytes. Lowercase b means bits.,93,101,recall
+G10-C03-c1e674816bbe,10,3,Data Representation Methods,Why is a 1 GB capacity much greater than 1 MB in the textbook convention?,"Each GB contains 1,024 MB.",93,101,recall
+G10-C03-f78c94a0a564,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 2 KB to bytes.","2,048 bytes. Multiply by 1,024.",93,101,practice
+G10-C03-efd41b655b54,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 5 KB to bytes.","5,120 bytes. Multiply by 1,024.",93,101,practice
+G10-C03-5ce71117f531,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 12 KB to bytes.","12,288 bytes. Multiply by 1,024.",93,101,practice
+G10-C03-6a2268d58e46,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 2 MB to KB.","2,048 KB. Multiply by 1,024.",93,101,practice
+G10-C03-dd2a37ecbfa2,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 5 MB to KB.","5,120 KB. Multiply by 1,024.",93,101,practice
+G10-C03-cd3581d08ae5,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 12 MB to KB.","12,288 KB. Multiply by 1,024.",93,101,practice
+G10-C03-be99d91e73c2,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 2 MB to bytes.","2,097,152 bytes. Multiply by 1,024 twice.",93,101,practice
+G10-C03-4edd4159cf76,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 5 MB to bytes.","5,242,880 bytes. Multiply by 1,024 twice.",93,101,practice
+G10-C03-6e0d269fe5ff,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 12 MB to bytes.","12,582,912 bytes. Multiply by 1,024 twice.",93,101,practice
+G10-C03-9872c156585a,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 2 GB to MB.","2,048 MB. Multiply by 1,024.",93,101,practice
+G10-C03-cc82fe88cf34,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 5 GB to MB.","5,120 MB. Multiply by 1,024.",93,101,practice
+G10-C03-5cc7090ee935,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 12 GB to MB.","12,288 MB. Multiply by 1,024.",93,101,practice
+G10-C03-1112831c2504,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 2 GB to KB.","2,097,152 KB. Multiply by 1,024 twice.",93,101,practice
+G10-C03-07acd0f3565c,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 5 GB to KB.","5,242,880 KB. Multiply by 1,024 twice.",93,101,practice
+G10-C03-c8e604cbbfa0,10,3,Data Representation Methods,"Using the textbook’s 1,024-based units, convert 12 GB to KB.","12,582,912 KB. Multiply by 1,024 twice.",93,101,practice
+G10-C03-e1ff050f776b,10,3,Data Representation Methods,"Which typically has more storage capacity, a CPU register or a hard disk?",A hard disk.,94,102,recall
+G10-C03-0973e7eee384,10,3,Data Representation Methods,"Which is faster to access, cache or an optical disc?",Cache memory.,95,103,recall
+G10-C03-e8795f788c88,10,3,Data Representation Methods,What does BCD allocate to each decimal digit?,Four bits.,97,105,recall
+G10-C03-232859c715c9,10,3,Data Representation Methods,How many values can standard seven-bit ASCII encode?,128 distinct values.,97,105,recall
+G10-C03-81fe3632a1d2,10,3,Data Representation Methods,"Encode decimal 19 in BCD, using spaces between groups.",0001 1001. Encode each decimal digit individually.,97,105,practice
+G10-C03-ac841dc27a73,10,3,Data Representation Methods,"Encode decimal 47 in BCD, using spaces between groups.",0100 0111. Encode each decimal digit individually.,97,105,practice
+G10-C03-8e4b46fdefc4,10,3,Data Representation Methods,"Encode decimal 106 in BCD, using spaces between groups.",0001 0000 0110. Encode each decimal digit individually.,97,105,practice
+G10-C03-8cd437b6abc6,10,3,Data Representation Methods,"Encode decimal 250 in BCD, using spaces between groups.",0010 0101 0000. Encode each decimal digit individually.,97,105,practice
+G10-C03-81060e90cb16,10,3,Data Representation Methods,"Encode decimal 803 in BCD, using spaces between groups.",1000 0000 0011. Encode each decimal digit individually.,97,105,practice
+G10-C03-25905f073e41,10,3,Data Representation Methods,"Encode decimal 1234 in BCD, using spaces between groups.",0001 0010 0011 0100. Encode each decimal digit individually.,97,105,practice
+G10-C03-b472317b6177,10,3,Data Representation Methods,"Encode decimal 5096 in BCD, using spaces between groups.",0101 0000 1001 0110. Encode each decimal digit individually.,97,105,practice
+G10-C03-b239bd23f80b,10,3,Data Representation Methods,"Encode decimal 9018 in BCD, using spaces between groups.",1001 0000 0001 1000. Encode each decimal digit individually.,97,105,practice
+G10-C03-4f217ff1a9dc,10,3,Data Representation Methods,How many byte values are possible in an eight-bit code such as EBCDIC?,256.,98,106,recall
+G10-C03-2c282707ed78,10,3,Data Representation Methods,Why is Unicode important for multilingual text?,"It assigns codes to characters across many writing systems, including Sinhala and Tamil.",99,107,recall
+G10-C03-bdb987cf8a0c,10,3,Data Representation Methods,What is the relationship between RGB values and a pixel's colour?,"A pixel's red, green and blue component values determine its colour in the RGB model.",100,108,recall
+G10-C03-20a6ce1b6fc7,10,3,Data Representation Methods,"Which code uses 7 bits in its standard form, ASCII or EBCDIC?",ASCII.,102,110,recall
+G10-C04-a00d925fb09a,10,4,Logic Gates with Boolean Functions,How do analog and digital signals differ?,Analog signals vary continuously. Digital signals have discrete levels.,108,116,recall
+G10-C04-92815d76da17,10,4,Logic Gates with Boolean Functions,What does a truth table show?,The output for every possible combination of inputs.,109,117,recall
+G10-C04-4a26816f8ad5,10,4,Logic Gates with Boolean Functions,What do 0 and 1 represent in Boolean logic?,False and true respectively.,109,117,recall
+G10-C04-acc02dce0069,10,4,Logic Gates with Boolean Functions,Which three gates are the basic logic gates taught in this chapter?,"AND, OR and NOT.",110,118,recall
+G10-C04-cef85dbf78a1,10,4,Logic Gates with Boolean Functions,When is the output of an AND gate 1?,When all inputs are 1.,110,118,recall
+G10-C04-e5404d121562,10,4,Logic Gates with Boolean Functions,A press operates only when both safety buttons are pressed. Which gate models the rule?,"AND, because both inputs must be true.",110,118,recall
+G10-C04-1e94df9ccf73,10,4,Logic Gates with Boolean Functions,Why can switches in series model AND?,Current flows only if every switch is closed.,111,119,recall
+G10-C04-fb03b1b77c48,10,4,Logic Gates with Boolean Functions,When is the output of an OR gate 0?,Only when all inputs are 0.,113,121,recall
+G10-C04-f3f32d0c1741,10,4,Logic Gates with Boolean Functions,Why can switches in parallel model OR?,Closing any one branch provides a path for current.,114,122,recall
+G10-C04-1cac5b3cda4a,10,4,Logic Gates with Boolean Functions,A freezer alarm should sound when a good-temperature signal is absent. Which gate inverts that signal?,NOT.,115,123,recall
+G10-C04-d2697496e4f4,10,4,Logic Gates with Boolean Functions,What does the NOT operation do?,It reverses the input: 0 becomes 1 and 1 becomes 0.,116,124,recall
+G10-C04-d8ceec21ae1c,10,4,Logic Gates with Boolean Functions,What two basic operations make a NOR gate?,An OR operation followed by NOT.,117,125,recall
+G10-C04-f66b1a75d6d0,10,4,Logic Gates with Boolean Functions,What two basic operations make a NAND gate?,An AND operation followed by NOT.,119,127,recall
+G10-C04-71c2e21ebf84,10,4,Logic Gates with Boolean Functions,What is a NAND gate's output when both inputs are 1?,0.,119,127,recall
+G10-C04-bcbf7cc493d2,10,4,Logic Gates with Boolean Functions,How should intermediate columns be chosen when constructing a truth table for a circuit?,"Use a column for each intermediate gate output, then calculate the final output.",120,128,recall
+G10-C04-63e1681f918e,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for (A AND B) OR C in ABC order 000 through 111.,0 1 0 1 0 1 1 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-d4824279c9ab,10,4,Logic Gates with Boolean Functions,"Evaluate (A AND B) OR C for A=0, B=0, C=1.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-2c9bd64a4749,10,4,Logic Gates with Boolean Functions,"Evaluate (A AND B) OR C for A=1, B=0, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-328fed07376d,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for A AND (B OR C) in ABC order 000 through 111.,0 0 0 0 0 1 1 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-11cf3309f478,10,4,Logic Gates with Boolean Functions,"Evaluate A AND (B OR C) for A=0, B=1, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-1e13bae6d95f,10,4,Logic Gates with Boolean Functions,"Evaluate A AND (B OR C) for A=1, B=0, C=1.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-57d6a28199fc,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for NOT (A AND B) OR C in ABC order 000 through 111.,1 1 1 1 1 1 0 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-0127f596c404,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A AND B) OR C for A=0, B=1, C=1.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-1557a51d814a,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A AND B) OR C for A=1, B=1, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-e13d7eb81250,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for A OR NOT (B OR C) in ABC order 000 through 111.,1 0 0 0 1 1 1 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-c664c3238e13,10,4,Logic Gates with Boolean Functions,"Evaluate A OR NOT (B OR C) for A=1, B=0, C=0.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-cf39ebebdccc,10,4,Logic Gates with Boolean Functions,"Evaluate A OR NOT (B OR C) for A=1, B=1, C=1.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-69930801ab1a,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for NOT (A OR B) AND C in ABC order 000 through 111.,0 1 0 0 0 0 0 0. Work from the innermost gates to the output.,120,128,practice
+G10-C04-17d263232d81,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A OR B) AND C for A=1, B=0, C=1.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-36d13d0c8ef3,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A OR B) AND C for A=0, B=0, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-c72cb253a5a3,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for NOT (A AND B) AND NOT C in ABC order 000 through 111.,1 0 1 0 1 0 0 0. Work from the innermost gates to the output.,120,128,practice
+G10-C04-60643183fd5a,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A AND B) AND NOT C for A=1, B=1, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-2d4dbf7abf05,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A AND B) AND NOT C for A=0, B=0, C=1.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-2afd5271c763,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for (A OR B) AND (A OR C) in ABC order 000 through 111.,0 0 0 1 1 1 1 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-ac18fb3162ea,10,4,Logic Gates with Boolean Functions,"Evaluate (A OR B) AND (A OR C) for A=1, B=1, C=1.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-ec0f80f18b5f,10,4,Logic Gates with Boolean Functions,"Evaluate (A OR B) AND (A OR C) for A=0, B=1, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-4a4efd574350,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for (A AND B) OR (A AND C) in ABC order 000 through 111.,0 0 0 0 0 1 1 1. Work from the innermost gates to the output.,120,128,practice
+G10-C04-1610e6fc64d2,10,4,Logic Gates with Boolean Functions,"Evaluate (A AND B) OR (A AND C) for A=0, B=0, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-1158371d776b,10,4,Logic Gates with Boolean Functions,"Evaluate (A AND B) OR (A AND C) for A=0, B=1, C=1.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-569334e05c67,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for (A OR B) AND NOT A in ABC order 000 through 111.,0 0 1 1 0 0 0 0. Work from the innermost gates to the output.,120,128,practice
+G10-C04-b136ad8ee48a,10,4,Logic Gates with Boolean Functions,"Evaluate (A OR B) AND NOT A for A=0, B=0, C=1.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-2db985b43ea6,10,4,Logic Gates with Boolean Functions,"Evaluate (A OR B) AND NOT A for A=1, B=0, C=0.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-952c878fa15c,10,4,Logic Gates with Boolean Functions,Give the truth-table output sequence for NOT (A OR (B AND C)) in ABC order 000 through 111.,1 1 1 0 0 0 0 0. Work from the innermost gates to the output.,120,128,practice
+G10-C04-7639b10f2e24,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A OR (B AND C)) for A=0, B=1, C=0.",1. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-a295b6280510,10,4,Logic Gates with Boolean Functions,"Evaluate NOT (A OR (B AND C)) for A=1, B=0, C=1.",0. Evaluate any grouped operation before the outer gate.,120,128,practice
+G10-C04-261a8e3e3196,10,4,Logic Gates with Boolean Functions,What is an integrated circuit?,A circuit whose components are fabricated together on a small semiconductor chip.,123,131,recall
+G10-C04-eb1ab8c75b39,10,4,Logic Gates with Boolean Functions,"Which gate suits an alarm triggered by any open window or door, if each open sensor outputs 1?",OR.,125,133,recall
+G10-C04-1e0af5e9b5e0,10,4,Logic Gates with Boolean Functions,"What expression turns on a lamp when a manual switch M is on, or when timer T is active and darkness D is detected?",M OR (T AND D).,127,135,recall
+G10-C04-1164c6bd2b85,10,4,Logic Gates with Boolean Functions,An alarm responds when either of two independent fault sensors outputs 1. What output is expected when both report a fault?,1. OR also outputs 1 when both inputs are active.,128,136,recall
+G10-C05-35c01fb7964e,10,5,Operating Systems,Why does a general-purpose computer need an operating system?,It manages hardware and gives users and applications services for operating the computer.,129,137,recall
+G10-C05-9dec0a863e3f,10,5,Operating Systems,Which three examples of system software are discussed?,"Operating systems, language translators and utility programs.",131,139,recall
+G10-C05-66bd2ac89c0e,10,5,Operating Systems,What distinguishes application software by purpose?,"It helps the user perform a task, such as writing a document or managing records.",132,140,recall
+G10-C05-2c0d06d7840e,10,5,Operating Systems,Classify a language translator and a word processor as system or application software.,A translator is system software. A word processor is application software.,132,140,recall
+G10-C05-cb3de2c1c6bd,10,5,Operating Systems,Give two examples of operating systems.,Examples include Microsoft Windows and Linux.,133,141,recall
+G10-C05-06f01892acc0,10,5,Operating Systems,Which kind of operating system must react to events within required time limits?,A real-time operating system.,134,142,recall
+G10-C05-ed6b6516c55a,10,5,Operating Systems,What makes an operating system multiuser?,"It supports different users using the system, with their access managed separately.",134,142,recall
+G10-C05-1ba12546729e,10,5,Operating Systems,Name four resources or activities managed by an OS.,"Processes, memory, devices and files.",135,143,recall
+G10-C05-383070b9ece9,10,5,Operating Systems,What is a process?,A program in execution.,136,144,recall
+G10-C05-4a7fa2dee55a,10,5,Operating Systems,What is the purpose of process scheduling?,To decide which runnable process receives processor time.,136,144,recall
+G10-C05-4f3253b1fe4d,10,5,Operating Systems,What happens to a program's memory when it closes normally?,The operating system reclaims it for other uses.,137,145,recall
+G10-C05-c7736cbae9c5,10,5,Operating Systems,How do device drivers help an OS?,They let it communicate with and control specific hardware.,138,146,recall
+G10-C05-e95dd7d19d02,10,5,Operating Systems,What is the advantage of organizing files in folders?,It keeps related files together and helps users locate them.,139,147,recall
+G10-C05-1fcb85bf0301,10,5,Operating Systems,"After saving diagrams in a folder called Images inside Projects, what organizational structure have you used?",A folder hierarchy. Images is a subfolder of Projects.,139,147,recall
+G10-C05-385c5ec3e70e,10,5,Operating Systems,How do access permissions help protect files?,"They restrict which users can read, change or otherwise use a file.",141,149,recall
+G10-C05-c5dde04af260,10,5,Operating Systems,How does a CLI accept instructions?,The user types commands.,142,150,recall
+G10-C05-5cfd4797e036,10,5,Operating Systems,How does a GUI differ from a CLI when opening a file?,A GUI lets you use visual controls such as file icons. A CLI uses typed commands.,142,150,recall
+G10-C05-8b8d747c6f52,10,5,Operating Systems,What does WIMP stand for in a graphical interface?,"Windows, icons, menus and pointer.",143,151,recall
+G10-C05-7d7ed481ec78,10,5,Operating Systems,What does a backup utility create?,A copy of data that can be restored after loss or damage.,144,152,recall
+G10-C05-3c66bfb872f0,10,5,Operating Systems,What is a disk partition?,A logical division of a physical storage drive.,144,152,recall
+G10-C05-d6907a775b9a,10,5,Operating Systems,Why should you back up before repartitioning a drive?,Changing partitions can erase or make existing data inaccessible.,145,153,recall
+G10-C05-b9426d9260d9,10,5,Operating Systems,How are mounted storage partitions commonly represented in Linux?,They appear at directories in the file-system hierarchy.,146,154,recall
+G10-C05-a4f5ffac8c57,10,5,Operating Systems,What does hard-drive defragmentation do?,It rearranges scattered file fragments so they can be read with less mechanical head movement.,147,155,recall
+G10-C05-24fa88963cd7,10,5,Operating Systems,What is the extension in report.pdf?,"pdf, which indicates the expected file type.",149,157,recall
+G10-C05-5df1357ad6c6,10,5,Operating Systems,What separates a filename's base name from its extension?,"A dot, as in notes.txt.",149,157,recall
+G10-C05-2323bc2ed56b,10,5,Operating Systems,Which file properties help you locate and date a document?,Its stored path and the creation or modification timestamp.,150,158,recall
+G10-C05-9968cc24db13,10,5,Operating Systems,What is the difference between copy-and-paste and cut-and-paste for a file?,Copy creates a second copy. Cut-and-paste moves the file to the destination.,152,160,recall
+G10-C05-0562b2058cc0,10,5,Operating Systems,Which keyboard shortcuts cut and paste a selected file?,Ctrl+X and Ctrl+V.,152,160,recall
+G10-C06-34c732f51669,10,6,Word Processing,What advantage does a word processor have over a typewriter when correcting a letter?,You can edit the existing text and print it again without retyping the whole letter.,155,163,recall
+G10-C06-f386f1bb314e,10,6,Word Processing,Give one proprietary and one open-source word processor.,"Microsoft Word and LibreOffice Writer, respectively.",156,164,recall
+G10-C06-44360c4b8e1d,10,6,Word Processing,How are tools organized on the Word 2010 Ribbon?,They are grouped under tabs such as Home and Insert.,158,166,recall
+G10-C06-455801c97c46,10,6,Word Processing,What is the purpose of a dialog box launcher on the Ribbon?,It opens additional settings for a command group.,159,167,recall
+G10-C06-9fe3a080f241,10,6,Word Processing,What does a right-pointing arrow next to a Writer menu choice indicate?,The item opens a submenu.,161,169,recall
+G10-C06-0c5a9fae860c,10,6,Word Processing,How does Save As differ from a normal Save on an existing document?,"Save As lets you choose another name, location or format.",163,171,recall
+G10-C06-abb4c3a7026a,10,6,Word Processing,Which page orientation is wider than it is tall?,Landscape.,165,173,recall
+G10-C06-cd7e0e2cedb9,10,6,Word Processing,What is a page margin?,The space between the page edge and the area used for content.,165,173,recall
+G10-C06-c4b556696f7f,10,6,Word Processing,"Which orientation usually suits a narrow letter, portrait or landscape?","Portrait, which is taller than it is wide.",165,173,recall
+G10-C06-301d0c316452,10,6,Word Processing,Can document formatting be applied before and after entering text?,Yes. Set formatting before typing or select existing content to change it.,166,174,recall
+G10-C06-4796e5d245ec,10,6,Word Processing,"How do bold, italic and underline differ?","Bold increases stroke weight, italic slopes or styles the characters, and underline places a line below them.",167,175,recall
+G10-C06-fd759f87dfa2,10,6,Word Processing,What does justified paragraph alignment do?,"It arranges lines to align with both left and right margins, except the last line in normal justification.",168,176,recall
+G10-C06-44e444945284,10,6,Word Processing,Which paragraph alignment would you use for a centered title?,Centre alignment.,168,176,recall
+G10-C06-7fb559c81320,10,6,Word Processing,What makes a hanging indent different from a first-line indent?,A hanging indent sets subsequent lines farther in. A first-line indent moves the first line inward.,169,177,recall
+G10-C06-7e7f381f2054,10,6,Word Processing,How does line spacing differ from paragraph spacing?,Line spacing adjusts the distance between lines. Paragraph spacing controls the gap before or after paragraphs.,169,177,recall
+G10-C06-290a0f09ed1f,10,6,Word Processing,When is a numbered list preferable to bullets?,"When order matters, such as in a set of instructions.",171,179,recall
+G10-C06-cb28a62261b8,10,6,Word Processing,What does paragraph shading change?,It applies a background colour to the selected paragraph.,172,180,recall
+G10-C06-c1b487482729,10,6,Word Processing,What can text wrapping control around an inserted photo?,It controls where nearby text flows relative to the photo.,174,182,recall
+G10-C06-c417b70eeec5,10,6,Word Processing,Where should a repeating title appear at the top of every page?,In the header.,175,183,recall
+G10-C06-7d274a36675d,10,6,Word Processing,What is the footer used for?,"Repeating material at the bottom of pages, such as page numbers.",175,183,recall
+G10-C06-f1a3061fe503,10,6,Word Processing,How can a newsletter put a long article into two side-by-side blocks of reading text?,Format that section into two columns.,175,183,recall
+G10-C06-a1d76f6aa0c7,10,6,Word Processing,Why use a table rather than hand-spaced text?,Rows and columns keep related values consistently aligned.,177,185,recall
+G10-C06-017e0126b591,10,6,Word Processing,How many cells are in an unmerged table with 4 rows and 3 columns?,12.,177,185,recall
+G10-C06-ac66213e5bb9,10,6,Word Processing,What does merging table cells do?,It combines selected adjacent cells into a single cell.,178,186,recall
+G10-C06-6db4ff7bfb82,10,6,Word Processing,What can a spelling and grammar checker flag?,Potential misspellings and grammar problems for review.,179,187,recall
+G10-C06-23935d033ef3,10,6,Word Processing,Why should a student's name flagged by a spell checker be reviewed before accepting a replacement?,The name might already be correct even though it is absent from the dictionary.,179,187,recall
+G10-C06-a76cf33efe7f,10,6,Word Processing,Which tool helps find alternative words with a similar meaning?,The thesaurus.,180,188,recall
+G10-C06-add76d0c273c,10,6,Word Processing,When would Replace All be useful?,When every occurrence of selected text should change to the same replacement.,181,189,recall
+G10-C06-07ad00be96d8,10,6,Word Processing,What can Print Preview reveal before printing?,"The page layout, page breaks and placement of content.",182,190,recall
+G10-C06-6ec0d7a3331d,10,6,Word Processing,Which print setting would you change to print only pages 3 to 5?,Print range.,183,191,recall
+G10-C06-0eb5c393dbe2,10,6,Word Processing,What two inputs are needed for mail merge?,A main document containing placeholders and a data source containing recipient records.,184,192,recall
+G10-C06-858ee8020318,10,6,Word Processing,A school needs 120 certificates with different names but identical wording. What would you use as the data source?,A list or table containing one row per recipient and a column for the name.,184,192,recall
+G10-C06-ac063934a37e,10,6,Word Processing,Why insert merge fields into a letter template?,Each field is replaced with the corresponding value for the current recipient.,185,193,recall
+G10-C06-0ce92ae5a25e,10,6,Word Processing,Why preview merged letters first?,To check that recipient data appears in the intended places.,186,194,recall
+G10-C06-066a74182cec,10,6,Word Processing,What are the usual shortcuts for copy and paste?,"Ctrl+C and Ctrl+V, respectively.",188,196,recall
+G10-C06-c11a10ac2433,10,6,Word Processing,What shortcut reverses the most recent editing action?,Ctrl+Z.,188,196,recall
+G10-C07-f551edc4b32c,10,7,Electronic Spreadsheet,Why is a spreadsheet useful for a household budget?,It organizes amounts into cells and recalculates totals from formulas.,190,198,recall
+G10-C07-592c1bf8be60,10,7,Electronic Spreadsheet,Name one proprietary and one open-source spreadsheet program.,Microsoft Excel and LibreOffice Calc.,191,199,recall
+G10-C07-b59008403922,10,7,Electronic Spreadsheet,What does the Name Box normally show in a spreadsheet?,The address of the active cell.,193,201,recall
+G10-C07-c9d758d16f6c,10,7,Electronic Spreadsheet,What is a worksheet?,A grid of rows and columns used to hold and work with data.,194,202,recall
+G10-C07-0f3d909576bf,10,7,Electronic Spreadsheet,What is the active cell?,The currently selected cell where entered data will go.,195,203,recall
+G10-C07-7f1319805270,10,7,Electronic Spreadsheet,Which column and row are named by the reference D7?,"Column D, row 7.",196,204,recall
+G10-C07-1e8cf3508462,10,7,Electronic Spreadsheet,How is the rectangular range from A2 through C5 written?,A2:C5.,197,205,recall
+G10-C07-59a92f104f8e,10,7,Electronic Spreadsheet,How many cells are in the rectangular spreadsheet range B2:D5?,"12, from 3 columns and 4 rows.",197,205,recall
+G10-C07-88cab9b61c57,10,7,Electronic Spreadsheet,What categories of entries can a spreadsheet cell hold?,"Text labels, values and formulas.",198,206,recall
+G10-C07-a68e3d2f9e20,10,7,Electronic Spreadsheet,Why might a telephone number be stored as text in a worksheet?,"A leading zero is significant, and the number is an identifier rather than a quantity.",199,207,recall
+G10-C07-a7aa1ca84883,10,7,Electronic Spreadsheet,What character begins a spreadsheet formula?,An equals sign (=).,200,208,recall
+G10-C07-68319757bc0d,10,7,Electronic Spreadsheet,"Which operators are used for multiplication, division and powers in formulas?","*, / and ^ respectively.",200,208,recall
+G10-C07-63e46e5ee347,10,7,Electronic Spreadsheet,How can you make spreadsheet addition take priority over multiplication?,Put the addition inside parentheses.,201,209,recall
+G10-C07-65fde563a49f,10,7,Electronic Spreadsheet,What formula multiplies the value in B2 by the value in C2?,=B2*C2,202,210,recall
+G10-C07-aa2a1e888bde,10,7,Electronic Spreadsheet,What happens to a formula result when a referenced cell is updated?,The result recalculates from the new value.,204,212,recall
+G10-C07-2ab9e350ca0f,10,7,Electronic Spreadsheet,What is a spreadsheet function?,A named built-in calculation that takes arguments.,205,213,recall
+G10-C07-0cfceac829c5,10,7,Electronic Spreadsheet,Why use a function for summing 100 cells?,It makes a long calculation shorter and clearer by naming the range once.,205,213,recall
+G10-C07-831983fc4e96,10,7,Electronic Spreadsheet,Which function adds numbers across a cell range?,SUM.,206,214,recall
+G10-C07-089d233cd254,10,7,Electronic Spreadsheet,Which two functions find the arithmetic mean and the largest numeric value?,"AVERAGE and MAX, respectively.",207,215,recall
+G10-C07-206afc19b864,10,7,Electronic Spreadsheet,Which functions find the smallest value and count numeric values?,"MIN and COUNT, respectively.",208,216,recall
+G10-C07-c6c280e164d3,10,7,Electronic Spreadsheet,"Cells A1:A4 contain 7, a text label, 0 and a blank. What does COUNT(A1:A4) return?",2. The numeric values are 7 and 0.,208,216,recall
+G10-C07-6e12a904e80a,10,7,Electronic Spreadsheet,What do number formats normally change?,"How a value is displayed, such as the number of decimal places.",212,220,recall
+G10-C07-424f1004ca2d,10,7,Electronic Spreadsheet,What does 0.25 display as with percentage formatting and zero decimal places?,25%.,214,222,recall
+G10-C07-426f1179b756,10,7,Electronic Spreadsheet,Which cell format adds a currency symbol to an amount?,Currency format.,216,224,recall
+G10-C07-fe67e95c875f,10,7,Electronic Spreadsheet,How can you display a heading across several neighbouring cells?,Merge the cells and centre the heading.,217,225,recall
+G10-C07-e3fda08834f1,10,7,Electronic Spreadsheet,What is the fill handle used for when working with formulas?,It copies a formula into adjoining cells and adjusts any relative references.,219,227,recall
+G10-C07-be0d204578f7,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C3 from B2 to C3. What is the copied formula?",=D4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-d9546484bca1,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C3 from B2 to C5. What is the copied formula?",=D6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-8793355c8490,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C3 from B2 to D3. What is the copied formula?",=E4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-119b54297f04,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C3 from B2 to D5. What is the copied formula?",=E6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-43436ae84384,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D3 from B2 to C3. What is the copied formula?",=E4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-a01baa41076e,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D3 from B2 to C5. What is the copied formula?",=E6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-e6d0093795e8,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D3 from B2 to D3. What is the copied formula?",=F4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-5159aa1ccf3b,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D3 from B2 to D5. What is the copied formula?",=F6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,219,227,practice
+G10-C07-db7cb363af00,10,7,Electronic Spreadsheet,What is fixed in the reference B$3?,Row 3.,220,228,recall
+G10-C07-7250b57e83a4,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C$3 from B2 to C3. What is the copied formula?",=D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-47f5a22d3aa5,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C$3 from B2 to C5. What is the copied formula?",=D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-68c85834682f,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C$3 from B2 to D3. What is the copied formula?",=E$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-e9bc4438912a,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =C$3 from B2 to D5. What is the copied formula?",=E$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-7b0163ec75a2,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D$3 from B2 to C3. What is the copied formula?",=E$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-bc565214a456,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D$3 from B2 to C5. What is the copied formula?",=E$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-0e5dc7ec068b,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D$3 from B2 to D3. What is the copied formula?",=F$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-dac0b21f357c,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =D$3 from B2 to D5. What is the copied formula?",=F$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,220,228,practice
+G10-C07-a7019ca77b02,10,7,Electronic Spreadsheet,What is fixed in the reference $B3?,Column B.,221,229,recall
+G10-C07-2c02bdd699c5,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C3 from B2 to C3. What is the copied formula?",=$C4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-145cfba6efa5,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C3 from B2 to C5. What is the copied formula?",=$C6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-1638d946a11b,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C3 from B2 to D3. What is the copied formula?",=$C4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-bbe93a7301f9,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C3 from B2 to D5. What is the copied formula?",=$C6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-c0e0401e31f1,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D3 from B2 to C3. What is the copied formula?",=$D4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-788321ab70a5,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D3 from B2 to C5. What is the copied formula?",=$D6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-cfc147af9f7b,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D3 from B2 to D3. What is the copied formula?",=$D4. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-28719ff09fcb,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D3 from B2 to D5. What is the copied formula?",=$D6. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,221,229,practice
+G10-C07-ecc222eae2d1,10,7,Electronic Spreadsheet,What is fixed when a formula uses $B$3?,Both the column and the row.,223,231,recall
+G10-C07-d6260e63d0d8,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C$3 from B2 to C3. What is the copied formula?",=$C$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-22a1b798cdd7,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C$3 from B2 to C5. What is the copied formula?",=$C$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-53e4b2ae7b10,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C$3 from B2 to D3. What is the copied formula?",=$C$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-8e75e225b9db,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$C$3 from B2 to D5. What is the copied formula?",=$C$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-27f98e1c87ac,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D$3 from B2 to C3. What is the copied formula?",=$D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-8f8c6db7b767,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D$3 from B2 to C5. What is the copied formula?",=$D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-4e53fee0cf0e,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D$3 from B2 to D3. What is the copied formula?",=$D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-4139ba19702f,10,7,Electronic Spreadsheet,"In a spreadsheet, copy =$D$3 from B2 to D5. What is the copied formula?",=$D$3. Dollar signs fix the following coordinate; relative coordinates shift with the copy.,223,231,practice
+G10-C07-c4fae6047f35,10,7,Electronic Spreadsheet,What chart type shows categories as portions of a whole?,A pie chart.,224,232,recall
+G10-C07-252b48d3e455,10,7,Electronic Spreadsheet,Which chart would help show a gradual month-by-month trend?,A line chart.,224,232,recall
+G10-C07-16ff9bb321af,10,7,Electronic Spreadsheet,What chart type helps compare totals for several named categories?,A column chart.,225,233,recall
+G10-C07-b761b3c9cd5e,10,7,Electronic Spreadsheet,Why label the axes of a chart?,To identify what each axis measures or represents.,226,234,recall
+G10-C07-33d6e3394500,10,7,Electronic Spreadsheet,What formula gives the mean of marks stored in B2 through F2?,=AVERAGE(B2:F2),229,237,recall
+G10-C08-8677c0c3d836,10,8,Electronic Presentations,What is an electronic presentation?,"A set of slides for communicating ideas that may include text, images, sound or video.",231,239,recall
+G10-C08-1a21f1729d6c,10,8,Electronic Presentations,Why should slide text be large and concise?,The audience should be able to read it quickly from a distance.,232,240,recall
+G10-C08-6366522d3c03,10,8,Electronic Presentations,How can you improve a slide that contains a full page of dense text?,"Keep key points on the slide and move detail into speech, notes or a handout.",232,240,recall
+G10-C08-77fe1c1b3dcb,10,8,Electronic Presentations,Why should text contrast with its slide background?,It improves readability.,233,241,recall
+G10-C08-3145844560a7,10,8,Electronic Presentations,Which presentation application is part of LibreOffice?,Impress.,234,242,recall
+G10-C08-8e0e59a3875a,10,8,Electronic Presentations,What can a presenter put in the Notes Pane?,Supporting points or reminders for the speaker.,235,243,recall
+G10-C08-e5603a17203b,10,8,Electronic Presentations,How does Normal view help when building a presentation?,It makes the current slide available for editing.,236,244,recall
+G10-C08-82c30526d01e,10,8,Electronic Presentations,Which view is most convenient for reordering a whole slide deck?,Slide Sorter view.,237,245,recall
+G10-C08-3c9b0004853b,10,8,Electronic Presentations,Which view would you start to check how the audience sees each slide on screen?,Slide Show view.,237,245,recall
+G10-C08-2d25c7cd4524,10,8,Electronic Presentations,How does a transition differ from a slide-object animation?,A transition occurs between slides. An animation affects an object on a slide.,239,247,recall
+G10-C08-1f92faf26a7b,10,8,Electronic Presentations,What does choosing a slide layout control?,The positions and types of placeholders on the slide.,240,248,recall
+G10-C08-b7c72a3ff39f,10,8,Electronic Presentations,Which layout suits a chart with a heading above it?,"A title-and-content layout, with the chart in the content area.",240,248,recall
+G10-C08-603c5739ce7f,10,8,Electronic Presentations,What is the purpose of a title slide?,"To introduce the presentation with its main title and, optionally, a subtitle.",241,249,recall
+G10-C08-d8a65fc9a559,10,8,Electronic Presentations,How does a text placeholder help when building a slide?,It provides a predefined position for typing text.,243,251,recall
+G10-C08-18aec1456776,10,8,Electronic Presentations,What feature lets you recolour an inserted shape?,Its fill formatting control.,244,252,recall
+G10-C08-0e8d0f3d70bf,10,8,Electronic Presentations,How would you improve a slide where decorative images obscure a diagram?,Remove or reposition the decoration so the main diagram is easy to see.,245,253,recall
+G10-C08-f7557241c9d1,10,8,Electronic Presentations,What does animation timing determine?,When an effect starts and how long it runs.,246,254,recall
+G10-C08-99aa9a48a28c,10,8,Electronic Presentations,What are printed presentation handouts used for?,They give the audience copies of slides to refer to.,248,256,recall
+G10-C08-1154e2d82a97,10,8,Electronic Presentations,Why review handout layout before printing a large deck?,You can check readability and choose a practical number of slides per sheet.,248,256,recall
+G10-C08-a85bb8ffc185,10,8,Electronic Presentations,What is green computing concerned with?,"Reducing the environmental impact of computing across design, use and disposal.",249,257,recall
+G10-C08-3f28e659a7c0,10,8,Electronic Presentations,How could slides present green computing actions effectively?,Use a clear heading and examples such as switching off idle devices and responsibly recycling old equipment.,250,258,recall
+G10-C09-3d8148beea8c,10,9,Database,What is a database?,An organized collection of related data.,251,259,recall
+G10-C09-1bfc4de49119,10,9,Database,How can a database improve access to a list of contacts?,"It lets users search, sort or retrieve the desired contact efficiently.",252,260,recall
+G10-C09-c205f55376e1,10,9,Database,What is data redundancy?,Unnecessary repetition of the same data in multiple places.,253,261,recall
+G10-C09-1d9a4ed667ca,10,9,Database,How can a field rule improve data validity?,It limits inputs to values that meet specified requirements.,255,263,recall
+G10-C09-a2113b7b30b9,10,9,Database,What does data consistency mean when several tables refer to the same student?,The information remains in agreement wherever that student is referenced.,255,263,recall
+G10-C09-1f96df4db5a8,10,9,Database,What feature could stop a marks field accepting 120 when the highest possible mark is 100?,A validation rule allowing only values from 0 to 100.,255,263,recall
+G10-C09-5def23343666,10,9,Database,Give one advantage of an electronic database over a paper database.,"It is generally quicker to search, update or copy.",256,264,recall
+G10-C09-ed8a047ff5d3,10,9,Database,What distinguishes a field from a record and a table?,"A field is an attribute, a record is a row of related field values, and a table contains records.",257,265,recall
+G10-C09-29076d5da7e1,10,9,Database,What is a primary key?,A field or set of fields that uniquely identifies each record.,260,268,recall
+G10-C09-1a1808ebcf28,10,9,Database,Why is a first name unsuitable as a Student table's sole primary key?,Different students can share the same name.,260,268,recall
+G10-C09-403ad49ae242,10,9,Database,Why is an accession number a better primary key than book price?,Accession numbers can uniquely identify copies. Multiple books can have the same price.,261,269,recall
+G10-C09-1ba463c731b6,10,9,Database,What is a composite primary key?,A primary key that uses two or more fields together.,262,270,recall
+G10-C09-a2b6222f0d89,10,9,Database,What is the purpose of a foreign key?,It refers to a key in a related table and links their records.,263,271,recall
+G10-C09-73fcc13f52ce,10,9,Database,StudentID identifies each student and appears in several Marks rows. What is StudentID in Marks?,A foreign key to the Student table.,263,271,recall
+G10-C09-7f165e6b4bab,10,9,Database,Why should a student's date of birth be stored once rather than repeated in every marks row?,It reduces duplicated entry and the risk of inconsistent updates.,264,272,recall
+G10-C09-6704aadddb64,10,9,Database,Which field type is appropriate for birth dates?,A date or date/time type.,266,274,recall
+G10-C09-5b80de9b005c,10,9,Database,Which type should store a fee that can contain cents?,A numeric type supporting decimals or a currency type.,266,274,recall
+G10-C09-00bd0a001bba,10,9,Database,What is a DBMS?,"Software used to create, maintain and retrieve information from databases.",267,275,recall
+G10-C09-fda7783901a5,10,9,Database,Give two examples of desktop DBMS software covered by the chapter.,Microsoft Access and LibreOffice Base.,268,276,recall
+G10-C09-cdc9cff81525,10,9,Database,When is a table relationship one-to-one?,"Each record can match at most one record in the other table, in both directions.",270,278,recall
+G10-C09-77541764b8eb,10,9,Database,Why is Student to Marks normally one-to-many across terms?,One student can have many marks rows. Each marks row refers to one student.,271,279,recall
+G10-C09-5d3c4cde81fe,10,9,Database,Students can take several subjects and each subject can have several students. What relationship is this?,Many-to-many.,274,282,recall
+G10-C09-f6fb15437892,10,9,Database,How is a many-to-many relationship represented in a relational design?,Add a junction table holding foreign keys to the two original tables.,275,283,recall
+G10-C09-a8c55d28fe05,10,9,Database,What makes StudentID and SportID a suitable composite key in an enrolment junction table?,Together they identify one unique student–sport pairing if a student joins each sport once.,276,284,recall
+G10-C09-41e6e55a722e,10,9,Database,What does referential integrity protect?,"It prevents foreign-key references from pointing to missing parent records, subject to permitted nulls.",279,287,recall
+G10-C09-043509016155,10,9,Database,When is a database form useful?,When users need a convenient interface to view or enter records.,280,288,recall
+G10-C09-338746f01a4e,10,9,Database,What is one use of a button on a database form?,It can run an operation such as adding a record or navigating to the next record.,282,290,recall
+G10-C09-c267675c8399,10,9,Database,What does a query let you retrieve?,"Selected fields and records meeting specified criteria, from one or more tables.",283,291,recall
+G10-C09-b14c4ddcf3de,10,9,Database,Which database operation answers “Which pupils scored over 75?” without modifying their records?,Run a select query with a criterion of Marks > 75.,283,291,recall
+G10-C09-1088920423a2,10,9,Database,How could a marks query retrieve only records from 2013?,Add a criterion matching the Year field to 2013.,285,293,recall
+G10-C09-8377f1b61429,10,9,Database,What is a calculated query field?,A displayed value derived by an expression from other fields.,286,294,recall
+G10-C09-a3fa5efb5d17,10,9,Database,Which database object is designed for formatted printable output?,A report.,287,295,recall
+G10-C09-a93c1c94952b,10,9,Database,Why might a report group payments by class?,Grouping makes related payments easy to read and lets each class have a subtotal.,288,296,recall
+G10-C09-2cc524265696,10,9,Database,Which aggregate would calculate the total admission fees in a database report?,SUM over the admission fee field.,290,298,recall
+G10-C09-6d61591562f4,10,9,Database,Why is an integer type a poor choice for telephone numbers?,It can drop leading zeros and does not preserve formatting for identifiers.,291,299,recall
+G11-C01-fe146b2a9a65,11,1,Programming,What three things should you identify when analysing a problem for a program?,"The inputs, the process and the required outputs.",1,11,recall
+G11-C01-26388bead200,11,1,Programming,What processing step finds the larger of two unequal values?,Compare them and select the greater value.,3,13,recall
+G11-C01-124856576d29,11,1,Programming,"If the pass threshold is 35 or above, what result should input 35 produce?","Pass, because the boundary value is included.",5,15,recall
+G11-C01-bc9a3df115f7,11,1,Programming,What is an algorithm?,"An ordered, step-by-step method for solving a problem.",6,16,recall
+G11-C01-4b1db5394c5e,11,1,Programming,Which three basic control structures are used in algorithms?,"Sequence, selection and repetition.",7,17,recall
+G11-C01-38b0e025533c,11,1,Programming,What happens in a sequence?,Instructions run in their stated order.,7,17,recall
+G11-C01-1b389567dd90,11,1,Programming,When is selection needed in an algorithm?,When the next action depends on whether a condition is satisfied.,8,18,recall
+G11-C01-85d4776691cd,11,1,Programming,When should an algorithm use repetition?,When it must perform a step or group of steps repeatedly.,9,19,recall
+G11-C01-e2adc70552a5,11,1,Programming,What does a diamond represent in a flowchart?,A decision with branches based on a condition.,10,20,recall
+G11-C01-78e7b467aacc,11,1,Programming,Which flowchart shape represents input or output?,A parallelogram.,10,20,recall
+G11-C01-f61035943df5,11,1,Programming,Which flowchart shape represents a calculation or assignment?,A process rectangle.,10,20,recall
+G11-C01-9d60f4f0bb46,11,1,Programming,What do arrows indicate in a flowchart?,The direction of execution.,10,20,recall
+G11-C01-4cbb8e8e489d,11,1,Programming,Which flowchart symbols are used to indicate the beginning and end?,"Terminator symbols, commonly drawn as ovals or rounded shapes.",10,20,recall
+G11-C01-d2ed992e40b0,11,1,Programming,How can an algorithm decide whether an integer is even?,Check whether the remainder after division by 2 is zero.,11,21,recall
+G11-C01-1124a9fcb6f9,11,1,Programming,How does pseudocode represent a solution?,"It uses structured, readable instructions without requiring a particular programming language.",12,22,recall
+G11-C01-9728464f58e1,11,1,Programming,What processing is needed to give both the perimeter and the area of a rectangle?,"Calculate 2 × (length + width) and length × width, then display both results.",12,22,recall
+G11-C01-2e52a9f32c7c,11,1,Programming,Why initialize a running total to zero?,Zero is the starting value before any items have been added.,14,24,recall
+G11-C01-c36165ce98a5,11,1,Programming,"If Total is 12 and Number is 5, what does Total ← Total + Number do?",It stores 17 in Total and leaves Number unchanged.,15,25,recall
+G11-C01-ca766b78d7a0,11,1,Programming,Why is total_marks a better Pascal identifier than total-marks?,"The underscore is permitted, while the hyphen would be parsed as a minus sign.",18,28,recall
+G11-C01-ce6279b76ba1,11,1,Programming,Why is begin unsuitable as a Pascal variable name?,It is a reserved word.,18,28,recall
+G11-C01-ff2223ac66ed,11,1,Programming,Which Pascal type holds True or False?,Boolean.,19,29,recall
+G11-C01-85aa1ba77567,11,1,Programming,Which Pascal type holds one character?,Char.,19,29,recall
+G11-C01-bb9b611ef502,11,1,Programming,What is the difference between a constant and a variable?,A variable may be assigned new values during execution. A constant has a fixed value.,19,29,recall
+G11-C01-31b513ee53d5,11,1,Programming,Choose Integer or Real for a Pascal value representing an average of 62.5.,"Real, because the value has a fractional part.",19,29,recall
+G11-C01-3217c6e42205,11,1,Programming,How do you declare count as an integer in Pascal?,var count: integer;,20,30,recall
+G11-C01-9ed99b651068,11,1,Programming,Which Pascal operators give the integer quotient and remainder?,DIV gives the integer quotient. MOD gives the remainder.,21,31,recall
+G11-C01-004eb0e5a22c,11,1,Programming,Which Pascal comparison operator means unequal?,<>.,21,31,recall
+G11-C01-ae096ea5235d,11,1,Programming,"What does Pascal evaluate 17 DIV 5 and 17 MOD 5 to, in that order?",3 and 2. 17 = 5 × 3 + 2.,21,31,practice
+G11-C01-603102df871b,11,1,Programming,"What does Pascal evaluate 23 DIV 4 and 23 MOD 4 to, in that order?",5 and 3. 23 = 4 × 5 + 3.,21,31,practice
+G11-C01-6f6a4889e7f0,11,1,Programming,"What does Pascal evaluate 31 DIV 7 and 31 MOD 7 to, in that order?",4 and 3. 31 = 7 × 4 + 3.,21,31,practice
+G11-C01-90fe8878c9d8,11,1,Programming,"What does Pascal evaluate 48 DIV 8 and 48 MOD 8 to, in that order?",6 and 0. 48 = 8 × 6 + 0.,21,31,practice
+G11-C01-8162542f30ee,11,1,Programming,"What does Pascal evaluate 59 DIV 9 and 59 MOD 9 to, in that order?",6 and 5. 59 = 9 × 6 + 5.,21,31,practice
+G11-C01-22d40d3b9176,11,1,Programming,"What does Pascal evaluate 13 DIV 3 and 13 MOD 3 to, in that order?",4 and 1. 13 = 3 × 4 + 1.,21,31,practice
+G11-C01-9d16b92a51b6,11,1,Programming,"What does Pascal evaluate 8 DIV 10 and 8 MOD 10 to, in that order?",0 and 8. 8 = 10 × 0 + 8.,21,31,practice
+G11-C01-6f7533d49b4b,11,1,Programming,"What does Pascal evaluate 10 DIV 10 and 10 MOD 10 to, in that order?",1 and 0. 10 = 10 × 1 + 0.,21,31,practice
+G11-C01-42efeff0f90c,11,1,Programming,"What does Pascal evaluate 54 DIV 16 and 54 MOD 16 to, in that order?",3 and 6. 54 = 16 × 3 + 6.,21,31,practice
+G11-C01-958f0bd4614e,11,1,Programming,"What does Pascal evaluate 122 DIV 15 and 122 MOD 15 to, in that order?",8 and 2. 122 = 15 × 8 + 2.,21,31,practice
+G11-C01-6b569e251db7,11,1,Programming,"What does Pascal evaluate 87 DIV 11 and 87 MOD 11 to, in that order?",7 and 10. 87 = 11 × 7 + 10.,21,31,practice
+G11-C01-1edc4b45b970,11,1,Programming,"What does Pascal evaluate 64 DIV 2 and 64 MOD 2 to, in that order?",32 and 0. 64 = 2 × 32 + 0.,21,31,practice
+G11-C01-d9a7bffc61dc,11,1,Programming,When is an AND expression true?,Only when both operands are true.,22,32,recall
+G11-C01-b26aefbb2933,11,1,Programming,When is a Pascal OR expression false?,When both operands are false.,23,33,recall
+G11-C01-ff504ad85979,11,1,Programming,How can Pascal code make the intended evaluation order explicit?,Use parentheses around subexpressions that should be evaluated together.,24,34,recall
+G11-C01-c9a07f71e76a,11,1,Programming,"In Pascal, what does 2 + 3 * 4 evaluate to?","14, because multiplication takes precedence over addition.",24,34,recall
+G11-C01-f0faa559794d,11,1,Programming,What is the difference between write and writeln?,writeln moves to a new line after the output. write leaves output on the current line.,25,35,recall
+G11-C01-dc095b76eb14,11,1,Programming,How does single-branch if differ from if–else?,A single-branch if does nothing on a false condition. An if–else runs an alternative branch.,26,36,recall
+G11-C01-e7296cc2a3c3,11,1,Programming,What Pascal operator assigns a value to a variable?,:=.,27,37,recall
+G11-C01-2756bca759dd,11,1,Programming,What is a simple boundary test for a program that passes an applicant at age 18 or above?,Test age 17 for the rejected branch and age 18 for the accepted branch.,27,37,recall
+G11-C01-ee02a4272e69,11,1,Programming,When must a Pascal if branch use begin and end?,When multiple statements must execute together as that branch.,28,38,recall
+G11-C01-de26392afa41,11,1,Programming,When is a Pascal case statement especially convenient?,"When choosing among several branches based on a single value, such as a grade code.",29,39,recall
+G11-C01-e2ad6958d367,11,1,Programming,When is a for loop convenient?,When the number or range of iterations is known in advance.,30,40,recall
+G11-C01-e9ca6d28ca40,11,1,Programming,How would you write the Pascal loop header to count from 5 down to 1?,for i := 5 downto 1 do,30,40,recall
+G11-C01-d82b2d64bc63,11,1,Programming,When does a while loop check its condition?,Before each execution of its body.,31,41,recall
+G11-C01-ec82a33666c8,11,1,Programming,Pascal sets total := 0 and runs: for i := 1 to 4 do total := total + 2 * i. What is total?,20. Add 2 + 4 + 6 + 8.,31,41,practice
+G11-C01-9ee54b482dcc,11,1,Programming,Pascal sets total := 0 and runs: for i := 2 to 5 do total := total + 3 * i. What is total?,42. Add 6 + 9 + 12 + 15.,31,41,practice
+G11-C01-b7f3244e592d,11,1,Programming,Pascal sets total := 0 and runs: for i := 4 to 7 do total := total + 2 * i. What is total?,44. Add 8 + 10 + 12 + 14.,31,41,practice
+G11-C01-c6fe4aac6ad3,11,1,Programming,Pascal sets total := 0 and runs: for i := 2 to 6 do total := total + 4 * i. What is total?,80. Add 8 + 12 + 16 + 20 + 24.,31,41,practice
+G11-C01-ce37a03027f3,11,1,Programming,Pascal sets total := 0 and runs: for i := 5 to 8 do total := total + 1 * i. What is total?,26. Add 5 + 6 + 7 + 8.,31,41,practice
+G11-C01-a51a1b1c79df,11,1,Programming,Pascal sets total := 0 and runs: for i := 3 to 7 do total := total + 3 * i. What is total?,75. Add 9 + 12 + 15 + 18 + 21.,31,41,practice
+G11-C01-fedf4441962d,11,1,Programming,Pascal sets total := 0 and runs: for i := 2 to 3 do total := total + 5 * i. What is total?,25. Add 10 + 15.,31,41,practice
+G11-C01-349751570f5a,11,1,Programming,Pascal sets total := 0 and runs: for i := 4 to 9 do total := total + 2 * i. What is total?,78. Add 8 + 10 + 12 + 14 + 16 + 18.,31,41,practice
+G11-C01-cda3ef7491c7,11,1,Programming,"If a Pascal while condition is false at the start, how often does the body run?",Zero times.,32,42,recall
+G11-C01-ad49512db57b,11,1,Programming,Why does repeat–until always execute at least once?,The termination test is evaluated after the body.,33,43,recall
+G11-C01-5f381f4d5898,11,1,Programming,When does Pascal repeat–until exit?,When its until condition becomes true.,33,43,recall
+G11-C01-1db2418d26b5,11,1,Programming,What is a nested control structure?,"One control structure placed inside another, such as a loop inside a selection branch.",34,44,recall
+G11-C01-20deae763250,11,1,Programming,Which control structure is best for scanning every mark in a known-size array?,A counted loop over the valid array indices.,35,45,recall
+G11-C01-981940fb2d78,11,1,Programming,Why use a one-dimensional array for a list of marks?,"It stores values of the same type under one name, with positions identified by index.",36,46,recall
+G11-C01-3f7d1692f037,11,1,Programming,How many elements are in Pascal array[0..4] of integer?,"Five, because both bounds are included.",37,47,recall
+G11-C01-8c4ce357e8c1,11,1,Programming,How many elements does Pascal array[1..12] of integer contain?,12. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-b6d625e57907,11,1,Programming,How many elements does Pascal array[3..6] of integer contain?,4. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-da8d3687d6ce,11,1,Programming,How many elements does Pascal array[0..9] of integer contain?,10. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-2737c3bfa78e,11,1,Programming,How many elements does Pascal array[-2..4] of integer contain?,7. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-946e52151faa,11,1,Programming,How many elements does Pascal array[5..5] of integer contain?,1. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-5e0eaee66cc6,11,1,Programming,How many elements does Pascal array[-8..-3] of integer contain?,6. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-2d23bf354192,11,1,Programming,How many elements does Pascal array[-1..1] of integer contain?,3. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-8099fb375aaa,11,1,Programming,How many elements does Pascal array[2..11] of integer contain?,10. Subtract the lower bound from the upper bound and add 1.,37,47,practice
+G11-C01-fb912d87bd3c,11,1,Programming,"In a Pascal array indexed 0 through 5, which element does A[3] access?",The fourth element.,38,48,recall
+G11-C01-a59896e15401,11,1,Programming,Why split a program into subprograms?,It breaks a larger problem into manageable parts that can be used independently or reused.,39,49,recall
+G11-C01-b9513a498efc,11,1,Programming,"Which is more suitable for a routine that calculates a tax value to use in a larger expression, a function or a procedure?","A function, because it returns a value.",39,49,recall
+G11-C01-e853a2180688,11,1,Programming,What is the difference between a Pascal procedure and a function?,A function returns a value to its caller. A procedure is called to perform actions.,40,50,recall
+G11-C01-b008fa82e7eb,11,1,Programming,How does a Pascal function assign its result in the textbook style?,Assign the result to the function name within its body.,42,52,recall
+G11-C01-fc963871b172,11,1,Programming,What is the difference between machine code and assembly language?,Machine code is encoded in bits and executable by the processor. Assembly represents instructions with mnemonics and needs an assembler.,43,53,recall
+G11-C01-69fc2f35e6a8,11,1,Programming,Why are high-level programming languages easier for people to use?,Their notation abstracts hardware details and expresses operations in a more readable form.,44,54,recall
+G11-C01-ea22b97cbe58,11,1,Programming,What is a programming paradigm?,A general style of organizing and expressing solutions in programs.,45,55,recall
+G11-C01-6864046d8a17,11,1,Programming,How does procedural programming organize a program?,It organizes computations into procedures or routines containing instructions.,46,56,recall
+G11-C01-a41f9cf50208,11,1,Programming,What defines a declarative approach?,It describes the result or logic required without laying out every control-flow step.,46,56,recall
+G11-C01-ac7f1c3d35ca,11,1,Programming,What is a defining idea of object-oriented programming?,A program is organized around objects containing data and associated behaviours.,47,57,recall
+G11-C01-28f4d6a06197,11,1,Programming,How does a class differ from an object?,A class specifies shared properties and methods. An object is a particular instance of that class.,48,58,recall
+G11-C01-5e25454f5db6,11,1,Programming,"In a Student class, give an example of a property and an example of a method.",A student's name can be a property. Calculating the student's average can be a method.,48,58,recall
+G11-C01-2334641e5bca,11,1,Programming,What translator converts assembly language to machine language?,An assembler.,49,59,recall
+G11-C01-21edb4084ca9,11,1,Programming,How do a compiler and interpreter differ in the textbook model?,A compiler translates a program before execution. An interpreter translates and executes statements during execution.,50,60,recall
+G11-C01-d4132ee9bd87,11,1,Programming,What is the difference between a fixed count and a condition-controlled loop?,A fixed-count loop repeats a known number of times. A condition-controlled loop repeats according to a test.,51,61,recall
+G11-C01-60820811ef70,11,1,Programming,Why does a high-level source program generally require a translator?,"The processor executes machine instructions, so source-level instructions must be translated or interpreted.",52,62,recall
+G11-C02-2e9e3f7f767c,11,2,System Development Life Cycle,"In an information system, what is the relationship between input, process and output?",The process transforms the inputs into outputs that serve the system's purpose.,54,64,recall
+G11-C02-5dc5b9ff9dd6,11,2,System Development Life Cycle,"For a library due-date reminder, name one input and one output.",A borrowing record and due date are inputs. A reminder for an upcoming or overdue loan is an output.,54,64,recall
+G11-C02-8e2c269fc481,11,2,System Development Life Cycle,"In a school registration system, what does an admission number help do?",Identify a student record so it can be stored and retrieved.,55,65,recall
+G11-C02-57ee232a0418,11,2,System Development Life Cycle,What benefit does computerizing library loans offer the librarian?,It lets the librarian track current loans and identify overdue items.,56,66,recall
+G11-C02-40a9cfb8b391,11,2,System Development Life Cycle,What are the main stages of the textbook's SDLC?,"Requirements identification, solution design, coding, testing and debugging, deployment, and maintenance.",57,67,recall
+G11-C02-6d259e921c17,11,2,System Development Life Cycle,Name two ways to gather requirements from users.,Interviews and observation are examples.,57,67,recall
+G11-C02-fc5b85b991bd,11,2,System Development Life Cycle,How can questionnaires help requirements gathering?,They collect comparable responses from multiple users that can be analysed together.,58,68,recall
+G11-C02-26c271dbdced,11,2,System Development Life Cycle,What is a main deliverable of the design stage?,"A plan describing how the system will meet requirements, including the needed components.",58,68,recall
+G11-C02-7d29810796f5,11,2,System Development Life Cycle,Why interview the staff who currently do a task before automating it?,"They can describe actual steps, exceptions and needs that the new system must support.",58,68,recall
+G11-C02-f99126dc3c8e,11,2,System Development Life Cycle,How can a prototype help clarify requirements before the system is built?,Users can react to a working mock-up or sample interface and explain what needs changing.,58,68,recall
+G11-C02-42ea112eb11a,11,2,System Development Life Cycle,What does unit testing examine?,An individual component in isolation.,59,69,recall
+G11-C02-ff2810abae89,11,2,System Development Life Cycle,What is the aim of integration testing?,Check that components work correctly when connected.,59,69,recall
+G11-C02-076d62778171,11,2,System Development Life Cycle,What does system testing examine?,The complete integrated system.,59,69,recall
+G11-C02-9e06b74caf2e,11,2,System Development Life Cycle,Which testing level checks whether a form submits data correctly to a separate storage module?,Integration testing.,59,69,recall
+G11-C02-2d880c9e4675,11,2,System Development Life Cycle,Who carries out user acceptance testing and why?,Users or the customer check whether the system meets their agreed needs.,60,70,recall
+G11-C02-d4824d86af6d,11,2,System Development Life Cycle,What happens in a direct changeover?,The old system is replaced by the new one at a chosen cutover time.,60,70,recall
+G11-C02-d96ae280c0b5,11,2,System Development Life Cycle,What is the advantage of parallel changeover?,The old and new systems run together so results can be compared and the old one remains available during transition.,60,70,recall
+G11-C02-202b583547b5,11,2,System Development Life Cycle,A payroll system runs alongside the old one for a month. What deployment strategy is this?,Parallel deployment.,60,70,recall
+G11-C02-7c57051f0ea0,11,2,System Development Life Cycle,What happens in pilot deployment?,The new system is tried in one location or group before a wider rollout.,61,71,recall
+G11-C02-0a33abd8e970,11,2,System Development Life Cycle,What happens in phased deployment?,The new system is introduced in stages.,61,71,recall
+G11-C02-ed776a4d8e40,11,2,System Development Life Cycle,What is one task performed during maintenance?,"Fixing errors, adapting the system to changes or improving it after deployment.",61,71,recall
+G11-C02-ec1940572e32,11,2,System Development Life Cycle,A school office tries a new registration system before every branch adopts it. What deployment method is being used?,Pilot deployment.,61,71,recall
+G11-C02-a0865c1aa5e8,11,2,System Development Life Cycle,Which four SDLC models does the textbook list?,"Waterfall, iterative incremental, prototyping and spiral.",61,71,recall
+G11-C02-359995425413,11,2,System Development Life Cycle,How does the waterfall model organize work?,"The stages are carried out in sequence, with the output of each informing the next.",62,72,recall
+G11-C02-06e367813272,11,2,System Development Life Cycle,How does an iterative incremental model deliver a system?,Successive cycles refine it while successive increments add parts of the solution.,63,73,recall
+G11-C02-b0294619046c,11,2,System Development Life Cycle,Why is iterative delivery useful when requirements could change after early feedback?,Feedback from early versions can inform the design of later increments.,63,73,recall
+G11-C03-1af07122cce0,11,3,The Internet and the Electronic Mail,What is a URL?,An address that identifies how and where to access a resource on a network.,65,75,recall
+G11-C03-7f4d400a1635,11,3,The Internet and the Electronic Mail,"In https://example.org/lessons, identify the scheme, host and path.","The scheme is https, the host is example.org and the path is /lessons.",65,75,recall
+G11-C03-2119310c7251,11,3,The Internet and the Electronic Mail,What is the purpose of an IP address?,It identifies an interface on an IP network so traffic can be delivered.,66,76,recall
+G11-C03-d9e1213061a3,11,3,The Internet and the Electronic Mail,What country is associated with the top-level domain .lk?,Sri Lanka.,67,77,recall
+G11-C03-38ed3c6f584c,11,3,The Internet and the Electronic Mail,What usually happens after a browser has obtained a web server's IP address?,It can contact that server and request the resource named by the URL.,68,78,recall
+G11-C03-7e03606e6f85,11,3,The Internet and the Electronic Mail,"In a web request, which is the client and which is the server?",The browser acts as the client. The host service that answers the request acts as the server.,69,79,recall
+G11-C03-f65e91b1f729,11,3,The Internet and the Electronic Mail,How does the World Wide Web relate to the Internet?,The Web is a service on the Internet that provides linked documents and other resources.,70,80,recall
+G11-C03-c915a2e8814c,11,3,The Internet and the Electronic Mail,What is a web browser used for?,Retrieving and displaying web resources.,70,80,recall
+G11-C03-d139d9e7920d,11,3,The Internet and the Electronic Mail,What does a hyperlink make possible on the Web?,Following a reference from one resource to another or to another location in the same document.,70,80,recall
+G11-C03-bac6e46a9896,11,3,The Internet and the Electronic Mail,What is FTP used for?,Transferring files between networked systems.,71,81,recall
+G11-C03-2a84f3a90d6c,11,3,The Internet and the Electronic Mail,What does remote access enable?,Using or controlling resources on another computer through a network.,71,81,recall
+G11-C03-d3ef5770e800,11,3,The Internet and the Electronic Mail,What is media streaming?,Receiving and playing audio or video progressively as it arrives.,72,82,recall
+G11-C03-db89f5c05679,11,3,The Internet and the Electronic Mail,How does a search engine help find information?,It looks up indexed pages that match a query.,73,83,recall
+G11-C03-f350e7b76798,11,3,The Internet and the Electronic Mail,What does DNS resolve a hostname to for a typical web connection?,An IP address.,73,83,recall
+G11-C03-c4eb667c3c0d,11,3,The Internet and the Electronic Mail,Which two parts appear on either side of @ in an email address?,The mailbox's local part and the domain name.,74,84,recall
+G11-C03-5e9ebd20747d,11,3,The Internet and the Electronic Mail,What is an email attachment?,A file included with an email message.,75,85,recall
+G11-C03-876823191bc6,11,3,The Internet and the Electronic Mail,"How do To, Cc and Bcc differ?",To names primary recipients. Cc copies visible recipients. Bcc hides copied addresses from other recipients.,76,86,recall
+G11-C03-1cc58eefe345,11,3,The Internet and the Electronic Mail,Which address field is appropriate for a mass message when recipients should not see one another's addresses?,Bcc.,76,86,recall
+G11-C03-a083bf797d13,11,3,The Internet and the Electronic Mail,What distinguishes instant messaging from traditional email use?,It supports a near-real-time back-and-forth exchange.,77,87,recall
+G11-C03-0eb94ace1663,11,3,The Internet and the Electronic Mail,Name three things needed for a video conference.,"An Internet connection, conferencing software and equipment such as a webcam or microphone.",78,88,recall
+G11-C03-9c1d42f95eca,11,3,The Internet and the Electronic Mail,What is cloud computing?,Using computing resources and services delivered over a network.,78,88,recall
+G11-C03-c1d33c07ab05,11,3,The Internet and the Electronic Mail,"How do IaaS, PaaS and SaaS differ?","IaaS provides infrastructure, PaaS provides an application platform, and SaaS provides ready-to-use software.",79,89,recall
+G11-C03-227c7b46971b,11,3,The Internet and the Electronic Mail,Which service model fits using an online office application?,"SaaS, or Software as a Service.",79,89,recall
+G11-C03-00b925ea087a,11,3,The Internet and the Electronic Mail,Which cloud model would provide virtual machines for a team to manage itself?,"Infrastructure as a Service, or IaaS.",79,89,recall
+G11-C03-2690d7eceb43,11,3,The Internet and the Electronic Mail,Which cloud model would give a team a managed environment for deploying its own application?,"Platform as a Service, or PaaS.",79,89,recall
+G11-C04-54e208365c70,11,4,Use of Multimedia,What are the two kinds of digital graphic discussed in this chapter?,Still graphics and moving graphics.,81,91,recall
+G11-C04-168623a3d4e3,11,4,Use of Multimedia,What is a pixel in a digital raster image?,One picture element with a particular colour value.,82,92,recall
+G11-C04-f4d9a29666ac,11,4,Use of Multimedia,What does a raster image resolution of 800 × 600 describe?,800 pixels across and 600 pixels down.,82,92,recall
+G11-C04-94f4ace57a77,11,4,Use of Multimedia,Why can enlarging a small raster image make it look pixelated?,The same original pixels cover more area and individual blocks may become visible.,83,93,recall
+G11-C04-7ffc3a32f283,11,4,Use of Multimedia,"How many possible colours can an image represent at n bits per pixel, assuming each bit pattern selects a colour?",2ⁿ colours.,84,94,recall
+G11-C04-1ecf12be5803,11,4,Use of Multimedia,How many distinct colours are available in an indexed graphic at 4 bits per pixel?,"16, since 2⁴ = 16.",84,94,recall
+G11-C04-c5d033cf49a1,11,4,Use of Multimedia,What does DPI measure in printed output?,Dots per inch.,85,95,recall
+G11-C04-53faa0920d6b,11,4,Use of Multimedia,What does CMYK stand for?,"Cyan, magenta, yellow and black.",85,95,recall
+G11-C04-e181c6d6594c,11,4,Use of Multimedia,Which colour model is additive and which is subtractive?,RGB is additive light mixing. CMYK is subtractive ink mixing.,86,96,recall
+G11-C04-d632d26a580a,11,4,Use of Multimedia,What is the distinction between lossy and lossless compression?,Lossy compression discards some information. Lossless compression allows exact recovery of the original data.,87,97,recall
+G11-C04-fdf46598bb96,11,4,Use of Multimedia,Which compression type suits an image that must be reconstructed bit-for-bit?,Lossless compression.,87,97,recall
+G11-C04-090df1c548e6,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 480 × 640 raster at 8 bits/pixel use? Ignore metadata and padding.,"307,200 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-a1987b65556f,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 60 × 80 raster at 24 bits/pixel use? Ignore metadata and padding.,"14,400 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-252f06c82f79,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 128 × 128 raster at 1 bits/pixel use? Ignore metadata and padding.,"2,048 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-048032a4c7c5,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 150 × 200 raster at 4 bits/pixel use? Ignore metadata and padding.,"15,000 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-d7317c45f6c5,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 32 × 24 raster at 16 bits/pixel use? Ignore metadata and padding.,"1,536 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-35963d351077,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 1080 × 1920 raster at 24 bits/pixel use? Ignore metadata and padding.,"6,220,800 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-6dc1c76b818d,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 300 × 400 raster at 8 bits/pixel use? Ignore metadata and padding.,"120,000 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-364606fb2e89,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 20 × 10 raster at 32 bits/pixel use? Ignore metadata and padding.,800 bytes. Multiply width × height × bits per pixel and divide by 8.,87,97,practice
+G11-C04-8517a557392e,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 120 × 160 raster at 4 bits/pixel use? Ignore metadata and padding.,"9,600 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-66639a0dd9b7,11,4,Use of Multimedia,How many uncompressed pixel-data bytes does a 300 × 300 raster at 24 bits/pixel use? Ignore metadata and padding.,"270,000 bytes. Multiply width × height × bits per pixel and divide by 8.",87,97,practice
+G11-C04-c18af64692f2,11,4,Use of Multimedia,Why is a vector graphic suitable for a logo printed at different sizes?,It is described by shapes and curves that can be rendered at new sizes without enlarging fixed pixels.,88,98,recall
+G11-C04-5d357cf52902,11,4,Use of Multimedia,Which graphic type is usually best suited to a photograph?,Raster graphics.,88,98,recall
+G11-C04-0a5e9ea67480,11,4,Use of Multimedia,Give an example of software used to edit raster graphics in this chapter.,GIMP.,89,99,recall
+G11-C04-464e852fdbc7,11,4,Use of Multimedia,What does a selection tool let you do in GIMP?,Restrict an operation to a defined area of a picture.,90,100,recall
+G11-C04-be4389380d23,11,4,Use of Multimedia,What does a gradient tool create?,A gradual change between colours or tones.,91,101,recall
+G11-C04-69c06024f26f,11,4,Use of Multimedia,How do the Move and Scale tools differ?,Move changes position. Scale changes size.,92,102,recall
+G11-C04-085c5ce733e2,11,4,Use of Multimedia,What appears in GIMP's Tool Options area?,Settings for the active tool.,93,103,recall
+G11-C04-9c68b1c5e6ea,11,4,Use of Multimedia,Why save an editable GIMP project in XCF?,It retains editable elements such as layers.,94,104,recall
+G11-C04-9f8257960a5e,11,4,Use of Multimedia,Why paste a cut-out image as a new layer?,It can be moved or edited separately from other content.,97,107,recall
+G11-C04-d5f2b5023977,11,4,Use of Multimedia,How do layers help build a composite image?,"They isolate image elements, making them easier to arrange, edit and reorder.",98,108,recall
+G11-C04-c9a2c126e9a1,11,4,Use of Multimedia,Why keep separate text and photo layers in a poster?,You can move or edit the text without changing the photo layer.,98,108,recall
+G11-C04-fda33342a34f,11,4,Use of Multimedia,What does reducing layer opacity do?,It makes the layer more transparent so lower layers show through.,99,109,recall
+G11-C04-e7d32d7b18a7,11,4,Use of Multimedia,What creates the appearance of movement in an animation?,Showing a sequence of slightly different still frames rapidly.,102,112,recall
+G11-C04-b6239ee0aee9,11,4,Use of Multimedia,What is one function of the timeline in animation software?,It shows frames and when objects appear or change.,104,114,recall
+G11-C04-323886c860d6,11,4,Use of Multimedia,What is an animation stage or work area used for?,Placing and arranging the objects that will appear in the animation.,105,115,recall
+G11-C04-8888055cd100,11,4,Use of Multimedia,Why use separate animation layers?,They allow different objects to be managed and animated independently.,109,119,recall
+G11-C04-09a3bc9a4382,11,4,Use of Multimedia,What does a keyframe specify?,"An important state, such as an object's position, at a particular frame.",111,121,recall
+G11-C04-c977485e2258,11,4,Use of Multimedia,What separates the first and last keyframes in a simple motion animation?,Intermediate frames show the object's changing position over time.,111,121,recall
+G11-C04-0f38b773df3e,11,4,Use of Multimedia,"If an object covers the same distance in more frames at a fixed frame rate, what happens to its average speed?",It moves more slowly because it has more time to travel.,112,122,recall
+G11-C04-0196f366216c,11,4,Use of Multimedia,Which software is used in the chapter for creating and editing sound?,Audacity.,113,123,recall
+G11-C04-515991dcb489,11,4,Use of Multimedia,Which controls start and stop an Audacity recording?,Record starts capture and Stop ends it.,115,125,recall
+G11-C04-6ee92c7c35c3,11,4,Use of Multimedia,What is the difference between saving an editable audio project and exporting audio?,An editable project stores editing state. An export produces a playback file such as WAV or MP3.,116,126,recall
+G11-C04-1c22a6c0233c,11,4,Use of Multimedia,How would you remove an unwanted part of a recording?,"Select the unwanted time segment and delete it, then review the result.",117,127,recall
+G11-C04-6dd542b7cf9d,11,4,Use of Multimedia,What is a video editor's preview pane for?,Reviewing individual media or the assembled video before export.,119,129,recall
+G11-C04-18daf80dae8e,11,4,Use of Multimedia,Which area of a video editor helps arrange clips in their intended playback order?,The storyboard or timeline area.,119,129,recall
+G11-C04-4be1463b35ec,11,4,Use of Multimedia,What is a transition between video clips?,An effect that controls how one clip or image changes to the next.,120,130,recall
+G11-C04-c31ea849daf7,11,4,Use of Multimedia,Why add a caption to a video clip?,To display explanatory or identifying text on screen.,121,131,recall
+G11-C04-fc6f60690d71,11,4,Use of Multimedia,Where would you place text acknowledging the contributors to a short movie?,"In credits, commonly at the end of the movie.",121,131,recall
+G11-C04-e28767102242,11,4,Use of Multimedia,Why keep a video project file after exporting the finished movie?,"It preserves the editable arrangement of the clips, effects and titles.",122,132,recall
+G11-C05-c334edc4df7f,11,5,Web Designing Using Multimedia,Name three purposes for which organizations can create websites.,"Providing information, delivering online services and supporting business activity.",125,135,recall
+G11-C05-f2e95520af04,11,5,Web Designing Using Multimedia,Why identify a website's target audience first?,"The audience's needs and skills determine relevant content, navigation and presentation.",126,136,recall
+G11-C05-701eeb242443,11,5,Web Designing Using Multimedia,How can you learn what potential website users need?,Study similar sites or collect feedback using surveys and interviews.,127,137,recall
+G11-C05-3c6cea4a768a,11,5,Web Designing Using Multimedia,What kinds of content can a multimedia website provide?,"Text, images, video, audio and links are common examples.",128,138,recall
+G11-C05-c837bb2191d1,11,5,Web Designing Using Multimedia,What makes website content effective for readers?,"It is relevant, accurate, easy to find and organized for their needs.",129,139,recall
+G11-C05-16ff38cedde4,11,5,Web Designing Using Multimedia,What is the practical purpose of a search facility in a large content site?,It lets users locate pages using terms without following the full navigation hierarchy.,129,139,recall
+G11-C05-f3d50931ef17,11,5,Web Designing Using Multimedia,Why draw a site map before building pages?,It shows how pages are grouped and connected so navigation can be planned.,130,140,recall
+G11-C05-81e5bc2797f3,11,5,Web Designing Using Multimedia,Why design a website to be easy to update?,Maintainers can keep information accurate and current.,132,142,recall
+G11-C05-319269f99f85,11,5,Web Designing Using Multimedia,What factors should guide the choice of web images or video?,"Relevance, quality, acceptable file size and permission to use the material.",133,143,recall
+G11-C05-fa68c6a0e5bd,11,5,Web Designing Using Multimedia,Why should a site avoid loading a very large image when a smaller one is adequate?,The smaller file uses less bandwidth and usually loads faster.,133,143,recall
+G11-C05-2f6f8d4bffda,11,5,Web Designing Using Multimedia,What does HTML stand for and what is it used for?,HyperText Markup Language. It marks up the structure of web documents.,134,144,recall
+G11-C05-0b346a10131f,11,5,Web Designing Using Multimedia,What file extension can be used when saving basic HTML from a plain-text editor?,.html.,135,145,recall
+G11-C05-be44865bad83,11,5,Web Designing Using Multimedia,What is the role of each of the head and body sections of an HTML document?,The head holds metadata such as the page title. The body holds the displayed document content.,137,147,recall
+G11-C05-126c9b73f3bd,11,5,Web Designing Using Multimedia,What is an HTML tag pair?,"An opening and closing tag around content, for example <p>Text</p>.",138,148,recall
+G11-C05-c33c3366363b,11,5,Web Designing Using Multimedia,Where are HTML attributes written?,Inside the opening or start tag.,139,149,recall
+G11-C05-d0f15b9b82ad,11,5,Web Designing Using Multimedia,"Identify the attribute and its value in <img src=""logo.png"">.",The attribute is src and its value is logo.png.,139,149,recall
+G11-C05-9700fba4e992,11,5,Web Designing Using Multimedia,Which element supplies the browser tab title?,"<title>, inside <head>.",140,150,recall
+G11-C05-09a292b64653,11,5,Web Designing Using Multimedia,"In web colours, what does #FF0000 represent?",Red. The red channel is at maximum and the green and blue channels are zero.,141,151,recall
+G11-C05-3dacada4fc78,11,5,Web Designing Using Multimedia,Which legacy HTML element does the textbook use for horizontal centring?,"<center>. In current web design, use CSS to control alignment.",142,152,recall
+G11-C05-d8c8eb78ec3f,11,5,Web Designing Using Multimedia,Which heading element has the highest heading level in HTML?,<h1>.,143,153,recall
+G11-C05-19be35b12346,11,5,Web Designing Using Multimedia,"Which HTML element inserts an image, and which attribute gives its location?",The <img> element uses the src attribute.,144,154,recall
+G11-C05-17a485393808,11,5,Web Designing Using Multimedia,What does the alt attribute on an image supply?,A text alternative for the image.,144,154,recall
+G11-C05-dbba0e92aa31,11,5,Web Designing Using Multimedia,Write HTML that displays school.png with the text alternative School building.,"<img src=""school.png"" alt=""School building"">",144,154,recall
+G11-C05-0ff12b4b0ffd,11,5,Web Designing Using Multimedia,Which HTML element marks a paragraph?,<p>.,147,157,recall
+G11-C05-f782cd2139ea,11,5,Web Designing Using Multimedia,Which HTML tag inserts a line break?,<br>.,148,158,recall
+G11-C05-ec1e095bad29,11,5,Web Designing Using Multimedia,What are the container tags for ordered and unordered HTML lists?,<ol> for ordered lists and <ul> for unordered lists. Both use <li> for items.,149,159,recall
+G11-C05-61b09d87913b,11,5,Web Designing Using Multimedia,Should steps of a procedure use <ol> or <ul>?,"<ol>, because their order matters.",149,159,recall
+G11-C05-ecd337583ae3,11,5,Web Designing Using Multimedia,"Which HTML elements define a description list, its terms and its descriptions?","<dl>, <dt> and <dd>, respectively.",150,160,recall
+G11-C05-6846be42356f,11,5,Web Designing Using Multimedia,Which HTML element and attribute create a hyperlink to another page?,Use an <a> element with an href attribute.,151,161,recall
+G11-C05-cec6c3c3f366,11,5,Web Designing Using Multimedia,Write a link labelled About that opens about.html.,"<a href=""about.html"">About</a>",151,161,recall
+G11-C05-9ce2451f0def,11,5,Web Designing Using Multimedia,"Which elements define an HTML table, a row and a normal data cell?","<table>, <tr> and <td>, respectively.",153,163,recall
+G11-C05-97382e9a6f63,11,5,Web Designing Using Multimedia,Write a table row with two data cells holding A and B.,<tr><td>A</td><td>B</td></tr>,153,163,recall
+G11-C05-6a0773e1fd10,11,5,Web Designing Using Multimedia,Which tag gives an HTML table a caption?,<caption>.,155,165,recall
+G11-C05-f9fc2569f337,11,5,Web Designing Using Multimedia,Which HTML tag defines a table header cell?,<th>.,156,166,recall
+G11-C05-81bc459bbcce,11,5,Web Designing Using Multimedia,What is a benefit of a visual web editor?,It lets authors create or edit layouts with a visual interface while producing web markup.,157,167,recall
+G11-C05-f59ac9b3ce81,11,5,Web Designing Using Multimedia,How does a dynamic website differ from a static website?,A dynamic site can generate or vary content in response to data or users. A static site typically serves prebuilt files.,160,170,recall
+G11-C05-ecf6174aacd4,11,5,Web Designing Using Multimedia,Which type of site suits fixed pages served as prepared HTML files?,A static site.,160,170,recall
+G11-C05-1d088d005016,11,5,Web Designing Using Multimedia,What does a content management system let a site owner do?,"Create, organize and update website content using editing and publishing tools.",161,171,recall
+G11-C05-f6ecca98297c,11,5,Web Designing Using Multimedia,Give one example of an open-source CMS.,WordPress or Joomla.,162,172,recall
+G11-C05-59e943b70ae7,11,5,Web Designing Using Multimedia,What does a web host provide?,A server or hosting service from which users can access the site's files or application.,163,173,recall
+G11-C05-153edd89aed6,11,5,Web Designing Using Multimedia,What role is responsible for day-to-day upkeep and updates after publication?,Website administrator or maintainer.,163,173,recall
+G11-C05-6d6ea0d94512,11,5,Web Designing Using Multimedia,What is a domain name in website publication?,A human-readable name used to locate the website's network service.,164,174,recall
+G11-C05-7ede165cd2b7,11,5,Web Designing Using Multimedia,What is the role of file transfer when publishing a site?,It moves the site files from the author's computer to the host.,165,175,recall
+G11-C05-dbc41cf21f76,11,5,Web Designing Using Multimedia,Give two routine website maintenance tasks.,Update content and check that links work.,166,176,recall
+G11-C06-683ca751f44b,11,6,ICT and Society,How can ICT help create an animated film?,"Software creates and edits scenes, animation, sound and effects.",169,179,recall
+G11-C06-06b5b6548892,11,6,ICT and Society,What is a simulation game?,A game that imitates aspects of a real or imagined situation in a computer model.,170,180,recall
+G11-C06-a73ca41e9d3a,11,6,ICT and Society,What is data theft?,Taking or copying information without authorization.,171,181,recall
+G11-C06-37998479e3c0,11,6,ICT and Society,Give one example of personally identifiable information discussed in the chapter.,A personal name or telephone number.,171,181,recall
+G11-C06-8de2aee8b147,11,6,ICT and Society,How does copyright apply to a digital work?,"It protects certain rights in the work, such as the right to copy or distribute it, subject to licences and legal exceptions.",172,182,recall
+G11-C06-dcfd5310e6e5,11,6,ICT and Society,What is plagiarism in a school ICT assignment?,Presenting another person's work as your own.,172,182,recall
+G11-C06-9dcc1b868511,11,6,ICT and Society,How can identity theft differ from simply obtaining a leaked record?,"Identity theft involves using someone else's identity, for example to commit fraud.",172,182,recall
+G11-C06-c8c86962adfe,11,6,ICT and Society,How does a UPS protect work during a short power failure?,It supplies temporary power so equipment can continue briefly or shut down safely.,173,183,recall
+G11-C06-8f34c070b254,11,6,ICT and Society,What kind of security control is a locked computer-lab door?,A physical access control.,174,184,recall
+G11-C06-69124e71e01c,11,6,ICT and Society,Why install CCTV in a computer lab?,To monitor activity and retain recordings for later review.,174,184,recall
+G11-C06-9214590b1382,11,6,ICT and Society,What kind of security control is requiring a password to sign in?,A logical access control.,175,185,recall
+G11-C06-8507cbeee1ee,11,6,ICT and Society,A storage drive fails. Which logical protection can recover the lost work?,A previously created backup.,175,185,recall
+G11-C06-54db0ffc36c4,11,6,ICT and Society,How does a worm generally differ from a computer virus?,A worm can spread independently. A virus infects a host file or program.,176,186,recall
+G11-C06-5568c7eae5cf,11,6,ICT and Society,How can a Trojan horse trick a computer user?,It appears legitimate or useful while performing a harmful action.,177,187,recall
+G11-C06-d9c53e68ffaa,11,6,ICT and Society,What does spyware aim to do?,Monitor activity or collect information without informed permission.,177,187,recall
+G11-C06-e8b97c887a03,11,6,ICT and Society,What is adware generally designed to display?,"Advertisements, sometimes intrusive or unwanted.",177,187,recall
+G11-C06-de707681a091,11,6,ICT and Society,Why should antivirus software be kept updated?,Updates help it detect newer threats.,178,188,recall
+G11-C06-6e7e6e687ebf,11,6,ICT and Society,Why use a standard user account rather than an administrator account for everyday work?,It limits the changes that software run by the user can make to the computer.,178,188,recall
+G11-C06-29c152172398,11,6,ICT and Society,Which Sri Lankan computer emergency response organization is identified in the chapter?,Sri Lanka CERT.,179,189,recall
+G11-C06-a9f63d1880b5,11,6,ICT and Society,What is ergonomics in a computer workspace?,The design of equipment and working conditions to suit users and reduce strain.,180,190,recall
+G11-C06-514622b8a632,11,6,ICT and Society,What is one health issue associated with prolonged screen use?,Eye strain is one example.,181,191,recall
+G11-C06-f4f39b1f8a20,11,6,ICT and Society,Name two practices that can reduce discomfort during computer use.,Use a supported neutral posture and take regular breaks.,182,192,recall
+G11-C06-80597d35a10f,11,6,ICT and Society,What is e-waste?,Discarded electrical or electronic equipment and its components.,183,193,recall
+G11-C06-82d407a01d90,11,6,ICT and Society,Why should electronics containing hazardous substances be sent to suitable recyclers?,Responsible handling reduces exposure and prevents contamination of soil or water.,184,194,recall
+G11-C06-38aa9c43e283,11,6,ICT and Society,How can reuse and repair reduce e-waste?,They keep equipment usable for longer and delay disposal.,184,194,recall
+G11-C06-50c07d12f1e7,11,6,ICT and Society,What is the digital divide?,A gap in access to ICT or ability to use it effectively.,185,195,recall
+G11-C06-c267bbb627e5,11,6,ICT and Society,Give two barriers that can contribute to the digital divide.,"Limited access to equipment or connectivity, and lack of digital skills.",185,195,recall
+G11-C06-8a8524b58fba,11,6,ICT and Society,How can digital literacy help bridge the digital divide?,It gives people the knowledge and skills to use digital services effectively.,186,196,recall
+G11-C06-cac612b2f02b,11,6,ICT and Society,How can communities help close the digital divide?,"Provide shared access points, training and local support.",187,197,recall
+G11-C06-4388441445f2,11,6,ICT and Society,What is deskilling when applied to automation?,A reduction in the skilled tasks workers are required to perform as machinery takes over some of those tasks.,187,197,recall
+G11-C06-1492663b7cc2,11,6,ICT and Society,Name a type of employment opportunity created by advances in ICT.,Examples include software development and network administration.,188,198,recall
+G11-C06-482724d5492c,11,6,ICT and Society,What is one example of harmful misuse of social media?,"Cyberbullying, harassment or sharing personal details without permission.",189,199,recall
+G11-C06-530d3499d1c7,11,6,ICT and Society,What is a blog?,"A website or section with regularly published entries, often in a journal-like format.",189,199,recall
+G11-C06-66c7eaac9d00,11,6,ICT and Society,What is one precaution before posting personal information on a social network?,Check who can see the post and avoid publishing sensitive details.,190,200,recall
+G11-C06-5ef00ad37f89,11,6,ICT and Society,How should you handle an unexpected message with a suspicious link?,Avoid opening the link and verify the message through a trusted contact method.,190,200,recall

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "G10-C09-338746f01a4e",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is one use of a button on a database form?",
+    "answer": "It can run an operation such as adding a record or navigating to the next record.",
+    "source_page": 282,
+    "pdf_page": 290,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-c267675c8399",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What does a query let you retrieve?",
+    "answer": "Selected fields and records meeting specified criteria, from one or more tables.",
+    "source_page": 283,
+    "pdf_page": 291,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-b14c4ddcf3de",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Which database operation answers “Which pupils scored over 75?” without modifying their records?",
+    "answer": "Run a select query with a criterion of Marks > 75.",
+    "source_page": 283,
+    "pdf_page": 291,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1088920423a2",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "How could a marks query retrieve only records from 2013?",
+    "answer": "Add a criterion matching the Year field to 2013.",
+    "source_page": 285,
+    "pdf_page": 293,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-8377f1b61429",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is a calculated query field?",
+    "answer": "A displayed value derived by an expression from other fields.",
+    "source_page": 286,
+    "pdf_page": 294,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-a3fa5efb5d17",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Which database object is designed for formatted printable output?",
+    "answer": "A report.",
+    "source_page": 287,
+    "pdf_page": 295,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-a93c1c94952b",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why might a report group payments by class?",
+    "answer": "Grouping makes related payments easy to read and lets each class have a subtotal.",
+    "source_page": 288,
+    "pdf_page": 296,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-2cc524265696",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Which aggregate would calculate the total admission fees in a database report?",
+    "answer": "SUM over the admission fee field.",
+    "source_page": 290,
+    "pdf_page": 298,
+    "kind": "recall"
+  }
+]

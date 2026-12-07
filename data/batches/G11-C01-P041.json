@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G11-C01-b008fa82e7eb",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How does a Pascal function assign its result in the textbook style?",
+    "answer": "Assign the result to the function name within its body.",
+    "source_page": 42,
+    "pdf_page": 52,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-fc963871b172",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is the difference between machine code and assembly language?",
+    "answer": "Machine code is encoded in bits and executable by the processor. Assembly represents instructions with mnemonics and needs an assembler.",
+    "source_page": 43,
+    "pdf_page": 53,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-69fc2f35e6a8",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Why are high-level programming languages easier for people to use?",
+    "answer": "Their notation abstracts hardware details and expresses operations in a more readable form.",
+    "source_page": 44,
+    "pdf_page": 54,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-ea22b97cbe58",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is a programming paradigm?",
+    "answer": "A general style of organizing and expressing solutions in programs.",
+    "source_page": 45,
+    "pdf_page": 55,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-6864046d8a17",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How does procedural programming organize a program?",
+    "answer": "It organizes computations into procedures or routines containing instructions.",
+    "source_page": 46,
+    "pdf_page": 56,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-a41f9cf50208",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What defines a declarative approach?",
+    "answer": "It describes the result or logic required without laying out every control-flow step.",
+    "source_page": 46,
+    "pdf_page": 56,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-ac7f1c3d35ca",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is a defining idea of object-oriented programming?",
+    "answer": "A program is organized around objects containing data and associated behaviours.",
+    "source_page": 47,
+    "pdf_page": 57,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-28f4d6a06197",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How does a class differ from an object?",
+    "answer": "A class specifies shared properties and methods. An object is a particular instance of that class.",
+    "source_page": 48,
+    "pdf_page": 58,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-5e25454f5db6",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "In a Student class, give an example of a property and an example of a method.",
+    "answer": "A student's name can be a property. Calculating the student's average can be a method.",
+    "source_page": 48,
+    "pdf_page": 58,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-2334641e5bca",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What translator converts assembly language to machine language?",
+    "answer": "An assembler.",
+    "source_page": 49,
+    "pdf_page": 59,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-21edb4084ca9",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How do a compiler and interpreter differ in the textbook model?",
+    "answer": "A compiler translates a program before execution. An interpreter translates and executes statements during execution.",
+    "source_page": 50,
+    "pdf_page": 60,
+    "kind": "recall"
+  }
+]

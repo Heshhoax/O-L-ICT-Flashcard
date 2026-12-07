@@ -1,0 +1,156 @@
+[
+  {
+    "id": "G11-C06-de707681a091",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Why should antivirus software be kept updated?",
+    "answer": "Updates help it detect newer threats.",
+    "source_page": 178,
+    "pdf_page": 188,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-6e7e6e687ebf",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Why use a standard user account rather than an administrator account for everyday work?",
+    "answer": "It limits the changes that software run by the user can make to the computer.",
+    "source_page": 178,
+    "pdf_page": 188,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-29c152172398",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Which Sri Lankan computer emergency response organization is identified in the chapter?",
+    "answer": "Sri Lanka CERT.",
+    "source_page": 179,
+    "pdf_page": 189,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-a9f63d1880b5",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is ergonomics in a computer workspace?",
+    "answer": "The design of equipment and working conditions to suit users and reduce strain.",
+    "source_page": 180,
+    "pdf_page": 190,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-514622b8a632",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is one health issue associated with prolonged screen use?",
+    "answer": "Eye strain is one example.",
+    "source_page": 181,
+    "pdf_page": 191,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-f4f39b1f8a20",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Name two practices that can reduce discomfort during computer use.",
+    "answer": "Use a supported neutral posture and take regular breaks.",
+    "source_page": 182,
+    "pdf_page": 192,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-80597d35a10f",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is e-waste?",
+    "answer": "Discarded electrical or electronic equipment and its components.",
+    "source_page": 183,
+    "pdf_page": 193,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-82d407a01d90",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Why should electronics containing hazardous substances be sent to suitable recyclers?",
+    "answer": "Responsible handling reduces exposure and prevents contamination of soil or water.",
+    "source_page": 184,
+    "pdf_page": 194,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-38aa9c43e283",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can reuse and repair reduce e-waste?",
+    "answer": "They keep equipment usable for longer and delay disposal.",
+    "source_page": 184,
+    "pdf_page": 194,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-50c07d12f1e7",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is the digital divide?",
+    "answer": "A gap in access to ICT or ability to use it effectively.",
+    "source_page": 185,
+    "pdf_page": 195,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-c267bbb627e5",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Give two barriers that can contribute to the digital divide.",
+    "answer": "Limited access to equipment or connectivity, and lack of digital skills.",
+    "source_page": 185,
+    "pdf_page": 195,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-8a8524b58fba",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can digital literacy help bridge the digital divide?",
+    "answer": "It gives people the knowledge and skills to use digital services effectively.",
+    "source_page": 186,
+    "pdf_page": 196,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-cac612b2f02b",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can communities help close the digital divide?",
+    "answer": "Provide shared access points, training and local support.",
+    "source_page": 187,
+    "pdf_page": 197,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-4388441445f2",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is deskilling when applied to automation?",
+    "answer": "A reduction in the skilled tasks workers are required to perform as machinery takes over some of those tasks.",
+    "source_page": 187,
+    "pdf_page": 197,
+    "kind": "recall"
+  }
+]

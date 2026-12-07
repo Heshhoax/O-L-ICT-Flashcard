@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G11-C04-09a3bc9a4382",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What does a keyframe specify?",
+    "answer": "An important state, such as an object's position, at a particular frame.",
+    "source_page": 111,
+    "pdf_page": 121,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-c977485e2258",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What separates the first and last keyframes in a simple motion animation?",
+    "answer": "Intermediate frames show the object's changing position over time.",
+    "source_page": 111,
+    "pdf_page": 121,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-0f38b773df3e",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "If an object covers the same distance in more frames at a fixed frame rate, what happens to its average speed?",
+    "answer": "It moves more slowly because it has more time to travel.",
+    "source_page": 112,
+    "pdf_page": 122,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-0196f366216c",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Which software is used in the chapter for creating and editing sound?",
+    "answer": "Audacity.",
+    "source_page": 113,
+    "pdf_page": 123,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-515991dcb489",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Which controls start and stop an Audacity recording?",
+    "answer": "Record starts capture and Stop ends it.",
+    "source_page": 115,
+    "pdf_page": 125,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-6ee92c7c35c3",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What is the difference between saving an editable audio project and exporting audio?",
+    "answer": "An editable project stores editing state. An export produces a playback file such as WAV or MP3.",
+    "source_page": 116,
+    "pdf_page": 126,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-1c22a6c0233c",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "How would you remove an unwanted part of a recording?",
+    "answer": "Select the unwanted time segment and delete it, then review the result.",
+    "source_page": 117,
+    "pdf_page": 127,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-6dd542b7cf9d",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What is a video editor's preview pane for?",
+    "answer": "Reviewing individual media or the assembled video before export.",
+    "source_page": 119,
+    "pdf_page": 129,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-18daf80dae8e",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Which area of a video editor helps arrange clips in their intended playback order?",
+    "answer": "The storyboard or timeline area.",
+    "source_page": 119,
+    "pdf_page": 129,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-4be1463b35ec",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What is a transition between video clips?",
+    "answer": "An effect that controls how one clip or image changes to the next.",
+    "source_page": 120,
+    "pdf_page": 130,
+    "kind": "recall"
+  }
+]

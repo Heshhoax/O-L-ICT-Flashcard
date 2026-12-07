@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G10-C05-e95dd7d19d02",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is the advantage of organizing files in folders?",
+    "answer": "It keeps related files together and helps users locate them.",
+    "source_page": 139,
+    "pdf_page": 147,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-1fcb85bf0301",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "After saving diagrams in a folder called Images inside Projects, what organizational structure have you used?",
+    "answer": "A folder hierarchy. Images is a subfolder of Projects.",
+    "source_page": 139,
+    "pdf_page": 147,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-385c5ec3e70e",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "How do access permissions help protect files?",
+    "answer": "They restrict which users can read, change or otherwise use a file.",
+    "source_page": 141,
+    "pdf_page": 149,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-c5dde04af260",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "How does a CLI accept instructions?",
+    "answer": "The user types commands.",
+    "source_page": 142,
+    "pdf_page": 150,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-5cfd4797e036",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "How does a GUI differ from a CLI when opening a file?",
+    "answer": "A GUI lets you use visual controls such as file icons. A CLI uses typed commands.",
+    "source_page": 142,
+    "pdf_page": 150,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-8b8d747c6f52",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What does WIMP stand for in a graphical interface?",
+    "answer": "Windows, icons, menus and pointer.",
+    "source_page": 143,
+    "pdf_page": 151,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-7d7ed481ec78",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What does a backup utility create?",
+    "answer": "A copy of data that can be restored after loss or damage.",
+    "source_page": 144,
+    "pdf_page": 152,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-3c66bfb872f0",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is a disk partition?",
+    "answer": "A logical division of a physical storage drive.",
+    "source_page": 144,
+    "pdf_page": 152,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-d6907a775b9a",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Why should you back up before repartitioning a drive?",
+    "answer": "Changing partitions can erase or make existing data inaccessible.",
+    "source_page": 145,
+    "pdf_page": 153,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-b9426d9260d9",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "How are mounted storage partitions commonly represented in Linux?",
+    "answer": "They appear at directories in the file-system hierarchy.",
+    "source_page": 146,
+    "pdf_page": 154,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-a4f5ffac8c57",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What does hard-drive defragmentation do?",
+    "answer": "It rearranges scattered file fragments so they can be read with less mechanical head movement.",
+    "source_page": 147,
+    "pdf_page": 155,
+    "kind": "recall"
+  }
+]

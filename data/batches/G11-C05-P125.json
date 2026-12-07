@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G11-C05-c334edc4df7f",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Name three purposes for which organizations can create websites.",
+    "answer": "Providing information, delivering online services and supporting business activity.",
+    "source_page": 125,
+    "pdf_page": 135,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f2e95520af04",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Why identify a website's target audience first?",
+    "answer": "The audience's needs and skills determine relevant content, navigation and presentation.",
+    "source_page": 126,
+    "pdf_page": 136,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-701eeb242443",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "How can you learn what potential website users need?",
+    "answer": "Study similar sites or collect feedback using surveys and interviews.",
+    "source_page": 127,
+    "pdf_page": 137,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-3c6cea4a768a",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What kinds of content can a multimedia website provide?",
+    "answer": "Text, images, video, audio and links are common examples.",
+    "source_page": 128,
+    "pdf_page": 138,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-c837bb2191d1",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What makes website content effective for readers?",
+    "answer": "It is relevant, accurate, easy to find and organized for their needs.",
+    "source_page": 129,
+    "pdf_page": 139,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-16ff38cedde4",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What is the practical purpose of a search facility in a large content site?",
+    "answer": "It lets users locate pages using terms without following the full navigation hierarchy.",
+    "source_page": 129,
+    "pdf_page": 139,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f3d50931ef17",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Why draw a site map before building pages?",
+    "answer": "It shows how pages are grouped and connected so navigation can be planned.",
+    "source_page": 130,
+    "pdf_page": 140,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-81e5bc2797f3",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Why design a website to be easy to update?",
+    "answer": "Maintainers can keep information accurate and current.",
+    "source_page": 132,
+    "pdf_page": 142,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-319269f99f85",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What factors should guide the choice of web images or video?",
+    "answer": "Relevance, quality, acceptable file size and permission to use the material.",
+    "source_page": 133,
+    "pdf_page": 143,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-fa68c6a0e5bd",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Why should a site avoid loading a very large image when a smaller one is adequate?",
+    "answer": "The smaller file uses less bandwidth and usually loads faster.",
+    "source_page": 133,
+    "pdf_page": 143,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-2f6f8d4bffda",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What does HTML stand for and what is it used for?",
+    "answer": "HyperText Markup Language. It marks up the structure of web documents.",
+    "source_page": 134,
+    "pdf_page": 144,
+    "kind": "recall"
+  }
+]

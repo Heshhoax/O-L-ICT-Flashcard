@@ -1,0 +1,134 @@
+[
+  {
+    "id": "G11-C01-d2ed992e40b0",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How can an algorithm decide whether an integer is even?",
+    "answer": "Check whether the remainder after division by 2 is zero.",
+    "source_page": 11,
+    "pdf_page": 21,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-1124a9fcb6f9",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How does pseudocode represent a solution?",
+    "answer": "It uses structured, readable instructions without requiring a particular programming language.",
+    "source_page": 12,
+    "pdf_page": 22,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-9728464f58e1",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What processing is needed to give both the perimeter and the area of a rectangle?",
+    "answer": "Calculate 2 × (length + width) and length × width, then display both results.",
+    "source_page": 12,
+    "pdf_page": 22,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-2e52a9f32c7c",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Why initialize a running total to zero?",
+    "answer": "Zero is the starting value before any items have been added.",
+    "source_page": 14,
+    "pdf_page": 24,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-c36165ce98a5",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "If Total is 12 and Number is 5, what does Total ← Total + Number do?",
+    "answer": "It stores 17 in Total and leaves Number unchanged.",
+    "source_page": 15,
+    "pdf_page": 25,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-ca766b78d7a0",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Why is total_marks a better Pascal identifier than total-marks?",
+    "answer": "The underscore is permitted, while the hyphen would be parsed as a minus sign.",
+    "source_page": 18,
+    "pdf_page": 28,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-ce6279b76ba1",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Why is begin unsuitable as a Pascal variable name?",
+    "answer": "It is a reserved word.",
+    "source_page": 18,
+    "pdf_page": 28,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-ff2223ac66ed",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which Pascal type holds True or False?",
+    "answer": "Boolean.",
+    "source_page": 19,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-85aa1ba77567",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which Pascal type holds one character?",
+    "answer": "Char.",
+    "source_page": 19,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-bb9b611ef502",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is the difference between a constant and a variable?",
+    "answer": "A variable may be assigned new values during execution. A constant has a fixed value.",
+    "source_page": 19,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-31b513ee53d5",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Choose Integer or Real for a Pascal value representing an average of 62.5.",
+    "answer": "Real, because the value has a fractional part.",
+    "source_page": 19,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-3217c6e42205",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "How do you declare count as an integer in Pascal?",
+    "answer": "var count: integer;",
+    "source_page": 20,
+    "pdf_page": 30,
+    "kind": "recall"
+  }
+]

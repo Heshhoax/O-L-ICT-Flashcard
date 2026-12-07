@@ -1,0 +1,156 @@
+[
+  {
+    "id": "G10-C01-8448ed4524b9",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can a farmer watch the farm remotely?",
+    "answer": "Use network-connected CCTV cameras.",
+    "source_page": 21,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-c3bfa84373cd",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What is an ICT application in commercial fishing?",
+    "answer": "Electronic equipment can help locate fish or navigate to fishing grounds.",
+    "source_page": 21,
+    "pdf_page": 29,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-c582fd3198ce",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How does automation change manufacturing?",
+    "answer": "Machines perform repetitive production steps, reducing manual work and improving consistency.",
+    "source_page": 22,
+    "pdf_page": 30,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-177c84a4908f",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What expense can video conferencing reduce for a business?",
+    "answer": "Travel costs for participants meeting from different locations.",
+    "source_page": 23,
+    "pdf_page": 31,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-d0ca807a18ae",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What is electronic commerce?",
+    "answer": "Buying and selling goods or services electronically, such as through an online shop.",
+    "source_page": 24,
+    "pdf_page": 32,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-15d0adcd053d",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What ICT service lets a traveler reserve a journey without going to a booking counter?",
+    "answer": "An online reservation system.",
+    "source_page": 24,
+    "pdf_page": 32,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-68b053d883bf",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can a parking barrier identify an authorized vehicle automatically?",
+    "answer": "A sensor reads the vehicle's identification pass and verifies access before opening.",
+    "source_page": 25,
+    "pdf_page": 33,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-1e14ccf055e2",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Name two ICT-based forms of entertainment.",
+    "answer": "Examples include computer games, video streaming, digital photography and listening to digital music.",
+    "source_page": 26,
+    "pdf_page": 34,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-2e32c7b667c0",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What are two possible social or health drawbacks of excessive computer use?",
+    "answer": "Isolation and physical inactivity are possible drawbacks.",
+    "source_page": 27,
+    "pdf_page": 35,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-5009f4638a3d",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which hardware distinguishes first-generation computers?",
+    "answer": "Vacuum tubes.",
+    "source_page": 28,
+    "pdf_page": 36,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-c48f89715c72",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which hardware distinguishes second-generation computers?",
+    "answer": "Transistors.",
+    "source_page": 28,
+    "pdf_page": 36,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-81d614cb2f67",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which technology distinguishes third-generation computers?",
+    "answer": "Integrated circuits.",
+    "source_page": 29,
+    "pdf_page": 37,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-680cae4c66c7",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which technology distinguishes fourth-generation computers?",
+    "answer": "Microprocessors using large-scale integration.",
+    "source_page": 29,
+    "pdf_page": 37,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-4b31b8b5480e",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What technologies are associated with fifth-generation computers in the textbook?",
+    "answer": "Ultra-large-scale integration and applications of artificial intelligence.",
+    "source_page": 30,
+    "pdf_page": 38,
+    "kind": "recall"
+  }
+]

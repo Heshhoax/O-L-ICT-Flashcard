@@ -1,0 +1,57 @@
+[
+  {
+    "id": "G11-C06-1492663b7cc2",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Name a type of employment opportunity created by advances in ICT.",
+    "answer": "Examples include software development and network administration.",
+    "source_page": 188,
+    "pdf_page": 198,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-482724d5492c",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is one example of harmful misuse of social media?",
+    "answer": "Cyberbullying, harassment or sharing personal details without permission.",
+    "source_page": 189,
+    "pdf_page": 199,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-530d3499d1c7",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is a blog?",
+    "answer": "A website or section with regularly published entries, often in a journal-like format.",
+    "source_page": 189,
+    "pdf_page": 199,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-66c7eaac9d00",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is one precaution before posting personal information on a social network?",
+    "answer": "Check who can see the post and avoid publishing sensitive details.",
+    "source_page": 190,
+    "pdf_page": 200,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-5ef00ad37f89",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How should you handle an unexpected message with a suspicious link?",
+    "answer": "Avoid opening the link and verify the message through a trusted contact method.",
+    "source_page": 190,
+    "pdf_page": 200,
+    "kind": "recall"
+  }
+]

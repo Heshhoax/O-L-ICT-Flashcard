@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G10-C08-8677c0c3d836",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What is an electronic presentation?",
+    "answer": "A set of slides for communicating ideas that may include text, images, sound or video.",
+    "source_page": 231,
+    "pdf_page": 239,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-1a21f1729d6c",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Why should slide text be large and concise?",
+    "answer": "The audience should be able to read it quickly from a distance.",
+    "source_page": 232,
+    "pdf_page": 240,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-6366522d3c03",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "How can you improve a slide that contains a full page of dense text?",
+    "answer": "Keep key points on the slide and move detail into speech, notes or a handout.",
+    "source_page": 232,
+    "pdf_page": 240,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-77fe1c1b3dcb",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Why should text contrast with its slide background?",
+    "answer": "It improves readability.",
+    "source_page": 233,
+    "pdf_page": 241,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-3145844560a7",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Which presentation application is part of LibreOffice?",
+    "answer": "Impress.",
+    "source_page": 234,
+    "pdf_page": 242,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-8e0e59a3875a",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What can a presenter put in the Notes Pane?",
+    "answer": "Supporting points or reminders for the speaker.",
+    "source_page": 235,
+    "pdf_page": 243,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-e5603a17203b",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "How does Normal view help when building a presentation?",
+    "answer": "It makes the current slide available for editing.",
+    "source_page": 236,
+    "pdf_page": 244,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-82c30526d01e",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Which view is most convenient for reordering a whole slide deck?",
+    "answer": "Slide Sorter view.",
+    "source_page": 237,
+    "pdf_page": 245,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-3c9b0004853b",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Which view would you start to check how the audience sees each slide on screen?",
+    "answer": "Slide Show view.",
+    "source_page": 237,
+    "pdf_page": 245,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-2d25c7cd4524",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "How does a transition differ from a slide-object animation?",
+    "answer": "A transition occurs between slides. An animation affects an object on a slide.",
+    "source_page": 239,
+    "pdf_page": 247,
+    "kind": "recall"
+  }
+]

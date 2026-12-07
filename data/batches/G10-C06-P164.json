@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G10-C06-abb4c3a7026a",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Which page orientation is wider than it is tall?",
+    "answer": "Landscape.",
+    "source_page": 165,
+    "pdf_page": 173,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-cd7e0e2cedb9",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What is a page margin?",
+    "answer": "The space between the page edge and the area used for content.",
+    "source_page": 165,
+    "pdf_page": 173,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-c4b556696f7f",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Which orientation usually suits a narrow letter, portrait or landscape?",
+    "answer": "Portrait, which is taller than it is wide.",
+    "source_page": 165,
+    "pdf_page": 173,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-301d0c316452",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Can document formatting be applied before and after entering text?",
+    "answer": "Yes. Set formatting before typing or select existing content to change it.",
+    "source_page": 166,
+    "pdf_page": 174,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-4796e5d245ec",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How do bold, italic and underline differ?",
+    "answer": "Bold increases stroke weight, italic slopes or styles the characters, and underline places a line below them.",
+    "source_page": 167,
+    "pdf_page": 175,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-fd759f87dfa2",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What does justified paragraph alignment do?",
+    "answer": "It arranges lines to align with both left and right margins, except the last line in normal justification.",
+    "source_page": 168,
+    "pdf_page": 176,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-44e444945284",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Which paragraph alignment would you use for a centered title?",
+    "answer": "Centre alignment.",
+    "source_page": 168,
+    "pdf_page": 176,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-7fb559c81320",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What makes a hanging indent different from a first-line indent?",
+    "answer": "A hanging indent sets subsequent lines farther in. A first-line indent moves the first line inward.",
+    "source_page": 169,
+    "pdf_page": 177,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-7e7f381f2054",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How does line spacing differ from paragraph spacing?",
+    "answer": "Line spacing adjusts the distance between lines. Paragraph spacing controls the gap before or after paragraphs.",
+    "source_page": 169,
+    "pdf_page": 177,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-290a0f09ed1f",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "When is a numbered list preferable to bullets?",
+    "answer": "When order matters, such as in a set of instructions.",
+    "source_page": 171,
+    "pdf_page": 179,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-cb28a62261b8",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What does paragraph shading change?",
+    "answer": "It applies a background colour to the selected paragraph.",
+    "source_page": 172,
+    "pdf_page": 180,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G10-C08-1f92faf26a7b",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What does choosing a slide layout control?",
+    "answer": "The positions and types of placeholders on the slide.",
+    "source_page": 240,
+    "pdf_page": 248,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-b7c72a3ff39f",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Which layout suits a chart with a heading above it?",
+    "answer": "A title-and-content layout, with the chart in the content area.",
+    "source_page": 240,
+    "pdf_page": 248,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-603c5739ce7f",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What is the purpose of a title slide?",
+    "answer": "To introduce the presentation with its main title and, optionally, a subtitle.",
+    "source_page": 241,
+    "pdf_page": 249,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-d8a65fc9a559",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "How does a text placeholder help when building a slide?",
+    "answer": "It provides a predefined position for typing text.",
+    "source_page": 243,
+    "pdf_page": 251,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-18aec1456776",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What feature lets you recolour an inserted shape?",
+    "answer": "Its fill formatting control.",
+    "source_page": 244,
+    "pdf_page": 252,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-0e8d0f3d70bf",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "How would you improve a slide where decorative images obscure a diagram?",
+    "answer": "Remove or reposition the decoration so the main diagram is easy to see.",
+    "source_page": 245,
+    "pdf_page": 253,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-f7557241c9d1",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What does animation timing determine?",
+    "answer": "When an effect starts and how long it runs.",
+    "source_page": 246,
+    "pdf_page": 254,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-99aa9a48a28c",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What are printed presentation handouts used for?",
+    "answer": "They give the audience copies of slides to refer to.",
+    "source_page": 248,
+    "pdf_page": 256,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-1154e2d82a97",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "Why review handout layout before printing a large deck?",
+    "answer": "You can check readability and choose a practical number of slides per sheet.",
+    "source_page": 248,
+    "pdf_page": 256,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C08-a85bb8ffc185",
+    "grade": 10,
+    "chapter": 8,
+    "topic": "Electronic Presentations",
+    "question": "What is green computing concerned with?",
+    "answer": "Reducing the environmental impact of computing across design, use and disposal.",
+    "source_page": 249,
+    "pdf_page": 257,
+    "kind": "recall"
+  }
+]

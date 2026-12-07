@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G10-C09-3d8148beea8c",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is a database?",
+    "answer": "An organized collection of related data.",
+    "source_page": 251,
+    "pdf_page": 259,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1bfc4de49119",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "How can a database improve access to a list of contacts?",
+    "answer": "It lets users search, sort or retrieve the desired contact efficiently.",
+    "source_page": 252,
+    "pdf_page": 260,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-c205f55376e1",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is data redundancy?",
+    "answer": "Unnecessary repetition of the same data in multiple places.",
+    "source_page": 253,
+    "pdf_page": 261,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1d9a4ed667ca",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "How can a field rule improve data validity?",
+    "answer": "It limits inputs to values that meet specified requirements.",
+    "source_page": 255,
+    "pdf_page": 263,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-a2113b7b30b9",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What does data consistency mean when several tables refer to the same student?",
+    "answer": "The information remains in agreement wherever that student is referenced.",
+    "source_page": 255,
+    "pdf_page": 263,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1f96df4db5a8",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What feature could stop a marks field accepting 120 when the highest possible mark is 100?",
+    "answer": "A validation rule allowing only values from 0 to 100.",
+    "source_page": 255,
+    "pdf_page": 263,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-5def23343666",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Give one advantage of an electronic database over a paper database.",
+    "answer": "It is generally quicker to search, update or copy.",
+    "source_page": 256,
+    "pdf_page": 264,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-ed8a047ff5d3",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What distinguishes a field from a record and a table?",
+    "answer": "A field is an attribute, a record is a row of related field values, and a table contains records.",
+    "source_page": 257,
+    "pdf_page": 265,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-29076d5da7e1",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is a primary key?",
+    "answer": "A field or set of fields that uniquely identifies each record.",
+    "source_page": 260,
+    "pdf_page": 268,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1a1808ebcf28",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why is a first name unsuitable as a Student table's sole primary key?",
+    "answer": "Different students can share the same name.",
+    "source_page": 260,
+    "pdf_page": 268,
+    "kind": "recall"
+  }
+]

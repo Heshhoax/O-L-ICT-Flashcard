@@ -1,0 +1,13 @@
+[
+  {
+    "id": "G10-C04-1164c6bd2b85",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "An alarm responds when either of two independent fault sensors outputs 1. What output is expected when both report a fault?",
+    "answer": "1. OR also outputs 1 when both inputs are active.",
+    "source_page": 128,
+    "pdf_page": 136,
+    "kind": "recall"
+  }
+]

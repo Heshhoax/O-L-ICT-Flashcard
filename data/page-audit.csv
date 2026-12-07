@@ -1,0 +1,501 @@
+﻿grade,pdf_page,printed_page,chapter,text_characters,number_marker_found,card_count,disposition,numbered_headings_detected
+10,1,,,117,,0,front matter,
+10,2,,,398,,0,front matter,
+10,3,,,803,,0,front matter,
+10,4,,,1144,,0,front matter,
+10,5,,,1972,,0,front matter,
+10,6,,,1593,,0,front matter,
+10,7,,,3047,,0,front matter,
+10,8,,,676,,0,front matter,
+10,9,1,1,1562,True,2,cited,1.1 Data and Information
+10,10,2,1,1479,True,2,cited,
+10,11,3,1,1771,True,6,cited,1.2 Information System
+10,12,4,1,1358,True,3,cited,
+10,13,5,1,1253,True,3,cited,
+10,14,6,1,2356,True,10,cited,
+10,15,7,1,1549,True,4,cited,1.3 Information and Communication Technology / 1.4 Applications of Information and Communication
+10,16,8,1,691,True,7,cited,
+10,17,9,1,1141,True,1,cited,1.4.2 Applications in the field of education
+10,18,10,1,1592,True,4,cited,
+10,19,11,1,1170,True,3,cited,
+10,20,12,1,1786,True,3,cited,
+10,21,13,1,1352,True,1,cited,1.4.3 ICT in Health Sector
+10,22,14,1,1062,True,2,cited,
+10,23,15,1,1004,True,3,cited,
+10,24,16,1,2066,True,2,cited,
+10,25,17,1,1580,True,1,cited,
+10,26,18,1,1277,True,1,cited,1.4.4 ICT in Agricultural Industry
+10,27,19,1,1188,True,1,cited,
+10,28,20,1,1304,True,1,cited,1.4.5 ICT in management of farmhouse
+10,29,21,1,1717,True,2,cited,1.4.6 In Fishing Industry Figure 1.46 - Computer in / 1.4.7 ICT in Manufacturing Industry and Business
+10,30,22,1,806,True,1,cited,
+10,31,23,1,1789,True,1,cited,
+10,32,24,1,1640,True,2,cited,1.4.8 ICT in Transport
+10,33,25,1,1435,True,1,cited,1.4.9 ICT in Entertainment
+10,34,26,1,2228,True,1,cited,1.5 Demerits of ICT
+10,35,27,1,2290,True,1,cited,1.6 Evolution of the Computer
+10,36,28,1,2218,True,2,cited,
+10,37,29,1,2345,True,2,cited,
+10,38,30,1,1324,True,1,cited,
+10,39,31,1,1165,True,1,cited,
+10,40,32,2,1569,True,2,cited,2.1 What is a computer?
+10,41,33,2,1820,True,1,cited,2.2 Classification of computers / 2.2.1 Classification according to physical size
+10,42,34,2,1164,True,2,cited,
+10,43,35,2,1545,True,3,cited,2.2.2 Classification according to technology
+10,44,36,2,1895,True,1,cited,2.3 Function of a Computer System
+10,45,37,2,1305,True,2,cited,2.4 Basic Physical Components of a computer system / 2.4.1 Input Devices
+10,46,38,2,1018,True,2,cited,
+10,47,39,2,1400,True,2,cited,
+10,48,40,2,1374,True,4,cited,
+10,49,41,2,1559,True,1,cited,2.4.2 Output Devices
+10,50,42,2,1127,True,1,cited,
+10,51,43,2,1497,True,2,cited,
+10,52,44,2,1258,True,2,cited,
+10,53,45,2,1596,True,4,cited,2.4.3 Central Processing Unit - CPU
+10,54,46,2,1762,True,3,cited,2.4.4 Computer Memory
+10,55,47,2,2444,True,2,cited,
+10,56,48,2,2028,True,2,cited,
+10,57,49,2,1980,True,2,cited,
+10,58,50,2,1112,True,2,cited,
+10,59,51,2,1617,True,2,cited,2.5 Computer Ports
+10,60,52,2,1424,True,2,cited,
+10,61,53,2,1146,True,2,cited,2.5 Data Communication / 2.5.1 Basic components required for data communication
+10,62,54,2,1015,True,2,cited,2.5.2 Data Transmission Modes
+10,63,55,2,717,True,3,cited,2.5.3 Data Transmission Media
+10,64,56,2,1825,True,2,cited,
+10,65,57,2,1645,True,2,cited,
+10,66,58,2,610,True,1,cited,2.5.4 Computer network devices
+10,67,59,2,1475,True,2,cited,
+10,68,60,2,1692,True,1,cited,
+10,69,61,2,651,True,2,cited,2.5.5 Client/Server network / 2.5.6 Types of Computer Network
+10,70,62,2,972,True,2,cited,
+10,71,63,2,1162,True,4,cited,2.5.7 Network Topology
+10,72,64,2,1208,True,2,cited,2.5.8 Benefits of Networkings
+10,73,65,2,1413,True,1,cited,
+10,74,66,2,1286,True,1,cited,2.5.9 Disadvantages of Networking
+10,75,67,2,1590,True,0,text indexed; no direct citation,
+10,76,68,3,958,True,1,cited,3.1 Computer Data Representation
+10,77,69,3,710,True,0,text indexed; no direct citation,
+10,78,70,3,2512,True,1,cited,3.1.1 Number System / 3.1.2 Use of Binary Numbers in Computer Data Representation
+10,79,71,3,1267,True,2,cited,"3.2 Decimal, Binary, Octal and Hexa-Decimal Number / 3.2.1 Decimal Number System"
+10,80,72,3,1417,True,0,text indexed; no direct citation,
+10,81,73,3,1344,True,1,cited,3.2.2 Binary Number System
+10,82,74,3,1760,True,1,cited,
+10,83,75,3,1862,True,1,cited,3.2.3 Octal Number System / 3.2.4 Hexa-Decimal Number System
+10,84,76,3,2085,True,1,cited,
+10,85,77,3,2523,True,1,cited,
+10,86,78,3,1967,True,1,cited,3.3 Most and Least Significant Positional Value of a / 3.3.1 Most Significant Digit (MSD) and Least Significant Digit (LSD)
+10,87,79,3,1575,True,1,cited,3.3.2 Most Significant Bit (MSB) and Least Significant Bit (LSB)
+10,88,80,3,1215,True,7,cited,"3.4 Converting Decimal Numbers to Binary, Octal and / 3.4.1 Conversion of Decimal numbers to numbers of other bases / 3.4.2 Conversion of Decimal Numbers to Binary Numbers"
+10,89,81,3,1032,True,6,cited,3.4.3 Converting Decimal Numbers to Octal Numbers
+10,90,82,3,1010,True,6,cited,3.4.4 Converting Decimal Numbers to Hexadecimal Numbers
+10,91,83,3,2097,True,7,cited,"3.5 Conversion among Binary, Octal, Hexadecimal and / 3.5.1 Converting Binary Numbers to Decimal Numbers"
+10,92,84,3,449,True,12,cited,3.5.2 Converting Octal Numbers to Decimal Numbers / 3.5.3 Converting Hexadecimal Numbers to Decimal Numbers
+10,93,85,3,1637,True,0,text indexed; no direct citation,3.5.4 Converting Binary Numbers to Octal Numbers
+10,94,86,3,1058,True,7,cited,
+10,95,87,3,1181,True,7,cited,3.5.5 Converting Binary Numbers to Hexadecimal Numbers
+10,96,88,3,1536,True,0,text indexed; no direct citation,3.5.6 Converting Octal numbers to Binary Numbers
+10,97,89,3,1088,True,13,cited,3.5.7 Converting Octal numbers to Hexadecimal Numbers
+10,98,90,3,930,True,6,cited,3.5.8 Converting Hexadecimal Numbers to Binary Numbers
+10,99,91,3,1059,True,6,cited,3.5.9 Converting Hexadecimal Numbers to Octal Numbers
+10,100,92,3,1665,True,1,cited,3.6 Data Storage Capacity / 3.6.1 Units to Measure Data Storage
+10,101,93,3,1951,True,17,cited,
+10,102,94,3,937,True,1,cited,3.6.2 Capacities of Data Storage Devices
+10,103,95,3,1314,True,1,cited,3.6.3 Data Access Speed / 3.6.4 Cost per unit Storage
+10,104,96,3,1300,True,0,text indexed; no direct citation,3.7 Coding Systems / 3.7.1 BCD - Binary Coded Decimal
+10,105,97,3,1347,True,10,cited,3.7.2 ASCII – American Standard Code for Information
+10,106,98,3,1955,True,1,cited,3.7.3 EBCDIC – Extended Binary Coded Decimal Interchange
+10,107,99,3,889,True,1,cited,3.7.4 Unicode System
+10,108,100,3,1302,True,1,cited,
+10,109,101,3,1484,True,0,text indexed; no direct citation,
+10,110,102,3,2427,True,1,cited,
+10,111,103,3,1904,True,0,text indexed; no direct citation,
+10,112,104,3,2036,True,0,text indexed; no direct citation,
+10,113,105,3,1628,True,0,text indexed; no direct citation,
+10,114,106,3,212,True,0,text indexed; no direct citation,
+10,115,107,3,84,True,0,text indexed; no direct citation,
+10,116,108,4,1533,True,1,cited,4.1 Introduction
+10,117,109,4,1152,True,2,cited,4.2 Logic Gates
+10,118,110,4,1046,True,3,cited,4.3 Basic Logic Gates / 4.3.1 AND Gate
+10,119,111,4,2122,True,1,cited,
+10,120,112,4,1376,True,0,text indexed; no direct citation,
+10,121,113,4,2141,True,1,cited,4.3.2 OR Gate
+10,122,114,4,1717,True,1,cited,
+10,123,115,4,1627,True,1,cited,4.3.3 NOT Gate
+10,124,116,4,1516,True,1,cited,4.4 Combinational Logic Gates / 4.4.1 NOR Gate
+10,125,117,4,1560,True,1,cited,
+10,126,118,4,1623,True,0,text indexed; no direct citation,4.4.2 NAND Gate
+10,127,119,4,1454,True,2,cited,
+10,128,120,4,1161,True,31,cited,4.5 Designing Logical Circuits Related to Boolean
+10,129,121,4,740,True,0,text indexed; no direct citation,
+10,130,122,4,572,True,0,text indexed; no direct citation,
+10,131,123,4,1434,True,1,cited,4.6 Integrated Circuits
+10,132,124,4,1357,True,0,text indexed; no direct citation,4.7 Practical Usage of Logic Gates
+10,133,125,4,1579,True,1,cited,
+10,134,126,4,2006,True,0,text indexed; no direct citation,
+10,135,127,4,1713,True,1,cited,
+10,136,128,4,2883,True,1,cited,
+10,137,129,5,1613,True,1,cited,5.1 Introduction to Operating Systems
+10,138,130,5,1651,True,0,text indexed; no direct citation,5.1.1 System Software
+10,139,131,5,1832,True,1,cited,
+10,140,132,5,1124,True,2,cited,5.1.2 Application Software / 5.1.3 Importance of Operating System
+10,141,133,5,1613,True,1,cited,5.1.4 Introduction to several Operating Systems
+10,142,134,5,1695,True,2,cited,5.1.5 Types of Operating Systems
+10,143,135,5,917,True,1,cited,5.1.6 Services of an Operating System
+10,144,136,5,1528,True,2,cited,
+10,145,137,5,1490,True,1,cited,
+10,146,138,5,1350,True,1,cited,
+10,147,139,5,914,True,2,cited,
+10,148,140,5,1216,True,0,text indexed; no direct citation,
+10,149,141,5,1694,True,1,cited,
+10,150,142,5,1429,True,2,cited,
+10,151,143,5,1355,True,1,cited,
+10,152,144,5,2313,True,2,cited,
+10,153,145,5,1666,True,1,cited,
+10,154,146,5,1542,True,1,cited,
+10,155,147,5,2028,True,1,cited,
+10,156,148,5,867,True,0,text indexed; no direct citation,5.2 Introduction to File Systems / 5.2.1 Finding out the File Extension
+10,157,149,5,1424,True,2,cited,
+10,158,150,5,1515,True,1,cited,
+10,159,151,5,1337,True,0,text indexed; no direct citation,
+10,160,152,5,867,True,2,cited,
+10,161,153,5,1164,True,0,text indexed; no direct citation,
+10,162,154,6,1270,True,0,text indexed; no direct citation,6.1 Word Processing
+10,163,155,6,1548,True,1,cited,6.1.1 Word Processing Software
+10,164,156,6,1790,True,1,cited,
+10,165,157,6,1536,True,0,text indexed; no direct citation,6.1.2 Running a Word Processing Software
+10,166,158,6,1978,True,1,cited,
+10,167,159,6,1374,True,1,cited,
+10,168,160,6,1756,True,0,text indexed; no direct citation,
+10,169,161,6,1309,True,1,cited,
+10,170,162,6,1489,True,0,text indexed; no direct citation,
+10,171,163,6,1826,True,1,cited,6.2 Let us discuss some important things in preparing
+10,172,164,6,2282,True,0,text indexed; no direct citation,
+10,173,165,6,1575,True,3,cited,6.3 Preparing a Document / 6.3.1 Page Setup
+10,174,166,6,1714,True,1,cited,6.3.2 Formatting / 6.3.3 Methods of Selection / 6.3.4 Text Formatting
+10,175,167,6,1723,True,1,cited,
+10,176,168,6,536,True,2,cited,6.3.5 Paragraph Formatting
+10,177,169,6,3433,True,2,cited,
+10,178,170,6,1324,True,0,text indexed; no direct citation,
+10,179,171,6,1379,True,1,cited,6.3.6 Bullets and Numbering and other formatting methods
+10,180,172,6,3058,True,1,cited,
+10,181,173,6,2316,True,0,text indexed; no direct citation,6.4 Formatting the Document / 6.4.1 Shapes and Images
+10,182,174,6,1101,True,1,cited,6.4.2 Formatting the shape or image
+10,183,175,6,1514,True,3,cited,6.4.3 Symbols / 6.4.4 Header Footer and Page Numbers / 6.4.5 Column
+10,184,176,6,2798,True,0,text indexed; no direct citation,
+10,185,177,6,2093,True,2,cited,6.4.6 Tables
+10,186,178,6,840,True,1,cited,
+10,187,179,6,837,True,2,cited,6.5 Proof reading / 6.5.1 Correcting Spelling and Grammar
+10,188,180,6,1293,True,1,cited,6.5.2 Thesaurus / 6.5.3 Find and Replace Words
+10,189,181,6,833,True,1,cited,
+10,190,182,6,1038,True,1,cited,6.6 Print / 6.6.1 Print Preview / 6.6.2 Print
+10,191,183,6,703,True,1,cited,
+10,192,184,6,756,True,2,cited,6.7 Mail Merge
+10,193,185,6,1589,True,1,cited,
+10,194,186,6,2514,True,1,cited,
+10,195,187,6,1495,True,0,text indexed; no direct citation,
+10,196,188,6,1474,True,2,cited,6.7.1 Shortcut Keys
+10,197,189,6,1068,True,0,text indexed; no direct citation,
+10,198,190,7,1229,True,1,cited,7.1 Introduction
+10,199,191,7,1631,True,1,cited,7.1.1 Electronic Spreadsheet Application Software / 7.1.2 Using Spreadsheet Software
+10,200,192,7,2191,True,0,text indexed; no direct citation,7.1.3 The user interface and the components of Microsoft Excel 2010
+10,201,193,7,2191,True,1,cited,7.1.4 The user interface and the components LibreOffice Calc
+10,202,194,7,1827,True,1,cited,7.1.5 Worksheet / 7.1.6 Naming the columns in a worksheet
+10,203,195,7,1226,True,1,cited,7.1.7 Naming the rows in a worksheet / 7.1.8 Active Cell
+10,204,196,7,1480,True,1,cited,7.2 Scrolling in a worksheet / 7.2.1 Cell Address
+10,205,197,7,1984,True,2,cited,7.2.2 Range of Cells
+10,206,198,7,1625,True,1,cited,7.2.3 Entering Data
+10,207,199,7,1698,True,1,cited,
+10,208,200,7,1275,True,2,cited,7.3 Mathematical operators used in formulae
+10,209,201,7,1892,True,1,cited,
+10,210,202,7,1336,True,1,cited,7.3.2 Formulas with cell addresses and operators
+10,211,203,7,920,True,0,text indexed; no direct citation,
+10,212,204,7,1359,True,1,cited,
+10,213,205,7,1851,True,2,cited,7.4 Use of functions to do calculations
+10,214,206,7,1226,True,1,cited,
+10,215,207,7,1731,True,1,cited,
+10,216,208,7,1596,True,2,cited,
+10,217,209,7,850,True,0,text indexed; no direct citation,
+10,218,210,7,1804,True,0,text indexed; no direct citation,7.5 Formatting the worksheet / 7.5.1 Ribbon with formatting tools in Microsoft Excel 2010
+10,219,211,7,1232,True,0,text indexed; no direct citation,7.5.2 Formatting tool bar in LibreOffice Calc
+10,220,212,7,895,True,1,cited,7.5.3 Use of dialog boxes to format values / 7.5.4 Formatting a range of cells with decimal places
+10,221,213,7,1857,True,0,text indexed; no direct citation,7.5.5 Formatting a range of cells to be seen as labels.
+10,222,214,7,1329,True,1,cited,7.5.6 Formatting a range of cells as percentage / 7.5.7 Formatting a range of cells as scientific notations
+10,223,215,7,1861,True,0,text indexed; no direct citation,7.5.8 Formatting of a cell range as scientific
+10,224,216,7,1870,True,1,cited,7.5.9 Formatting a range of cells to display times. / 7.5.10 Formatting a cell range to display currency
+10,225,217,7,1134,True,1,cited,7.5.11 Formatting alignment of a cell range
+10,226,218,7,1467,True,0,text indexed; no direct citation,7.6 Relative and absolute cell reference / 7.6.1 Copying a formula / 7.6.2 Fill handle of a cell
+10,227,219,7,1609,True,9,cited,7.6.3 Use of fill handle for copying formulae / 7.6.4 Use of copy and paste commands for copying formulae / 7.6.5 Relative and absolute cell reference / 7.6.6 Relative cell reference
+10,228,220,7,1372,True,9,cited,7.6.7 Row absolute cell reference
+10,229,221,7,1530,True,9,cited,7.6.8 Column absolute cell reference
+10,230,222,7,1265,True,0,text indexed; no direct citation,7.6.9 Row and column absolute cell reference
+10,231,223,7,875,True,9,cited,
+10,232,224,7,1581,True,2,cited,7.7 Creation of charts using spreadsheets
+10,233,225,7,1302,True,1,cited,
+10,234,226,7,790,True,1,cited,
+10,235,227,7,853,True,0,text indexed; no direct citation,
+10,236,228,7,867,True,0,text indexed; no direct citation,
+10,237,229,7,1439,True,1,cited,
+10,238,230,8,1460,True,0,text indexed; no direct citation,
+10,239,231,8,2414,True,1,cited,8.1 What is meant by ‘presentation?
+10,240,232,8,1892,True,2,cited,8.2 The characteristics of a good quality presentation
+10,241,233,8,1818,True,1,cited,8.3 Presentation Software
+10,242,234,8,1642,True,1,cited,8.4 Fundamentals of presentation software
+10,243,235,8,1763,True,1,cited,
+10,244,236,8,1740,True,1,cited,
+10,245,237,8,1660,True,2,cited,8.5 Starting LibreOffice
+10,246,238,8,1735,True,0,text indexed; no direct citation,
+10,247,239,8,1961,True,1,cited,8.6 Microsoft Office Presentation…
+10,248,240,8,1400,True,2,cited,
+10,249,241,8,2358,True,1,cited,
+10,250,242,8,1684,True,0,text indexed; no direct citation,
+10,251,243,8,3045,True,1,cited,
+10,252,244,8,2591,True,1,cited,
+10,253,245,8,3753,True,1,cited,
+10,254,246,8,2491,True,1,cited,
+10,255,247,8,1926,True,0,text indexed; no direct citation,
+10,256,248,8,1020,True,2,cited,
+10,257,249,8,1424,True,1,cited,
+10,258,250,8,998,True,1,cited,
+10,259,251,9,1133,True,1,cited,9.1 Database Concept
+10,260,252,9,1524,True,1,cited,9.1.1 Advantages of Databases
+10,261,253,9,1585,True,1,cited,9.1.2 Features of a Database
+10,262,254,9,2585,True,0,text indexed; no direct citation,
+10,263,255,9,1225,True,3,cited,
+10,264,256,9,1101,True,1,cited,9.1.3 Electronic and Manual Databases
+10,265,257,9,1953,True,1,cited,9.1.4 Introduction to Relational Database
+10,266,258,9,1813,True,0,text indexed; no direct citation,
+10,267,259,9,2478,True,0,text indexed; no direct citation,
+10,268,260,9,1920,True,2,cited,9.1.5 Primary Key
+10,269,261,9,1783,True,1,cited,9.1.6 Composite Primary Key
+10,270,262,9,2438,True,1,cited,9.1.7 Foreign Key
+10,271,263,9,2359,True,2,cited,
+10,272,264,9,2053,True,1,cited,
+10,273,265,9,2074,True,0,text indexed; no direct citation,9.2 Creating a Simple Database Manually
+10,274,266,9,1537,True,2,cited,
+10,275,267,9,1222,True,1,cited,9.3 Converting a Manual Database to an Electronic / 9.3.1 Database Management System Software
+10,276,268,9,1695,True,1,cited,9.3.2 Using of Database Management System Software
+10,277,269,9,1351,True,0,text indexed; no direct citation,
+10,278,270,9,2585,True,1,cited,9.4 Creating a Relational Database / 9.4.2 One-to-one Relationship
+10,279,271,9,1198,True,1,cited,9.4.2 One-to-many Relationship
+10,280,272,9,2199,True,0,text indexed; no direct citation,
+10,281,273,9,1729,True,0,text indexed; no direct citation,
+10,282,274,9,2827,True,1,cited,9.4.3 Many-to-many Relationship
+10,283,275,9,2334,True,1,cited,
+10,284,276,9,1128,True,1,cited,9.5 Creating a Relational Database Using Database
+10,285,277,9,1480,True,0,text indexed; no direct citation,9.5.1 Build up relationship between tables
+10,286,278,9,239,True,0,text indexed; no direct citation,
+10,287,279,9,1057,True,1,cited,
+10,288,280,9,2239,True,1,cited,9.6 Creating Forms to Entering and Displaying Data
+10,289,281,9,623,True,0,text indexed; no direct citation,
+10,290,282,9,592,True,1,cited,
+10,291,283,9,1650,True,2,cited,9.7 Designing Query to Get Information
+10,292,284,9,367,True,0,text indexed; no direct citation,
+10,293,285,9,981,True,1,cited,
+10,294,286,9,618,True,1,cited,
+10,295,287,9,911,True,1,cited,9.8 Designing Reports to Present Information
+10,296,288,9,648,True,1,cited,
+10,297,289,9,574,True,0,text indexed; no direct citation,
+10,298,290,9,1043,True,1,cited,
+10,299,291,9,1304,True,1,cited,
+10,300,292,9,638,True,0,text indexed; no direct citation,
+11,1,,,121,,0,front matter,
+11,2,,,375,,0,front matter,
+11,3,,,796,,0,front matter,
+11,4,,,717,,0,front matter,
+11,5,,,1,,0,front matter,
+11,6,,,1569,,0,front matter,
+11,7,,,2022,,0,front matter,
+11,8,,,1028,,0,front matter,
+11,9,,,375,,0,front matter,
+11,10,,,0,,0,front matter,
+11,11,1,1,1713,True,1,cited,1.1 Analyzing a problem
+11,12,2,1,1684,True,0,text indexed; no direct citation,
+11,13,3,1,1068,True,1,cited,
+11,14,4,1,2008,True,0,text indexed; no direct citation,
+11,15,5,1,1376,True,1,cited,
+11,16,6,1,1759,True,1,cited,1.2 Problem Solving using Algorithms
+11,17,7,1,976,True,2,cited,1.2.1 Control Structures
+11,18,8,1,1271,True,1,cited,
+11,19,9,1,1466,True,1,cited,1.3 Representation of an algorithm
+11,20,10,1,1165,True,5,cited,1.3.1 Flowcharts
+11,21,11,1,1254,True,1,cited,
+11,22,12,1,1646,True,2,cited,1.3.2 Pseudo codes
+11,23,13,1,1082,True,0,text indexed; no direct citation,
+11,24,14,1,2283,True,1,cited,
+11,25,15,1,1648,True,1,cited,1.3.3 Converting flow charts to pseudo codes
+11,26,16,1,1488,True,0,text indexed; no direct citation,
+11,27,17,1,1428,True,0,text indexed; no direct citation,1.4 Pascal programming / 1.4.1 Identifiers
+11,28,18,1,1838,True,2,cited,1.4.2 Reserved words
+11,29,19,1,943,True,4,cited,1.4.3 Standard data types in Pascal / 1.4.4 Variables and constants
+11,30,20,1,1079,True,1,cited,1.4.5 Operators
+11,31,21,1,1811,True,14,cited,
+11,32,22,1,1816,True,1,cited,
+11,33,23,1,1459,True,1,cited,
+11,34,24,1,2330,True,2,cited,
+11,35,25,1,1417,True,1,cited,1.4.6 Selection
+11,36,26,1,1995,True,1,cited,
+11,37,27,1,1563,True,2,cited,
+11,38,28,1,2385,True,1,cited,
+11,39,29,1,1791,True,1,cited,1.4.7 Repetition
+11,40,30,1,1165,True,2,cited,
+11,41,31,1,1717,True,9,cited,
+11,42,32,1,1566,True,1,cited,
+11,43,33,1,1529,True,2,cited,1.4.8 Nested control structures / 1.4.8.1 Repetition inside selection
+11,44,34,1,1072,True,1,cited,1.4.8.2 Selection in repetition
+11,45,35,1,1263,True,1,cited,1.9.1 Arrays / 1.4.9.1 Use of arrays
+11,46,36,1,1070,True,1,cited,1.4.9.2 Defining a one-dimensional array / 1.4.9.3 Attributes of an array
+11,47,37,1,1385,True,9,cited,1.4.9.4 Assigning values to an array
+11,48,38,1,1583,True,1,cited,1.4.9.5 Declaring values of an array / 1.4.10 Use of sub - programs
+11,49,39,1,1894,True,2,cited,1.10.1 Types of sub - program / 1.10.2 Introducing sub - programs
+11,50,40,1,1787,True,1,cited,
+11,51,41,1,949,True,0,text indexed; no direct citation,
+11,52,42,1,815,True,1,cited,1.5 Evolution of programming languages / 1.5.1 Need of a programming language
+11,53,43,1,1729,True,1,cited,1.5.2 Low level programming languages / 1.5.3 High-level programming languages
+11,54,44,1,1695,True,1,cited,1.5.4 Programming language types
+11,55,45,1,1668,True,1,cited,
+11,56,46,1,2168,True,2,cited,
+11,57,47,1,1227,True,1,cited,
+11,58,48,1,1642,True,2,cited,
+11,59,49,1,1272,True,1,cited,1.5.4 Language translators
+11,60,50,1,1697,True,1,cited,
+11,61,51,1,979,True,1,cited,
+11,62,52,1,618,True,1,cited,
+11,63,53,2,1187,True,0,text indexed; no direct citation,2.1 The Concept of Information Systems
+11,64,54,2,1583,True,2,cited,
+11,65,55,2,1768,True,1,cited,
+11,66,56,2,1718,True,1,cited,2.2 System Development Processes
+11,67,57,2,1707,True,2,cited,2.2.1 System Development Life Cycle
+11,68,58,2,1835,True,4,cited,
+11,69,59,2,1375,True,4,cited,
+11,70,60,2,2224,True,4,cited,
+11,71,61,2,1950,True,5,cited,2.2.2 System Development Life cycle Models
+11,72,62,2,1025,True,1,cited,
+11,73,63,2,1779,True,2,cited,
+11,74,64,3,1181,True,0,text indexed; no direct citation,3.1.1 Introduction of the Internet
+11,75,65,3,1904,True,2,cited,3.1.2 Let us examine what URL is
+11,76,66,3,1411,True,1,cited,
+11,77,67,3,1797,True,1,cited,3.1.5 How the Internet works
+11,78,68,3,1871,True,1,cited,
+11,79,69,3,1273,True,1,cited,3.1.6 Services of the Internet
+11,80,70,3,1609,True,3,cited,3.1.6.1 World Wide Web (WWW)
+11,81,71,3,1000,True,2,cited,3.1.6.2 File Transfer Protocol (FTP) / 3.1.6.3 Remote Access
+11,82,72,3,1654,True,1,cited,3.1.6.4 File Sharing / 3.1.6.5 Streaming of Media
+11,83,73,3,1555,True,2,cited,3.1.6.6 Search Engines / 3.1.7 Domain Name Server
+11,84,74,3,1505,True,1,cited,3.2 Using Internet for communication / 3.2.1 Electronic Mail
+11,85,75,3,1396,True,1,cited,
+11,86,76,3,1402,True,2,cited,
+11,87,77,3,966,True,1,cited,3.2.2 Sending instant messages - IM / 3.2.3 Video conference
+11,88,78,3,1105,True,2,cited,3.2.4 Social Networks / 3.3 Cloud Computing
+11,89,79,3,1757,True,4,cited,
+11,90,80,3,1505,True,0,text indexed; no direct citation,
+11,91,81,4,1523,True,1,cited,4.1 Digital Graphics
+11,92,82,4,1559,True,2,cited,
+11,93,83,4,1504,True,1,cited,
+11,94,84,4,2012,True,2,cited,
+11,95,85,4,1520,True,2,cited,
+11,96,86,4,1011,True,1,cited,
+11,97,87,4,2412,True,12,cited,
+11,98,88,4,2025,True,2,cited,
+11,99,89,4,1183,True,1,cited,
+11,100,90,4,1631,True,1,cited,
+11,101,91,4,1591,True,1,cited,
+11,102,92,4,1447,True,1,cited,
+11,103,93,4,2335,True,1,cited,
+11,104,94,4,1078,True,1,cited,
+11,105,95,4,1455,True,0,text indexed; no direct citation,
+11,106,96,4,905,True,0,text indexed; no direct citation,
+11,107,97,4,892,True,1,cited,
+11,108,98,4,1393,True,2,cited,
+11,109,99,4,977,True,1,cited,
+11,110,100,4,1168,True,0,text indexed; no direct citation,
+11,111,101,4,1053,True,0,text indexed; no direct citation,
+11,112,102,4,1548,True,1,cited,4.2 Two - dimensional animation
+11,113,103,4,2112,True,0,text indexed; no direct citation,
+11,114,104,4,1066,True,1,cited,
+11,115,105,4,1901,True,1,cited,
+11,116,106,4,1402,True,0,text indexed; no direct citation,
+11,117,107,4,1701,True,0,text indexed; no direct citation,
+11,118,108,4,1431,True,0,text indexed; no direct citation,
+11,119,109,4,1169,True,1,cited,
+11,120,110,4,1776,True,0,text indexed; no direct citation,
+11,121,111,4,1039,True,2,cited,
+11,122,112,4,1555,True,1,cited,
+11,123,113,4,1442,True,1,cited,4.3 Audio Content
+11,124,114,4,1027,True,0,text indexed; no direct citation,
+11,125,115,4,516,True,1,cited,
+11,126,116,4,1821,True,1,cited,
+11,127,117,4,969,True,1,cited,4.4 Creating a video clip
+11,128,118,4,774,True,0,text indexed; no direct citation,
+11,129,119,4,949,True,2,cited,
+11,130,120,4,1144,True,1,cited,
+11,131,121,4,1170,True,2,cited,
+11,132,122,4,1321,True,1,cited,
+11,133,123,4,1710,True,0,text indexed; no direct citation,
+11,134,124,4,200,True,0,text indexed; no direct citation,
+11,135,125,5,1331,True,1,cited,5.1 Structuring information for web designing / 5.1.1 Web applications
+11,136,126,5,1451,True,1,cited,5.1.2 Web user groups
+11,137,127,5,911,True,1,cited,
+11,138,128,5,1915,True,1,cited,5.1.3 Web content
+11,139,129,5,1687,True,2,cited,5.1.4 Content Management
+11,140,130,5,1491,True,1,cited,
+11,141,131,5,27,True,0,text indexed; no direct citation,
+11,142,132,5,1637,True,1,cited,5.1.5 Structure and layout
+11,143,133,5,1841,True,2,cited,5.1.6 Selecting media resources
+11,144,134,5,1206,True,1,cited,5.1.7 Use of Basic HTML
+11,145,135,5,1462,True,1,cited,
+11,146,136,5,833,True,0,text indexed; no direct citation,
+11,147,137,5,1943,True,1,cited,5.1.8 The Basic Structure of an HTML Document
+11,148,138,5,1691,True,1,cited,5.1.9 Features of HTML
+11,149,139,5,1355,True,2,cited,5.1.10 Designing a web page
+11,150,140,5,2458,True,1,cited,
+11,151,141,5,928,True,1,cited,
+11,152,142,5,1894,True,1,cited,
+11,153,143,5,1028,True,1,cited,
+11,154,144,5,1957,True,3,cited,
+11,155,145,5,1757,True,0,text indexed; no direct citation,
+11,156,146,5,1182,True,0,text indexed; no direct citation,
+11,157,147,5,1220,True,1,cited,
+11,158,148,5,978,True,1,cited,
+11,159,149,5,1813,True,2,cited,
+11,160,150,5,1490,True,1,cited,
+11,161,151,5,2271,True,2,cited,
+11,162,152,5,1257,True,0,text indexed; no direct citation,
+11,163,153,5,1051,True,2,cited,
+11,164,154,5,1706,True,0,text indexed; no direct citation,
+11,165,155,5,1368,True,1,cited,
+11,166,156,5,839,True,1,cited,
+11,167,157,5,1806,True,1,cited,5.2 Web Designing Software
+11,168,158,5,1374,True,0,text indexed; no direct citation,
+11,169,159,5,1803,True,0,text indexed; no direct citation,
+11,170,160,5,1984,True,2,cited,5.2.2 Static websites and dynamic websites
+11,171,161,5,1729,True,1,cited,5.2.3 Content Management Systems (CMS)
+11,172,162,5,1510,True,1,cited,
+11,173,163,5,1849,True,2,cited,5.2.4 Roles related to web designing / 5.3 Publication of a website / 5.3.1 Web Host
+11,174,164,5,2140,True,1,cited,5.3.2 Domain Name
+11,175,165,5,1790,True,1,cited,5.3.3 File Transfer Protocol/FTP / 5.3.4 Internet Connection
+11,176,166,5,1750,True,1,cited,5.3.5 Maintenance of Website
+11,177,167,5,988,True,0,text indexed; no direct citation,
+11,178,168,6,1668,True,0,text indexed; no direct citation,6.1 ICT in entertainment
+11,179,169,6,1349,True,1,cited,
+11,180,170,6,1430,True,1,cited,6.2 Problems associated with the use of ICT
+11,181,171,6,2150,True,2,cited,6.2.1 Legal issues
+11,182,172,6,1942,True,3,cited,6.2.2 Issues related to values / 6.2.3 Physical and logical issues
+11,183,173,6,1752,True,1,cited,
+11,184,174,6,1671,True,2,cited,
+11,185,175,6,1290,True,2,cited,
+11,186,176,6,1892,True,1,cited,6.2.4 Malicious software / Malware
+11,187,177,6,2687,True,3,cited,
+11,188,178,6,1581,True,2,cited,
+11,189,179,6,1950,True,1,cited,
+11,190,180,6,1895,True,1,cited,6.2.5 Health issues related to use of Information Communication
+11,191,181,6,1595,True,1,cited,
+11,192,182,6,1640,True,1,cited,
+11,193,183,6,1930,True,1,cited,
+11,194,184,6,1669,True,2,cited,"6.2.7 Social issues related with ICT Hey, Mr. Jhonson.."
+11,195,185,6,2169,True,2,cited,
+11,196,186,6,1903,True,1,cited,
+11,197,187,6,1622,True,2,cited,
+11,198,188,6,1654,True,1,cited,
+11,199,189,6,2157,True,2,cited,6.2.8 Misuse of ICT to harm Society
+11,200,190,6,2101,True,2,cited,

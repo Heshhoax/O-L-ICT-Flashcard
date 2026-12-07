@@ -1,0 +1,123 @@
+[
+  {
+    "id": "G10-C07-a7aa1ca84883",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What character begins a spreadsheet formula?",
+    "answer": "An equals sign (=).",
+    "source_page": 200,
+    "pdf_page": 208,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-68319757bc0d",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which operators are used for multiplication, division and powers in formulas?",
+    "answer": "*, / and ^ respectively.",
+    "source_page": 200,
+    "pdf_page": 208,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-63e46e5ee347",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "How can you make spreadsheet addition take priority over multiplication?",
+    "answer": "Put the addition inside parentheses.",
+    "source_page": 201,
+    "pdf_page": 209,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-65fde563a49f",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What formula multiplies the value in B2 by the value in C2?",
+    "answer": "=B2*C2",
+    "source_page": 202,
+    "pdf_page": 210,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-aa2a1e888bde",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What happens to a formula result when a referenced cell is updated?",
+    "answer": "The result recalculates from the new value.",
+    "source_page": 204,
+    "pdf_page": 212,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-2ab9e350ca0f",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What is a spreadsheet function?",
+    "answer": "A named built-in calculation that takes arguments.",
+    "source_page": 205,
+    "pdf_page": 213,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-0cfceac829c5",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Why use a function for summing 100 cells?",
+    "answer": "It makes a long calculation shorter and clearer by naming the range once.",
+    "source_page": 205,
+    "pdf_page": 213,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-831983fc4e96",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which function adds numbers across a cell range?",
+    "answer": "SUM.",
+    "source_page": 206,
+    "pdf_page": 214,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-089d233cd254",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which two functions find the arithmetic mean and the largest numeric value?",
+    "answer": "AVERAGE and MAX, respectively.",
+    "source_page": 207,
+    "pdf_page": 215,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-206afc19b864",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which functions find the smallest value and count numeric values?",
+    "answer": "MIN and COUNT, respectively.",
+    "source_page": 208,
+    "pdf_page": 216,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-c6c280e164d3",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Cells A1:A4 contain 7, a text label, 0 and a blank. What does COUNT(A1:A4) return?",
+    "answer": "2. The numeric values are 7 and 0.",
+    "source_page": 208,
+    "pdf_page": 216,
+    "kind": "recall"
+  }
+]

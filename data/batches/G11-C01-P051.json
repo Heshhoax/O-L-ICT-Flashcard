@@ -1,0 +1,24 @@
+[
+  {
+    "id": "G11-C01-d4132ee9bd87",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is the difference between a fixed count and a condition-controlled loop?",
+    "answer": "A fixed-count loop repeats a known number of times. A condition-controlled loop repeats according to a test.",
+    "source_page": 51,
+    "pdf_page": 61,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-60820811ef70",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Why does a high-level source program generally require a translator?",
+    "answer": "The processor executes machine instructions, so source-level instructions must be translated or interpreted.",
+    "source_page": 52,
+    "pdf_page": 62,
+    "kind": "recall"
+  }
+]

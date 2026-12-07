@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G10-C07-f551edc4b32c",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Why is a spreadsheet useful for a household budget?",
+    "answer": "It organizes amounts into cells and recalculates totals from formulas.",
+    "source_page": 190,
+    "pdf_page": 198,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-592c1bf8be60",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Name one proprietary and one open-source spreadsheet program.",
+    "answer": "Microsoft Excel and LibreOffice Calc.",
+    "source_page": 191,
+    "pdf_page": 199,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-b59008403922",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What does the Name Box normally show in a spreadsheet?",
+    "answer": "The address of the active cell.",
+    "source_page": 193,
+    "pdf_page": 201,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-c9d758d16f6c",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What is a worksheet?",
+    "answer": "A grid of rows and columns used to hold and work with data.",
+    "source_page": 194,
+    "pdf_page": 202,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-0f3d909576bf",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What is the active cell?",
+    "answer": "The currently selected cell where entered data will go.",
+    "source_page": 195,
+    "pdf_page": 203,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-7f1319805270",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Which column and row are named by the reference D7?",
+    "answer": "Column D, row 7.",
+    "source_page": 196,
+    "pdf_page": 204,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-1e8cf3508462",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "How is the rectangular range from A2 through C5 written?",
+    "answer": "A2:C5.",
+    "source_page": 197,
+    "pdf_page": 205,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-59a92f104f8e",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "How many cells are in the rectangular spreadsheet range B2:D5?",
+    "answer": "12, from 3 columns and 4 rows.",
+    "source_page": 197,
+    "pdf_page": 205,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-88cab9b61c57",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "What categories of entries can a spreadsheet cell hold?",
+    "answer": "Text labels, values and formulas.",
+    "source_page": 198,
+    "pdf_page": 206,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C07-a68e3d2f9e20",
+    "grade": 10,
+    "chapter": 7,
+    "topic": "Electronic Spreadsheet",
+    "question": "Why might a telephone number be stored as text in a worksheet?",
+    "answer": "A leading zero is significant, and the number is an identifier rather than a quantity.",
+    "source_page": 199,
+    "pdf_page": 207,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "G11-C04-e7d32d7b18a7",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What creates the appearance of movement in an animation?",
+    "answer": "Showing a sequence of slightly different still frames rapidly.",
+    "source_page": 102,
+    "pdf_page": 112,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-b6239ee0aee9",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What is one function of the timeline in animation software?",
+    "answer": "It shows frames and when objects appear or change.",
+    "source_page": 104,
+    "pdf_page": 114,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-323886c860d6",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "What is an animation stage or work area used for?",
+    "answer": "Placing and arranging the objects that will appear in the animation.",
+    "source_page": 105,
+    "pdf_page": 115,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-8888055cd100",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why use separate animation layers?",
+    "answer": "They allow different objects to be managed and animated independently.",
+    "source_page": 109,
+    "pdf_page": 119,
+    "kind": "recall"
+  }
+]

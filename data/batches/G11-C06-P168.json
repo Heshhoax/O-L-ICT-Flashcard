@@ -1,0 +1,178 @@
+[
+  {
+    "id": "G11-C06-683ca751f44b",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can ICT help create an animated film?",
+    "answer": "Software creates and edits scenes, animation, sound and effects.",
+    "source_page": 169,
+    "pdf_page": 179,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-06b5b6548892",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is a simulation game?",
+    "answer": "A game that imitates aspects of a real or imagined situation in a computer model.",
+    "source_page": 170,
+    "pdf_page": 180,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-a73ca41e9d3a",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is data theft?",
+    "answer": "Taking or copying information without authorization.",
+    "source_page": 171,
+    "pdf_page": 181,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-37998479e3c0",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Give one example of personally identifiable information discussed in the chapter.",
+    "answer": "A personal name or telephone number.",
+    "source_page": 171,
+    "pdf_page": 181,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-8de2aee8b147",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How does copyright apply to a digital work?",
+    "answer": "It protects certain rights in the work, such as the right to copy or distribute it, subject to licences and legal exceptions.",
+    "source_page": 172,
+    "pdf_page": 182,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-dcfd5310e6e5",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is plagiarism in a school ICT assignment?",
+    "answer": "Presenting another person's work as your own.",
+    "source_page": 172,
+    "pdf_page": 182,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-9dcc1b868511",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can identity theft differ from simply obtaining a leaked record?",
+    "answer": "Identity theft involves using someone else's identity, for example to commit fraud.",
+    "source_page": 172,
+    "pdf_page": 182,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-c8c86962adfe",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How does a UPS protect work during a short power failure?",
+    "answer": "It supplies temporary power so equipment can continue briefly or shut down safely.",
+    "source_page": 173,
+    "pdf_page": 183,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-8f34c070b254",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What kind of security control is a locked computer-lab door?",
+    "answer": "A physical access control.",
+    "source_page": 174,
+    "pdf_page": 184,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-69124e71e01c",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "Why install CCTV in a computer lab?",
+    "answer": "To monitor activity and retain recordings for later review.",
+    "source_page": 174,
+    "pdf_page": 184,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-9214590b1382",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What kind of security control is requiring a password to sign in?",
+    "answer": "A logical access control.",
+    "source_page": 175,
+    "pdf_page": 185,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-8507cbeee1ee",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "A storage drive fails. Which logical protection can recover the lost work?",
+    "answer": "A previously created backup.",
+    "source_page": 175,
+    "pdf_page": 185,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-54db0ffc36c4",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How does a worm generally differ from a computer virus?",
+    "answer": "A worm can spread independently. A virus infects a host file or program.",
+    "source_page": 176,
+    "pdf_page": 186,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-5568c7eae5cf",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "How can a Trojan horse trick a computer user?",
+    "answer": "It appears legitimate or useful while performing a harmful action.",
+    "source_page": 177,
+    "pdf_page": 187,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-d9c53e68ffaa",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What does spyware aim to do?",
+    "answer": "Monitor activity or collect information without informed permission.",
+    "source_page": 177,
+    "pdf_page": 187,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C06-e8b97c887a03",
+    "grade": 11,
+    "chapter": 6,
+    "topic": "ICT and Society",
+    "question": "What is adware generally designed to display?",
+    "answer": "Advertisements, sometimes intrusive or unwanted.",
+    "source_page": 177,
+    "pdf_page": 187,
+    "kind": "recall"
+  }
+]

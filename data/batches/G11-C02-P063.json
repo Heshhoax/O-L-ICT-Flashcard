@@ -1,0 +1,24 @@
+[
+  {
+    "id": "G11-C02-06e367813272",
+    "grade": 11,
+    "chapter": 2,
+    "topic": "System Development Life Cycle",
+    "question": "How does an iterative incremental model deliver a system?",
+    "answer": "Successive cycles refine it while successive increments add parts of the solution.",
+    "source_page": 63,
+    "pdf_page": 73,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C02-b0294619046c",
+    "grade": 11,
+    "chapter": 2,
+    "topic": "System Development Life Cycle",
+    "question": "Why is iterative delivery useful when requirements could change after early feedback?",
+    "answer": "Feedback from early versions can inform the design of later increments.",
+    "source_page": 63,
+    "pdf_page": 73,
+    "kind": "recall"
+  }
+]

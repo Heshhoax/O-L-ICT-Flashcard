@@ -1,0 +1,145 @@
+[
+  {
+    "id": "G11-C01-fe146b2a9a65",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What three things should you identify when analysing a problem for a program?",
+    "answer": "The inputs, the process and the required outputs.",
+    "source_page": 1,
+    "pdf_page": 11,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-26388bead200",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What processing step finds the larger of two unequal values?",
+    "answer": "Compare them and select the greater value.",
+    "source_page": 3,
+    "pdf_page": 13,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-124856576d29",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "If the pass threshold is 35 or above, what result should input 35 produce?",
+    "answer": "Pass, because the boundary value is included.",
+    "source_page": 5,
+    "pdf_page": 15,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-bc9a3df115f7",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What is an algorithm?",
+    "answer": "An ordered, step-by-step method for solving a problem.",
+    "source_page": 6,
+    "pdf_page": 16,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-4b1db5394c5e",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which three basic control structures are used in algorithms?",
+    "answer": "Sequence, selection and repetition.",
+    "source_page": 7,
+    "pdf_page": 17,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-38b0e025533c",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What happens in a sequence?",
+    "answer": "Instructions run in their stated order.",
+    "source_page": 7,
+    "pdf_page": 17,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-1b389567dd90",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "When is selection needed in an algorithm?",
+    "answer": "When the next action depends on whether a condition is satisfied.",
+    "source_page": 8,
+    "pdf_page": 18,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-85d4776691cd",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "When should an algorithm use repetition?",
+    "answer": "When it must perform a step or group of steps repeatedly.",
+    "source_page": 9,
+    "pdf_page": 19,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-e2adc70552a5",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What does a diamond represent in a flowchart?",
+    "answer": "A decision with branches based on a condition.",
+    "source_page": 10,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-78e7b467aacc",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which flowchart shape represents input or output?",
+    "answer": "A parallelogram.",
+    "source_page": 10,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-f61035943df5",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which flowchart shape represents a calculation or assignment?",
+    "answer": "A process rectangle.",
+    "source_page": 10,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-9d60f4f0bb46",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "What do arrows indicate in a flowchart?",
+    "answer": "The direction of execution.",
+    "source_page": 10,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C01-4cbb8e8e489d",
+    "grade": 11,
+    "chapter": 1,
+    "topic": "Programming",
+    "question": "Which flowchart symbols are used to indicate the beginning and end?",
+    "answer": "Terminator symbols, commonly drawn as ovals or rounded shapes.",
+    "source_page": 10,
+    "pdf_page": 20,
+    "kind": "recall"
+  }
+]

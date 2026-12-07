@@ -1,0 +1,46 @@
+[
+  {
+    "id": "G10-C03-4f217ff1a9dc",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "How many byte values are possible in an eight-bit code such as EBCDIC?",
+    "answer": "256.",
+    "source_page": 98,
+    "pdf_page": 106,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-2c282707ed78",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "Why is Unicode important for multilingual text?",
+    "answer": "It assigns codes to characters across many writing systems, including Sinhala and Tamil.",
+    "source_page": 99,
+    "pdf_page": 107,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-bdb987cf8a0c",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "What is the relationship between RGB values and a pixel's colour?",
+    "answer": "A pixel's red, green and blue component values determine its colour in the RGB model.",
+    "source_page": 100,
+    "pdf_page": 108,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C03-20a6ce1b6fc7",
+    "grade": 10,
+    "chapter": 3,
+    "topic": "Data Representation Methods",
+    "question": "Which code uses 7 bits in its standard form, ASCII or EBCDIC?",
+    "answer": "ASCII.",
+    "source_page": 102,
+    "pdf_page": 110,
+    "kind": "recall"
+  }
+]

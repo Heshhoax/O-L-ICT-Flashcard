@@ -1,0 +1,200 @@
+[
+  {
+    "id": "G10-C01-02d4c2ed7366",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can a teacher illustrate an experiment that is hard to demonstrate live?",
+    "answer": "Use an animation or audiovisual demonstration.",
+    "source_page": 11,
+    "pdf_page": 19,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-d9a370d15d66",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What does LMS stand for?",
+    "answer": "Learning Management System.",
+    "source_page": 11,
+    "pdf_page": 19,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-de328c420118",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How does distance learning differ from using a projector in a classroom?",
+    "answer": "Distance learning can connect teachers and students in different locations. A projector displays material to people in the same room.",
+    "source_page": 11,
+    "pdf_page": 19,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-e7774fd93ebb",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How does an LMS support a student who missed school?",
+    "answer": "The student can access learning units remotely and at a suitable time.",
+    "source_page": 12,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-291f04dd62e3",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can school management contribute to an LMS?",
+    "answer": "It can add learning materials and support access to them.",
+    "source_page": 12,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-bc9b1e2b1f3e",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which ICT system would let a school distribute lesson files and collect student work in one place?",
+    "answer": "A learning management system.",
+    "source_page": 12,
+    "pdf_page": 20,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-6f31d21f4ea4",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can computerized axial tomography help diagnosis?",
+    "answer": "It produces detailed images of internal body structures that clinicians can examine.",
+    "source_page": 13,
+    "pdf_page": 21,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-5a99f19176b5",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What does MRI use to produce images of internal organs?",
+    "answer": "Strong magnetic fields and radio waves.",
+    "source_page": 14,
+    "pdf_page": 22,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-78b2b98a6738",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What electrical signal does an ECG record?",
+    "answer": "Electrical activity of the heart.",
+    "source_page": 14,
+    "pdf_page": 22,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-eb030e6d2259",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What does an EEG record?",
+    "answer": "Electrical activity of the brain through electrodes on the scalp.",
+    "source_page": 15,
+    "pdf_page": 23,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-757b9b84761b",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Which kind of electrical recording would help investigate brain activity, ECG or EEG?",
+    "answer": "EEG. ECG records cardiac electrical activity.",
+    "source_page": 15,
+    "pdf_page": 23,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-63a9981e26eb",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What does a blood glucose meter measure?",
+    "answer": "The glucose level in a sample of blood.",
+    "source_page": 15,
+    "pdf_page": 23,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-c74c48691fa8",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What is telemedicine?",
+    "answer": "Delivering medical consultation, monitoring or related services across a distance through communications technology.",
+    "source_page": 16,
+    "pdf_page": 24,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-932d3f445410",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How could a specialist at a central hospital advise a remote clinic?",
+    "answer": "Use a telemedicine link to receive patient information and discuss the case remotely.",
+    "source_page": 16,
+    "pdf_page": 24,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-937dbb5868d7",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "Why monitor a patient remotely at home?",
+    "answer": "Staff can review readings and decide whether hospital care is needed.",
+    "source_page": 17,
+    "pdf_page": 25,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-523b8f47e4e8",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can automated irrigation improve farming?",
+    "answer": "It supplies water under controlled conditions and can reduce unnecessary watering.",
+    "source_page": 18,
+    "pdf_page": 26,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-67a84cca8fb8",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "What can sensors measure to guide cultivation?",
+    "answer": "Conditions such as soil moisture and fertility.",
+    "source_page": 19,
+    "pdf_page": 27,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C01-e75caa3e8a6d",
+    "grade": 10,
+    "chapter": 1,
+    "topic": "Information and Communication Technology",
+    "question": "How can robots assist large-scale crop production?",
+    "answer": "They can monitor growth, record observations and harvest crops.",
+    "source_page": 20,
+    "pdf_page": 28,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "G10-C02-0796b2f60e7e",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What makes a computer versatile?",
+    "answer": "With suitable instructions and equipment, it can perform many different kinds of tasks.",
+    "source_page": 32,
+    "pdf_page": 40,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-6a5fe86ac89c",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is a key difference between accuracy and speed as computer characteristics?",
+    "answer": "Accuracy concerns correct results. Speed concerns how quickly the work is completed.",
+    "source_page": 32,
+    "pdf_page": 40,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-ae1785580835",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What kind of computer is designed for extremely demanding scientific calculations?",
+    "answer": "A supercomputer.",
+    "source_page": 33,
+    "pdf_page": 41,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-5847a6cb7891",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why are mainframes suitable for large organizations?",
+    "answer": "They handle large volumes of data and serve many users or terminals.",
+    "source_page": 34,
+    "pdf_page": 42,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-deeabef3f109",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "How does a minicomputer compare with a traditional mainframe?",
+    "answer": "It is historically smaller and generally supports fewer users and a lighter workload.",
+    "source_page": 34,
+    "pdf_page": 42,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-7ab842fe3e5d",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is a microcomputer?",
+    "answer": "A small computer intended mainly for personal use, such as a desktop or laptop.",
+    "source_page": 35,
+    "pdf_page": 43,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-d435e2398396",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "How do analog and digital computers differ in the data they handle?",
+    "answer": "Analog systems work with continuously varying quantities. Digital systems work with discrete values.",
+    "source_page": 35,
+    "pdf_page": 43,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-d7cfa3b59865",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What does a hybrid computer combine?",
+    "answer": "Analog and digital computing capabilities.",
+    "source_page": 35,
+    "pdf_page": 43,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-7720ef3a255e",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Name four basic functions of a computer system.",
+    "answer": "Input, processing, output and storage.",
+    "source_page": 36,
+    "pdf_page": 44,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-2fa4605af7d5",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What does an input device supply to a computer?",
+    "answer": "Data or instructions.",
+    "source_page": 37,
+    "pdf_page": 45,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-24cb4cf6e06a",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which input device is most directly suited to entering a written paragraph?",
+    "answer": "A keyboard.",
+    "source_page": 37,
+    "pdf_page": 45,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-e281d9fa74ed",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why is a touchscreen both an input and an output device?",
+    "answer": "It shows information and detects the user's touches.",
+    "source_page": 38,
+    "pdf_page": 46,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-9835e17f96a1",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What pointing device is commonly built into laptops?",
+    "answer": "A touchpad.",
+    "source_page": 38,
+    "pdf_page": 46,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-26536fd0a4ec",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which input device converts a paper image into a digital image?",
+    "answer": "A scanner.",
+    "source_page": 39,
+    "pdf_page": 47,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-2341d53f87ea",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What kind of computer input does a microphone provide?",
+    "answer": "Audio input.",
+    "source_page": 39,
+    "pdf_page": 47,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-5b6e68a1f3af",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which technology converts scanned printed characters into editable text?",
+    "answer": "Optical character recognition, or OCR.",
+    "source_page": 40,
+    "pdf_page": 48,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-f0f998cff567",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which technology reads shaded responses on a multiple-choice answer sheet?",
+    "answer": "Optical mark recognition, or OMR.",
+    "source_page": 40,
+    "pdf_page": 48,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-24fae4927eb1",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why is MICR used for bank cheques?",
+    "answer": "It reads characters printed with magnetic ink.",
+    "source_page": 40,
+    "pdf_page": 48,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-02e70905a832",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Can an ordinary barcode reader turn printed words into editable characters?",
+    "answer": "No. OCR is the appropriate technology for printed text.",
+    "source_page": 40,
+    "pdf_page": 48,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-48ab7e3cf29c",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is soft-copy output?",
+    "answer": "Output presented electronically, for example on a display.",
+    "source_page": 41,
+    "pdf_page": 49,
+    "kind": "recall"
+  }
+]

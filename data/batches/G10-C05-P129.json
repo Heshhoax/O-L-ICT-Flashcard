@@ -1,0 +1,134 @@
+[
+  {
+    "id": "G10-C05-35c01fb7964e",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Why does a general-purpose computer need an operating system?",
+    "answer": "It manages hardware and gives users and applications services for operating the computer.",
+    "source_page": 129,
+    "pdf_page": 137,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-9dec0a863e3f",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Which three examples of system software are discussed?",
+    "answer": "Operating systems, language translators and utility programs.",
+    "source_page": 131,
+    "pdf_page": 139,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-66bd2ac89c0e",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What distinguishes application software by purpose?",
+    "answer": "It helps the user perform a task, such as writing a document or managing records.",
+    "source_page": 132,
+    "pdf_page": 140,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-2c0d06d7840e",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Classify a language translator and a word processor as system or application software.",
+    "answer": "A translator is system software. A word processor is application software.",
+    "source_page": 132,
+    "pdf_page": 140,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-cb3de2c1c6bd",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Give two examples of operating systems.",
+    "answer": "Examples include Microsoft Windows and Linux.",
+    "source_page": 133,
+    "pdf_page": 141,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-06f01892acc0",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Which kind of operating system must react to events within required time limits?",
+    "answer": "A real-time operating system.",
+    "source_page": 134,
+    "pdf_page": 142,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-ed6b6516c55a",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What makes an operating system multiuser?",
+    "answer": "It supports different users using the system, with their access managed separately.",
+    "source_page": 134,
+    "pdf_page": 142,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-1ba12546729e",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "Name four resources or activities managed by an OS.",
+    "answer": "Processes, memory, devices and files.",
+    "source_page": 135,
+    "pdf_page": 143,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-383070b9ece9",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is a process?",
+    "answer": "A program in execution.",
+    "source_page": 136,
+    "pdf_page": 144,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-4a7fa2dee55a",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What is the purpose of process scheduling?",
+    "answer": "To decide which runnable process receives processor time.",
+    "source_page": 136,
+    "pdf_page": 144,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-4f3253b1fe4d",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "What happens to a program's memory when it closes normally?",
+    "answer": "The operating system reclaims it for other uses.",
+    "source_page": 137,
+    "pdf_page": 145,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C05-c7736cbae9c5",
+    "grade": 10,
+    "chapter": 5,
+    "topic": "Operating Systems",
+    "question": "How do device drivers help an OS?",
+    "answer": "They let it communicate with and control specific hardware.",
+    "source_page": 138,
+    "pdf_page": 146,
+    "kind": "recall"
+  }
+]

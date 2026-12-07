@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142c2e">
+<title>ICT Revision | Grade 10 &amp; 11</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><a class="brand" href="./"><span aria-hidden="true">↗</span> ICT Revision</a><small>SRI LANKA · O/L</small></div></header>
+<main class="wrap">
+<section class="intro">
+  <div><p class="eyebrow">GRADES 10 &amp; 11 · ENGLISH MEDIUM</p><h1>ICT flashcards</h1><p>Study by chapter and practise recalling answers before the exam.</p></div>
+  <div class="stats" aria-label="Progress for selected cards">
+    <div><strong id="total">–</strong><span>Cards</span></div>
+    <div><strong id="learned">–</strong><span>Reviewed</span></div>
+    <div><strong id="due">–</strong><span>Due now</span></div>
+  </div>
+</section>
+<div class="workspace">
+  <aside class="filters" aria-label="Study filters">
+    <h2>Study filters</h2>
+    <label>Grade<select id="grade"><option value="">Both grades</option><option value="10">Grade 10</option><option value="11">Grade 11</option></select></label>
+    <label>Chapter<select id="chapter"></select></label>
+    <label>Search<input id="search" type="search" placeholder="e.g. Boolean, DNS, mail merge"></label>
+    <label>Card type<select id="kind"><option value="">All cards</option><option value="recall">Recall cards</option><option value="practice">Worked exercises</option></select></label>
+    <button id="clear" class="plain" type="button">Clear filters</button>
+  </aside>
+  <section class="panel" aria-label="Study area">
+    <nav aria-label="Study mode"><button data-mode="study" aria-pressed="true">Review</button><button data-mode="browse" aria-pressed="false">Browse</button><button data-mode="exam" aria-pressed="false">Exam practice</button></nav>
+    <p id="status" role="status">Loading cards…</p>
+    <div id="view" aria-busy="true"></div>
+  </section>
+</div>
+<footer><p>Page references show the printed textbook page and the position in the uploaded PDF. Review progress is saved in this browser.</p></footer>
+</main>
+</body>
+</html>

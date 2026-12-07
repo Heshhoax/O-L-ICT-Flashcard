@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G11-C05-6a0773e1fd10",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which tag gives an HTML table a caption?",
+    "answer": "<caption>.",
+    "source_page": 155,
+    "pdf_page": 165,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f9fc2569f337",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which HTML tag defines a table header cell?",
+    "answer": "<th>.",
+    "source_page": 156,
+    "pdf_page": 166,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-81bc459bbcce",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What is a benefit of a visual web editor?",
+    "answer": "It lets authors create or edit layouts with a visual interface while producing web markup.",
+    "source_page": 157,
+    "pdf_page": 167,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f59ac9b3ce81",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "How does a dynamic website differ from a static website?",
+    "answer": "A dynamic site can generate or vary content in response to data or users. A static site typically serves prebuilt files.",
+    "source_page": 160,
+    "pdf_page": 170,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-ecf6174aacd4",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Which type of site suits fixed pages served as prepared HTML files?",
+    "answer": "A static site.",
+    "source_page": 160,
+    "pdf_page": 170,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-1d088d005016",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What does a content management system let a site owner do?",
+    "answer": "Create, organize and update website content using editing and publishing tools.",
+    "source_page": 161,
+    "pdf_page": 171,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-f6ecca98297c",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "Give one example of an open-source CMS.",
+    "answer": "WordPress or Joomla.",
+    "source_page": 162,
+    "pdf_page": 172,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-59e943b70ae7",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What does a web host provide?",
+    "answer": "A server or hosting service from which users can access the site's files or application.",
+    "source_page": 163,
+    "pdf_page": 173,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-153edd89aed6",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What role is responsible for day-to-day upkeep and updates after publication?",
+    "answer": "Website administrator or maintainer.",
+    "source_page": 163,
+    "pdf_page": 173,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C05-6d6ea0d94512",
+    "grade": 11,
+    "chapter": 5,
+    "topic": "Web Designing Using Multimedia",
+    "question": "What is a domain name in website publication?",
+    "answer": "A human-readable name used to locate the website's network service.",
+    "source_page": 164,
+    "pdf_page": 174,
+    "kind": "recall"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "G10-C06-34c732f51669",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What advantage does a word processor have over a typewriter when correcting a letter?",
+    "answer": "You can edit the existing text and print it again without retyping the whole letter.",
+    "source_page": 155,
+    "pdf_page": 163,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-f386f1bb314e",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "Give one proprietary and one open-source word processor.",
+    "answer": "Microsoft Word and LibreOffice Writer, respectively.",
+    "source_page": 156,
+    "pdf_page": 164,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-44360c4b8e1d",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How are tools organized on the Word 2010 Ribbon?",
+    "answer": "They are grouped under tabs such as Home and Insert.",
+    "source_page": 158,
+    "pdf_page": 166,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-455801c97c46",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What is the purpose of a dialog box launcher on the Ribbon?",
+    "answer": "It opens additional settings for a command group.",
+    "source_page": 159,
+    "pdf_page": 167,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-9fe3a080f241",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "What does a right-pointing arrow next to a Writer menu choice indicate?",
+    "answer": "The item opens a submenu.",
+    "source_page": 161,
+    "pdf_page": 169,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C06-0c5a9fae860c",
+    "grade": 10,
+    "chapter": 6,
+    "topic": "Word Processing",
+    "question": "How does Save As differ from a normal Save on an existing document?",
+    "answer": "Save As lets you choose another name, location or format.",
+    "source_page": 163,
+    "pdf_page": 171,
+    "kind": "recall"
+  }
+]

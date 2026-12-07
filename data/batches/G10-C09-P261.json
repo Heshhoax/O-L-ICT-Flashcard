@@ -1,0 +1,112 @@
+[
+  {
+    "id": "G10-C09-403ad49ae242",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why is an accession number a better primary key than book price?",
+    "answer": "Accession numbers can uniquely identify copies. Multiple books can have the same price.",
+    "source_page": 261,
+    "pdf_page": 269,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-1ba463c731b6",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is a composite primary key?",
+    "answer": "A primary key that uses two or more fields together.",
+    "source_page": 262,
+    "pdf_page": 270,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-a2b6222f0d89",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is the purpose of a foreign key?",
+    "answer": "It refers to a key in a related table and links their records.",
+    "source_page": 263,
+    "pdf_page": 271,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-73fcc13f52ce",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "StudentID identifies each student and appears in several Marks rows. What is StudentID in Marks?",
+    "answer": "A foreign key to the Student table.",
+    "source_page": 263,
+    "pdf_page": 271,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-7f165e6b4bab",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why should a student's date of birth be stored once rather than repeated in every marks row?",
+    "answer": "It reduces duplicated entry and the risk of inconsistent updates.",
+    "source_page": 264,
+    "pdf_page": 272,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-6704aadddb64",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Which field type is appropriate for birth dates?",
+    "answer": "A date or date/time type.",
+    "source_page": 266,
+    "pdf_page": 274,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-5b80de9b005c",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Which type should store a fee that can contain cents?",
+    "answer": "A numeric type supporting decimals or a currency type.",
+    "source_page": 266,
+    "pdf_page": 274,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-00bd0a001bba",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What is a DBMS?",
+    "answer": "Software used to create, maintain and retrieve information from databases.",
+    "source_page": 267,
+    "pdf_page": 275,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-fda7783901a5",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Give two examples of desktop DBMS software covered by the chapter.",
+    "answer": "Microsoft Access and LibreOffice Base.",
+    "source_page": 268,
+    "pdf_page": 276,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-cdc9cff81525",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "When is a table relationship one-to-one?",
+    "answer": "Each record can match at most one record in the other table, in both directions.",
+    "source_page": 270,
+    "pdf_page": 278,
+    "kind": "recall"
+  }
+]

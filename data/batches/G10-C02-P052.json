@@ -1,0 +1,211 @@
+[
+  {
+    "id": "G10-C02-f8ff5de88dfe",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which port commonly carries digital video and audio to a display?",
+    "answer": "HDMI.",
+    "source_page": 52,
+    "pdf_page": 60,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-f14cb0a30f96",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which port would normally accept an Ethernet cable with the connector shown as RJ45?",
+    "answer": "The RJ45 network port.",
+    "source_page": 52,
+    "pdf_page": 60,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-4b9ce49141cd",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What three elements are essential for data communication?",
+    "answer": "A sender, a receiver and a transmission medium.",
+    "source_page": 53,
+    "pdf_page": 61,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-be25ddc2262d",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why might you still encounter a serial port on old equipment?",
+    "answer": "Older devices such as a modem could connect over a serial interface.",
+    "source_page": 53,
+    "pdf_page": 61,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-d9d08e687e67",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which transmission mode permits communication only from sender to receiver?",
+    "answer": "Simplex.",
+    "source_page": 54,
+    "pdf_page": 62,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-7101b76872a4",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why are two-way walkie-talkies an example of half-duplex?",
+    "answer": "Either user can transmit, but both cannot transmit at the same time.",
+    "source_page": 54,
+    "pdf_page": 62,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-2347398d35b8",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why is a telephone conversation usually full-duplex?",
+    "answer": "Both parties can send and receive at the same time.",
+    "source_page": 55,
+    "pdf_page": 63,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-dcf57cdb2120",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What distinguishes guided from unguided transmission?",
+    "answer": "Guided transmission uses a physical path. Unguided transmission travels wirelessly.",
+    "source_page": 55,
+    "pdf_page": 63,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-5893f1b0f74e",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Is a one-direction television broadcast simplex, half-duplex or full-duplex?",
+    "answer": "Simplex, since viewers do not transmit back on the broadcast channel.",
+    "source_page": 55,
+    "pdf_page": 63,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-b4b4e2463f9a",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "How does fibre-optic cable carry information?",
+    "answer": "As light signals through optical fibre.",
+    "source_page": 56,
+    "pdf_page": 64,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-5de0ce0064a5",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What does UTP stand for?",
+    "answer": "Unshielded twisted pair.",
+    "source_page": 56,
+    "pdf_page": 64,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-be5519c117d6",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Give two examples of wireless technologies using radio waves.",
+    "answer": "Wi-Fi and Bluetooth.",
+    "source_page": 57,
+    "pdf_page": 65,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-db31ba27e219",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Why might an infrared link fail when a solid object blocks the path?",
+    "answer": "The object can interrupt the path between the infrared transmitter and receiver.",
+    "source_page": 57,
+    "pdf_page": 65,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-a56151fc258d",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is the purpose of a network interface card?",
+    "answer": "It provides an interface between a device and the network.",
+    "source_page": 58,
+    "pdf_page": 66,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-76111034b2e3",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is the role of a switch on a wired LAN?",
+    "answer": "It connects network devices and forwards traffic toward the appropriate port.",
+    "source_page": 59,
+    "pdf_page": 67,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-e8689afa2e1c",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What connects separate networks and directs packets between them?",
+    "answer": "A router.",
+    "source_page": 59,
+    "pdf_page": 67,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-4426a0a7cfca",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "How does a modem support communication over a telephone line?",
+    "answer": "It converts digital data into a form suitable for transmission and converts incoming signals back.",
+    "source_page": 60,
+    "pdf_page": 68,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-f985e1484d88",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "What is the difference between a client and a server?",
+    "answer": "A client requests a service or resource. A server responds to those requests.",
+    "source_page": 61,
+    "pdf_page": 69,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C02-743598c9f5cd",
+    "grade": 10,
+    "chapter": 2,
+    "topic": "Fundamentals of a computer system",
+    "question": "Which role does a computer play when it retrieves a file from a shared server?",
+    "answer": "It is the client for that request.",
+    "source_page": 61,
+    "pdf_page": 69,
+    "kind": "recall"
+  }
+]

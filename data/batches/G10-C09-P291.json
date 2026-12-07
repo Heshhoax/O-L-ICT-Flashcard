@@ -1,0 +1,13 @@
+[
+  {
+    "id": "G10-C09-6d61591562f4",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why is an integer type a poor choice for telephone numbers?",
+    "answer": "It can drop leading zeros and does not preserve formatting for identifiers.",
+    "source_page": 291,
+    "pdf_page": 299,
+    "kind": "recall"
+  }
+]

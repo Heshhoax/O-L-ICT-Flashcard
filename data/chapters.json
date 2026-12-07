@@ -1,0 +1,81 @@
+{
+  "10": [
+    [
+      "Information and Communication Technology",
+      1,
+      31
+    ],
+    [
+      "Fundamentals of a computer system",
+      32,
+      67
+    ],
+    [
+      "Data Representation Methods",
+      68,
+      107
+    ],
+    [
+      "Logic Gates with Boolean Functions",
+      108,
+      128
+    ],
+    [
+      "Operating Systems",
+      129,
+      153
+    ],
+    [
+      "Word Processing",
+      154,
+      189
+    ],
+    [
+      "Electronic Spreadsheet",
+      190,
+      229
+    ],
+    [
+      "Electronic Presentations",
+      230,
+      250
+    ],
+    [
+      "Database",
+      251,
+      292
+    ]
+  ],
+  "11": [
+    [
+      "Programming",
+      1,
+      52
+    ],
+    [
+      "System Development Life Cycle",
+      53,
+      63
+    ],
+    [
+      "The Internet and the Electronic Mail",
+      64,
+      80
+    ],
+    [
+      "Use of Multimedia",
+      81,
+      124
+    ],
+    [
+      "Web Designing Using Multimedia",
+      125,
+      167
+    ],
+    [
+      "ICT and Society",
+      168,
+      190
+    ]
+  ]
+}

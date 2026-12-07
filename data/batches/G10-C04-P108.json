@@ -1,0 +1,134 @@
+[
+  {
+    "id": "G10-C04-a00d925fb09a",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "How do analog and digital signals differ?",
+    "answer": "Analog signals vary continuously. Digital signals have discrete levels.",
+    "source_page": 108,
+    "pdf_page": 116,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-92815d76da17",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "What does a truth table show?",
+    "answer": "The output for every possible combination of inputs.",
+    "source_page": 109,
+    "pdf_page": 117,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-4a26816f8ad5",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "What do 0 and 1 represent in Boolean logic?",
+    "answer": "False and true respectively.",
+    "source_page": 109,
+    "pdf_page": 117,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-acc02dce0069",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "Which three gates are the basic logic gates taught in this chapter?",
+    "answer": "AND, OR and NOT.",
+    "source_page": 110,
+    "pdf_page": 118,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-cef85dbf78a1",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "When is the output of an AND gate 1?",
+    "answer": "When all inputs are 1.",
+    "source_page": 110,
+    "pdf_page": 118,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-e5404d121562",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "A press operates only when both safety buttons are pressed. Which gate models the rule?",
+    "answer": "AND, because both inputs must be true.",
+    "source_page": 110,
+    "pdf_page": 118,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-1e94df9ccf73",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "Why can switches in series model AND?",
+    "answer": "Current flows only if every switch is closed.",
+    "source_page": 111,
+    "pdf_page": 119,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-fb03b1b77c48",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "When is the output of an OR gate 0?",
+    "answer": "Only when all inputs are 0.",
+    "source_page": 113,
+    "pdf_page": 121,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-f3f32d0c1741",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "Why can switches in parallel model OR?",
+    "answer": "Closing any one branch provides a path for current.",
+    "source_page": 114,
+    "pdf_page": 122,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-1cac5b3cda4a",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "A freezer alarm should sound when a good-temperature signal is absent. Which gate inverts that signal?",
+    "answer": "NOT.",
+    "source_page": 115,
+    "pdf_page": 123,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-d2697496e4f4",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "What does the NOT operation do?",
+    "answer": "It reverses the input: 0 becomes 1 and 1 becomes 0.",
+    "source_page": 116,
+    "pdf_page": 124,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C04-d8ceec21ae1c",
+    "grade": 10,
+    "chapter": 4,
+    "topic": "Logic Gates with Boolean Functions",
+    "question": "What two basic operations make a NOR gate?",
+    "answer": "An OR operation followed by NOT.",
+    "source_page": 117,
+    "pdf_page": 125,
+    "kind": "recall"
+  }
+]

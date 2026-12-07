@@ -1,0 +1,68 @@
+[
+  {
+    "id": "G10-C09-77541764b8eb",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Why is Student to Marks normally one-to-many across terms?",
+    "answer": "One student can have many marks rows. Each marks row refers to one student.",
+    "source_page": 271,
+    "pdf_page": 279,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-5d3c4cde81fe",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "Students can take several subjects and each subject can have several students. What relationship is this?",
+    "answer": "Many-to-many.",
+    "source_page": 274,
+    "pdf_page": 282,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-f6fb15437892",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "How is a many-to-many relationship represented in a relational design?",
+    "answer": "Add a junction table holding foreign keys to the two original tables.",
+    "source_page": 275,
+    "pdf_page": 283,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-a8c55d28fe05",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What makes StudentID and SportID a suitable composite key in an enrolment junction table?",
+    "answer": "Together they identify one unique student–sport pairing if a student joins each sport once.",
+    "source_page": 276,
+    "pdf_page": 284,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-41e6e55a722e",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "What does referential integrity protect?",
+    "answer": "It prevents foreign-key references from pointing to missing parent records, subject to permitted nulls.",
+    "source_page": 279,
+    "pdf_page": 287,
+    "kind": "recall"
+  },
+  {
+    "id": "G10-C09-043509016155",
+    "grade": 10,
+    "chapter": 9,
+    "topic": "Database",
+    "question": "When is a database form useful?",
+    "answer": "When users need a convenient interface to view or enter records.",
+    "source_page": 280,
+    "pdf_page": 288,
+    "kind": "recall"
+  }
+]

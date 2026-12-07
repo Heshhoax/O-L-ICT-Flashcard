@@ -1,0 +1,35 @@
+[
+  {
+    "id": "G11-C04-c31ea849daf7",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why add a caption to a video clip?",
+    "answer": "To display explanatory or identifying text on screen.",
+    "source_page": 121,
+    "pdf_page": 131,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-fc6f60690d71",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Where would you place text acknowledging the contributors to a short movie?",
+    "answer": "In credits, commonly at the end of the movie.",
+    "source_page": 121,
+    "pdf_page": 131,
+    "kind": "recall"
+  },
+  {
+    "id": "G11-C04-e28767102242",
+    "grade": 11,
+    "chapter": 4,
+    "topic": "Use of Multimedia",
+    "question": "Why keep a video project file after exporting the finished movie?",
+    "answer": "It preserves the editable arrangement of the clips, effects and titles.",
+    "source_page": 122,
+    "pdf_page": 132,
+    "kind": "recall"
+  }
+]
